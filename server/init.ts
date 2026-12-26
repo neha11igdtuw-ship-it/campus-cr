@@ -29,6 +29,7 @@ export async function createSchemaAndTimetables() {
 const MIGRATIONS = [
   `ALTER TABLE users ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'active' CHECK (status IN ('pending','active','rejected'))`,
   `ALTER TABLE users ADD COLUMN IF NOT EXISTS created_at timestamptz NOT NULL DEFAULT now()`,
+  `ALTER TABLE users ADD COLUMN IF NOT EXISTS approve_token text UNIQUE`,
 ];
 
 /** Run at start-up: sets up an empty database, applies migrations, creates the first Dean if asked. */

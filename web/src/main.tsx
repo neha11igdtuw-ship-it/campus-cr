@@ -10,17 +10,18 @@ import { Grievances, GrievanceDetail } from './pages/Grievances.tsx';
 import { Online } from './pages/Online.tsx';
 import { Exams } from './pages/Exams.tsx';
 import { Usage } from './pages/Usage.tsx';
-import { Account, Pending, People, Signup } from './pages/Account.tsx';
+import { Account, Approve, Pending, People, Signup } from './pages/Account.tsx';
 import './styles.css';
 
 function Login({ onDone }: { onDone: () => void }) {
-  const [signup, setSignup] = useState(false);
+  const [signup, setSignup] = useState(location.pathname === '/join');
   if (signup) return <Signup onDone={onDone} onBack={() => setSignup(false)} />;
   return (
     <main className="login">
       <h1>Campus CR</h1>
       <p className="muted">For IGDTUW students, CRs, faculty and the Dean.</p>
       <p className="muted">Free rooms, timetables, exam seats and grievances.</p>
+      {location.pathname.startsWith('/approve/') && <p className="notice good">Sign in to review this account request.</p>}
       <Form submit="Sign in" onSubmit={async (f) => { await api('/auth/login', f); onDone(); }}>
         <label>College email<input name="email" type="email" autoComplete="username" required /></label>
         <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>
@@ -33,11 +34,11 @@ function Login({ onDone }: { onDone: () => void }) {
 function App() {
   const [session, setSession] = useState<{ user: User; meta: Meta } | null>();
   const [error, setError] = useState('');
-  const [pending, setPending] = useState('');
+  const [pending, setPending] = useState<any>(null);
   async function load() {
     try {
       const user = await api<User>('/me');
-      if (user.status !== 'active') { setPending(user.name); return; }
+      if (user.status !== 'active') { setPending(user); return; }
       setSession({ user, meta: await api<Meta>('/meta') });
     } catch (e) {
       if (e instanceof ApiError && e.status === 401) setSession(null);
@@ -46,7 +47,7 @@ function App() {
   }
   useEffect(() => { void load(); }, []);
 
-  if (pending) return <Pending name={pending} />;
+  if (pending) return <Pending user={pending} />;
   if (error) return <main className="login"><Notice error={error} /></main>;
   if (session === undefined) return <main className="login">Loading…</main>;
   if (!session) return <Login onDone={load} />;
@@ -57,7 +58,7 @@ function App() {
     ...(user.role !== 'student' ? [['/online', 'Online']] : []),
     ...(user.role !== 'faculty' ? [['/exams', 'Exams']] : []),
     ...(user.role !== 'student' ? [['/usage', 'Usage']] : []),
-    ...(user.role === 'cr' || user.role === 'dean' ? [['/people', 'People']] : []),
+    ...(user.role !== 'student' ? [['/people', 'People']] : []),
   ];
 
   return (
@@ -80,6 +81,7 @@ function App() {
             <Route path="/exams" element={<Exams />} />
             <Route path="/usage" element={<Usage />} />
             <Route path="/people" element={<People />} />
+            <Route path="/approve/:token" element={<Approve />} />
             <Route path="/account" element={<Account />} />
             <Route path="*" element={<Home />} />
           </Routes>

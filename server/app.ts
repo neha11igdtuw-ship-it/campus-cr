@@ -35,7 +35,13 @@ app.use('/api', (req, _res, next) => {
 
 app.use('/api/auth', authRouter);
 app.use('/api', authenticate);
-app.get('/api/me', (req, res) => { res.json(req.user); });
+app.get('/api/me', async (req, res) => {
+  if (req.user.status !== 'pending') return void res.json(req.user);
+  // A pending account gets the link to send to whoever can approve it.
+  const [row] = await query(
+    `SELECT u.approve_token, s.name AS section FROM users u LEFT JOIN sections s ON s.id = u.section_id WHERE u.id = $1`, [req.user.id]);
+  res.json({ ...req.user, approveToken: row.approve_token, section: row.section });
+});
 app.use('/api/account', accountRouter);
 app.use('/api', requireActive);
 app.get('/api/meta', async (_req, res) => {

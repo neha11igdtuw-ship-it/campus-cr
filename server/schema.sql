@@ -14,7 +14,9 @@ CREATE TABLE users (
   section_id int REFERENCES sections,
   enrollment_no text UNIQUE,
   status text NOT NULL DEFAULT 'active' CHECK (status IN ('pending','active','rejected')),
-  created_at timestamptz NOT NULL DEFAULT now()
+  created_at timestamptz NOT NULL DEFAULT now(),
+  -- Pending accounts share a link with this token so an approver can open the request.
+  approve_token text UNIQUE
 );
 
 CREATE TABLE sessions (

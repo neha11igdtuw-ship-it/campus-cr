@@ -8,7 +8,7 @@ export const RESOLUTION_DAYS = 15;
 export const grievancesRouter = Router();
 
 const deanId = async (q: typeof query) => {
-  const [dean] = await q(`SELECT id FROM users WHERE role = 'dean' ORDER BY id LIMIT 1`);
+  const [dean] = await q(`SELECT id FROM users WHERE role = 'dean' AND status = 'active' ORDER BY id LIMIT 1`);
   if (!dean) throw new HttpError(500, 'No dean account is set up');
   return dean.id as number;
 };
@@ -16,6 +16,8 @@ const deanId = async (q: typeof query) => {
 /** Move every overdue, unresolved grievance to the dean. Safe to run any number of times. */
 export async function escalateOverdue(): Promise<number> {
   return tx(async (q) => {
+    // Nothing to escalate to until the Dean account exists.
+    if (!(await q(`SELECT 1 FROM users WHERE role = 'dean' AND status = 'active' LIMIT 1`)).length) return 0;
     const rows = await q(
       `UPDATE grievances SET escalated_at = now(), assigned_to = $1
        WHERE escalated_at IS NULL AND status IN ('open','in_progress') AND due_at < now() RETURNING id`,

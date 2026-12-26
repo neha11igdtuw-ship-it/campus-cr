@@ -197,6 +197,15 @@ describe('accounts', () => {
     assert.equal((await cr(`/people/${pending[0].id}`, { action: 'approve', role: 'dean' })).status, 403, 'a CR cannot grant roles');
     assert.equal((await student('/people')).status, 403);
 
+    // The pending student shares a link; the CR opens it.
+    const me = await (await fetch(`${base}/me`, { headers: { cookie } })).json() as any;
+    assert.match(me.approveToken, /^[a-f0-9]{32}$/);
+    const viaLink = (await cr(`/people/request/${me.approveToken}`)).body;
+    assert.equal(viaLink.name, 'New Student');
+    assert.equal(viaLink.canApprove, true);
+    const otherCr = (await student(`/people/request/${me.approveToken}`));
+    assert.equal(otherCr.status, 403, 'students cannot open requests');
+
     assert.equal((await cr(`/people/${pending[0].id}`, { action: 'approve' })).status, 200);
     assert.equal(await call('/rooms'), 200);
     assert.equal((await dean(`/people/${otherId}`, { action: 'approve', role: 'cr' })).status, 200);
@@ -211,6 +220,27 @@ describe('accounts', () => {
   test('password change needs the current password', async () => {
     assert.equal((await other('/account/password', { current: 'wrong', next: 'another-long-pw' })).status, 400);
     assert.equal((await other('/account/password', { current: DEMO_PASSWORD, next: 'another-long-pw' })).status, 200);
+  });
+
+  test('the chain: faculty approve CRs, only the Dean approves faculty', async () => {
+    const join = async (role: string, email: string, extra: object = {}) => {
+      const res = await signup({ name: `New ${role}`, email, role, password: 'long-enough-pw', ...extra });
+      assert.equal(res.status, 201);
+      return (await query('SELECT id, approve_token FROM users WHERE email = $1', [email]))[0];
+    };
+    const newCr = await join('cr', 'new.cr@igdtuw.ac.in', { sectionId: 1, enrollmentNo: 'T0100' });
+    const newFac = await join('faculty', 'new.faculty@igdtuw.ac.in');
+    assert.equal((await signup({ name: 'No Section', email: 'nosec@igdtuw.ac.in', role: 'cr', password: 'long-enough-pw' })).status, 400);
+
+    assert.equal((await cr(`/people/${newCr.id}`, { action: 'approve' })).status, 403, 'a CR cannot approve a CR');
+    assert.equal((await faculty(`/people/request/${newFac.approve_token}`)).body.canApprove, false);
+    assert.equal((await faculty(`/people/${newFac.id}`, { action: 'approve' })).status, 403, 'faculty cannot approve faculty');
+    assert.equal((await faculty(`/people/${newCr.id}`, { action: 'approve', role: 'dean' })).status, 403, 'faculty cannot change roles');
+    assert.equal((await faculty(`/people/${newCr.id}`, { action: 'approve' })).status, 200);
+    assert.equal((await dean(`/people/${newFac.id}`, { action: 'approve' })).status, 200);
+    const after = await query('SELECT role, status, approve_token FROM users WHERE id = ANY($1) ORDER BY id', [[newCr.id, newFac.id]]);
+    assert.deepEqual(after, [{ role: 'cr', status: 'active', approve_token: null }, { role: 'faculty', status: 'active', approve_token: null }]);
+    assert.equal((await dean(`/people/request/${newCr.approve_token}`)).status, 404, 'used links stop working');
   });
 
   test('the first Dean is created once from the environment', async () => {

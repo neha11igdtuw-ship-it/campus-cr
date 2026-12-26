@@ -112,3 +112,10 @@ button.link { background: none; border: 0; color: var(--accent); text-decoration
 .small { font-size: .85rem; }
 a.who { text-decoration: none; }
 @media (max-width: 699px) { nav { overflow-x: auto; scrollbar-width: none; } nav a { min-width: 4.2rem; } }
+a.button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 8px; background: var(--card); padding: .5rem .75rem; min-height: 44px; text-decoration: none; color: inherit; }
+.share { display: grid; gap: .5rem; margin: .75rem 0; }
+.share input { width: 100%; font-size: .85rem; }
+.share-buttons { display: flex; gap: .5rem; flex-wrap: wrap; }
+.share-buttons > * { flex: 1 1 7rem; }
+.login .share-buttons button { width: auto; }
+.login .tabs { display: flex; margin-bottom: 1rem; }

@@ -60,22 +60,31 @@ authRouter.get('/sections', async (_req, res) => {
   res.json({ domain: EMAIL_DOMAIN, sections: await query('SELECT id, name FROM sections ORDER BY name') });
 });
 
-/** Students sign up with their college email; the account waits until their CR or the Dean approves it. */
+/**
+ * Anyone with a college email signs up as a student, CR or faculty member. The account waits until
+ * someone one level up approves it: a CR of the same section for students, faculty for CRs, the Dean for faculty.
+ */
 authRouter.post('/signup', async (req, res) => {
-  limit(`signup:${req.ip}`, 5);
+  // Generous: a whole class may sign up at once from the campus network, which shares one IP.
+  limit(`signup:${req.ip}`, 100);
   const input = z.object({
     name: z.string().trim().min(2).max(100),
     email: z.string().trim().toLowerCase().email(),
-    enrollmentNo: z.string().trim().min(3).max(30),
-    sectionId: z.number().int(),
+    role: z.enum(['student', 'cr', 'faculty']).default('student'),
+    enrollmentNo: z.string().trim().max(30).optional(),
+    sectionId: z.number().int().optional(),
     password: Password,
   }).parse(req.body);
   if (!input.email.endsWith(`@${EMAIL_DOMAIN}`)) throw new HttpError(400, `Use your college email (@${EMAIL_DOMAIN})`);
+  const isStudent = input.role !== 'faculty';
+  if (isStudent && !input.sectionId) throw new HttpError(400, 'Choose your section');
+  if (isStudent && (input.enrollmentNo ?? '').length < 3) throw new HttpError(400, 'Enter your enrollment number');
   try {
     const [user] = await query(
-      `INSERT INTO users (name, email, password_hash, role, section_id, enrollment_no, status)
-       VALUES ($1,$2,$3,'student',$4,$5,'pending') RETURNING id`,
-      [input.name, input.email, hashPassword(input.password), input.sectionId, input.enrollmentNo]);
+      `INSERT INTO users (name, email, password_hash, role, section_id, enrollment_no, status, approve_token)
+       VALUES ($1,$2,$3,$4,$5,$6,'pending',$7) RETURNING id`,
+      [input.name, input.email, hashPassword(input.password), input.role,
+       isStudent ? input.sectionId : null, isStudent ? input.enrollmentNo : null, randomBytes(16).toString('hex')]);
     await startSession(res, user.id);
   } catch (err: any) {
     if (err.code === '23505') throw new HttpError(409, 'An account with this email or enrollment number already exists');
