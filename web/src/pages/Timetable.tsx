@@ -1,0 +1,62 @@
+import { useState } from 'react';
+import { api, useLoad } from '../api.ts';
+import { campusWeekday, DAYS, Empty, Form, Notice, useSession } from '../ui.tsx';
+
+export function Timetable() {
+  const { user, meta } = useSession();
+  const [section, setSection] = useState('');
+  const [day, setDay] = useState(campusWeekday() || 1);
+  const [error, setError] = useState('');
+  const list = useLoad<any[]>(section ? `/timetable?sectionId=${section}` : '/timetable');
+  const rows = list.data?.filter((c) => c.weekday === day);
+  const options = (items: { id: number; name: string }[]) => items.map((i) => <option key={i.id} value={i.id}>{i.name}</option>);
+
+  return (
+    <>
+      <h1>Timetable</h1>
+      <label>Showing
+        <select value={section} onChange={(e) => setSection(e.target.value)}>
+          <option value="">{user.role === 'faculty' ? 'My classes' : user.role === 'dean' ? 'All sections' : 'My section'}</option>
+          {options(meta.sections)}
+        </select>
+      </label>
+      <div className="tabs">{[1, 2, 3, 4, 5, 6, 0].map((d) => <button key={d} className={d === day ? 'on' : ''} onClick={() => setDay(d)}>{DAYS[d]}</button>)}</div>
+      <Notice error={error || list.error} />
+      {rows?.length === 0 && <Empty>No classes on {DAYS[day]}.</Empty>}
+      {rows?.map((c) => (
+        <article className="row" key={c.id}>
+          <time>{c.start}–{c.end}</time>
+          <div><b>{c.subject}</b><span className="muted">{c.batch ? `Batch ${c.batch} · ` : ''}{c.room ? `Room ${c.room}` : c.room_note ?? 'Online'} · {c.section} · {c.faculty ?? 'Faculty TBA'}</span></div>
+          {user.role === 'dean' && <button onClick={async () => {
+            if (!confirm(`Remove ${c.subject} (${c.section}, ${DAYS[c.weekday]} ${c.start})? Its online class reports are deleted too.`)) return;
+            try { await api(`/timetable/${c.id}`, {}, 'DELETE'); list.reload(); } catch (e) { setError((e as Error).message); }
+          }}>Remove</button>}
+        </article>
+      ))}
+      {user.role === 'dean' && (
+        <details className="card">
+          <summary>Add a class</summary>
+          <Form submit="Add to timetable" done="Added." onSubmit={async (f) => {
+            await api('/timetable', {
+              sectionId: Number(f.sectionId), batch: f.batch || undefined, weekday: Number(f.weekday), start: f.start, end: f.end, subject: f.subject,
+              mode: f.roomId ? 'offline' : 'online', roomId: f.roomId ? Number(f.roomId) : null,
+              facultyId: f.facultyId ? Number(f.facultyId) : null,
+            });
+            list.reload();
+          }}>
+            <div className="fields">
+              <label>Section<select name="sectionId">{options(meta.sections)}</select></label>
+              <label>Day<select name="weekday" defaultValue={day}>{DAYS.map((d, i) => <option key={d} value={i}>{d}</option>)}</select></label>
+              <label>Start<input type="time" name="start" required /></label>
+              <label>End<input type="time" name="end" required /></label>
+              <label>Room<select name="roomId"><option value="">Online class</option>{options(meta.rooms)}</select></label>
+              <label>Faculty<select name="facultyId"><option value="">To be announced</option>{options(meta.faculty)}</select></label>
+            </div>
+            <label>Subject<input name="subject" required minLength={2} /></label>
+            <label>Batch (optional)<input name="batch" maxLength={20} placeholder="A1" /></label>
+          </Form>
+        </details>
+      )}
+    </>
+  );
+}

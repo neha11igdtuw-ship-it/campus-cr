@@ -1,0 +1,38 @@
+{
+  "name": "campus-cr-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:setup": "createdb cr_app && npm run db:seed",
+    "db:seed": "tsx server/seed.ts",
+    "dev": "concurrently -k \"PORT=4000 tsx watch server/index.ts\" \"vite\"",
+    "build": "tsc --noEmit && vite build",
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "test": "tsx --test --test-concurrency=1 test/*.test.ts",
+    "data:check": "tsx server/check-data.ts",
+    "admin:dean": "tsx server/admin.ts"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zod": "^4.6.7",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "concurrently": "^10.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

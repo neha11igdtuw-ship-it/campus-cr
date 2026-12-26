@@ -1,0 +1,69 @@
+// Database setup shared by the dev seed and production start-up.
+import { readFileSync } from 'node:fs';
+import { hashPassword } from './auth.ts';
+import { query, tx } from './db.ts';
+import { loadDataset } from './data/load.ts';
+
+const id = async (sql: string, params: unknown[]) => (await query(`${sql} RETURNING id`, params))[0].id as number;
+
+/** Creates the tables and loads the published IGDTUW timetables. Returns room and section ids by name. */
+export async function createSchemaAndTimetables() {
+  await query(readFileSync(new URL('./schema.sql', import.meta.url), 'utf8'));
+  const data = loadDataset();
+  const room: Record<string, number> = {};
+  for (const r of data.rooms) room[r.name] = await id('INSERT INTO rooms (name, building, kind, block) VALUES ($1,$2,$3,$4)', [r.name, r.department, r.kind, r.block]);
+  const section: Record<string, number> = {};
+  for (const s of data.sections) {
+    section[s.name] = await id('INSERT INTO sections (name, home_room_id) VALUES ($1,$2)', [s.name, s.home ? room[s.home] : null]);
+  }
+  for (const t of data.classes) {
+    await query(
+      `INSERT INTO timetable (section_id, weekday, start_time, end_time, subject, batch, faculty_name, room_ids, room_note, mode)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
+      [section[t.section], t.day, t.start, t.end, t.subject, t.batch, t.faculty, t.rooms.map((r) => room[r]), t.note, t.mode]);
+  }
+  return { data, room, section };
+}
+
+/** Changes for databases created by an older version. Each must be safe to run again. */
+const MIGRATIONS = [
+  `ALTER TABLE users ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'active' CHECK (status IN ('pending','active','rejected'))`,
+  `ALTER TABLE users ADD COLUMN IF NOT EXISTS created_at timestamptz NOT NULL DEFAULT now()`,
+];
+
+/** Run at start-up: sets up an empty database, applies migrations, creates the first Dean if asked. */
+export async function initDatabase(log = console.log) {
+  const [{ exists }] = await query(`SELECT to_regclass('public.users') IS NOT NULL AS exists`);
+  if (!exists) {
+    const { data } = await createSchemaAndTimetables();
+    log(`Database created: ${data.sections.length} sections, ${data.rooms.length} rooms, ${data.classes.length} classes.`);
+  }
+  for (const m of MIGRATIONS) await query(m);
+  const email = process.env.INITIAL_DEAN_EMAIL, password = process.env.INITIAL_DEAN_PASSWORD;
+  if (email && password) {
+    const created = await createDean(process.env.INITIAL_DEAN_NAME ?? 'Dean', email, password, { onlyIfNone: true });
+    if (created) log(`Created the Dean account ${email}. Remove INITIAL_DEAN_PASSWORD from the environment now.`);
+  }
+}
+
+/** Creates (or with onlyIfNone, skips when a Dean exists) a Dean account, and points unhandled grievance categories at it. */
+export async function createDean(name: string, email: string, password: string, { onlyIfNone = false } = {}) {
+  if (password.length < 12) throw new Error('Use a Dean password of at least 12 characters');
+  return tx(async (q) => {
+    if (onlyIfNone) {
+      const rows = await q(`SELECT 1 FROM users WHERE role = 'dean' AND status = 'active' LIMIT 1`);
+      if (rows.length) return false;
+    }
+    const [dean] = await q(
+      `INSERT INTO users (name, email, password_hash, role, status) VALUES ($1, lower($2), $3, 'dean', 'active')
+       ON CONFLICT (email) DO UPDATE SET role = 'dean', status = 'active', password_hash = EXCLUDED.password_hash
+       RETURNING id`, [name, email, hashPassword(password)]);
+    const [{ n }] = await q('SELECT count(*)::int AS n FROM grievance_categories');
+    if (!n) {
+      for (const cat of ['Academics', 'Examination', 'Infrastructure', 'Hostel', 'Other']) {
+        await q('INSERT INTO grievance_categories (name, handler_id) VALUES ($1, $2)', [cat, dean.id]);
+      }
+    }
+    return true;
+  });
+}

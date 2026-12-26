@@ -1,0 +1,3084 @@
+{
+  "source": "Time Table of Dept. of ECE, Odd Semester Aug-Dec 2026 (IGDTUW), w.e.f. 03/08/2026",
+  "department": "ECE Department",
+  "rooms": [
+    {
+      "name": "E-106",
+      "kind": "lab",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-106A",
+      "kind": "lab",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-109",
+      "kind": "lab",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-109A",
+      "kind": "lab",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-211",
+      "kind": "lab",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-213",
+      "kind": "classroom",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-214",
+      "kind": "lab",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-215",
+      "kind": "classroom",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-303",
+      "kind": "classroom",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-307",
+      "kind": "classroom",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-313",
+      "kind": "classroom",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-314",
+      "kind": "classroom",
+      "department": "ECE Department"
+    },
+    {
+      "name": "E-315",
+      "kind": "lab",
+      "department": "ECE Department"
+    }
+  ],
+  "sections": [
+    {
+      "name": "ECE 3rd Sem · ECE",
+      "home": "E-303"
+    },
+    {
+      "name": "ECE-AI 3rd Sem · AI1",
+      "home": "E-303"
+    },
+    {
+      "name": "ECE-AI 3rd Sem · AI2",
+      "home": "E-303"
+    },
+    {
+      "name": "ECE 5th Sem · ECE",
+      "home": "E-314"
+    },
+    {
+      "name": "ECE-AI 5th Sem · AI1",
+      "home": "E-313"
+    },
+    {
+      "name": "ECE-AI 5th Sem · AI2",
+      "home": "E-313"
+    },
+    {
+      "name": "ECE 7th Sem · ECE",
+      "home": "E-307"
+    },
+    {
+      "name": "ECE-AI 7th Sem · AI1",
+      "home": "E-307"
+    },
+    {
+      "name": "ECE-AI 7th Sem · AI2",
+      "home": "E-307"
+    },
+    {
+      "name": "M.Tech VLSI 1st Sem",
+      "home": "E-215"
+    }
+  ],
+  "classes": [
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Object Oriented Programming (OOPs)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Madhu Goyal",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Analog Communication Systems (ACS)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Konark Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Analog Communication Systems Lab (ACS)",
+      "rooms": [
+        "E-214"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Dr. Konark Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Probability and Stochastic Processes Lab (PSP)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Dr. Shubham",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 1,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Analog Electronics I (AE I)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Analog Communication Systems Lab (ACS)",
+      "rooms": [
+        "E-214"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Dr. Konark Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Indian Knowledge System (IKS)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Digital System Design (DSD)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Probability and Stochastic Processes (PSP)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shubham",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Object Oriented Programming Lab (OOPs)",
+      "rooms": [
+        "E-109"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 3,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Indian Knowledge System (IKS)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Digital System Design Lab (DSD)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Analog Electronics I Lab (AE I)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Analog Communication Systems (ACS)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Konark Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 3,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Analog Electronics I (AE I)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Object Oriented Programming Lab (OOPs)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Dr. Madhu Goyal",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Probability and Stochastic Processes Lab (PSP)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Dr. Shubham",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Digital System Design Lab (DSD)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Analog Electronics I Lab (AE I)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 4,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Digital System Design (DSD)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 5,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Digital System Design (DSD)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 5,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Object Oriented Programming (OOPs)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Madhu Goyal",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 5,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Analog Communication Systems (ACS)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Konark Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 5,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Probability and Stochastic Processes (PSP)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shubham",
+      "note": null
+    },
+    {
+      "section": "ECE 3rd Sem · ECE",
+      "day": 5,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Analog Electronics I (AE I)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Data Structures and Algorithm Lab (DSA)",
+      "rooms": [
+        "E-109"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Dr. Sonali Kumari",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Probability and Stochastic Processes Lab (PSP)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Amisha",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Probability and Stochastic Processes (PSP)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shubham",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Analog Electronics and Integrated Circuits Lab (AEIC)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Data Structures and Algorithm Lab (DSA)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Dr. Sonali Kumari",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 2,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Probability and Stochastic Processes (PSP)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shubham",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 2,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Digital System Design (DSD)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Neha Singh",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Digital System Design Lab (DSD)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Neha Singh",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Data Structures and Algorithm Lab (DSA)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Dr. Sonali Kumari",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 2,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Object-Oriented Programming (OOPS)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Preeti Vats",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Digital System Design (DSD)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Neha Singh",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Analog Electronics and Integrated Circuits (AEIC)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Data Structures and Algorithm (DSA)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Sonali Kumari",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Object-Oriented Programming (OOPS)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Preeti Vats",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Analog Electronics and Integrated Circuits (AEIC)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 4,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Data Structures and Algorithm (DSA)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Sonali Kumari",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 4,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Indian Knowledge System (IKS)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Analog Electronics and Integrated Circuits Lab (AEIC)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Object-Oriented Programming Lab (OOPS)",
+      "rooms": [
+        "E-109"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Preeti Vats",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Object-Oriented Programming Lab (OOPS)",
+      "rooms": [
+        "E-109"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Preeti Vats",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Probability and Stochastic Processes Lab (PSP)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Astha",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 5,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Analog Electronics and Integrated Circuits (AEIC)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Digital System Design Lab (DSD)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Neha Singh",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 5,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Indian Knowledge System (IKS)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI1",
+      "day": 5,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Object-Oriented Programming (OOPS)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Preeti Vats",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Analog Electronics and Integrated Circuits Lab (AEIC)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Dr. Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Indian Knowledge System (IKS)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Analog Electronics and Integrated Circuits (AEIC)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Analog Electronics and Integrated Circuits Lab (AEIC)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Dr. Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Object-Oriented Programming (OOPS)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Amanbir Gill",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 2,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Analog Electronics and Integrated Circuits (AEIC)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 2,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Probability and Stochastic Processes (PSP)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shubham",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Digital System Design (DSD)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Sameena",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Object-Oriented Programming Lab (OOPS)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": null,
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Indian Knowledge System (IKS)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Digital System Design Lab (DSD)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Sameena",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Object-Oriented Programming (OOPS)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Amanbir Gill",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Object-Oriented Programming (OOPS)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Amanbir Gill",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Probability and Stochastic Processes Lab (PSP)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Amisha",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 4,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Digital System Design (DSD)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Sameena",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 4,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Data Structures and Algorithm (DSA)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Sonali Kumari",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 4,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Probability and Stochastic Processes (PSP)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shubham",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Data Structures and Algorithm (DSA)",
+      "rooms": [
+        "E-303"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Sonali Kumari",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Object-Oriented Programming Lab (OOPS)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": null,
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Data Structures and Algorithm Lab (DSA)",
+      "rooms": [
+        "E-214"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Parikha",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Probability and Stochastic Processes Lab (PSP)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Mansi",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Data Structures and Algorithm Lab (DSA)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Parikha",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 3rd Sem · AI2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Digital System Design Lab (DSD)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Neha Singh",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 1,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Digital Signal Processing (BEC-301)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Vaibhav",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT-301)",
+      "rooms": [
+        "E-214"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Madhu Nimesh",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Shobha Sharma",
+      "note": "Room not given (cell says Project)"
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Digital Signal Processing Lab (BEC-301)",
+      "rooms": [
+        "E-109"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Ashwni Kumar",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 1,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Disaster Management (AEC-301)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Ashwni Kumar",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Microwave Theory and Techniques (BEC-303)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Abhishek Gaur",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Disaster Management (AEC-301)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Ashwni Kumar",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Data Communication and Computer Networks (BIT-301)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Madhu Nimesh",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Embedded System (BEC-306)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Abhishek Gaur",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Hardware Modelling using Verilog (BEC-302)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Rashmi Raj",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT-301)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Madhu Nimesh",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Digital Signal Processing Lab (BEC-301)",
+      "rooms": [
+        "E-109"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Ashwni Kumar",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Abhishek Gaur",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Hardware Modelling using Verilog Lab (BEC-302)",
+      "rooms": [
+        "E-214"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Rashmi Raj",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Microwave Theory and Techniques Lab (BEC-303)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Abhishek Gaur",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Hardware Modelling using Verilog Lab (BEC-302)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Rashmi Raj",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Hardware Modelling using Verilog (BEC-302)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Rashmi Raj",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 4,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Data Communication and Computer Networks (BIT-301)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Madhu Nimesh",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 4,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Digital Signal Processing (BEC-301)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Vaibhav",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 4,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Microwave Theory and Techniques (BEC-303)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Abhishek Gaur",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Microwave Theory and Techniques Lab (BEC-303)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Abhishek Gaur",
+      "note": null
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Abhishek Gaur",
+      "note": "Room not given (cell says Project)"
+    },
+    {
+      "section": "ECE 5th Sem · ECE",
+      "day": 5,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Data Communication and Computer Networks (BIT-301)",
+      "rooms": [
+        "E-314"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Madhu Nimesh",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms Megha Dua",
+      "note": "Room not given (cell says Project)"
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Digital Signal Processing (BEC-311)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Kanchan Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Data Communication and Computer Networks (BIT-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Greeshma Arya",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Hardware Modelling using Verilog Lab (BEC-02)",
+      "rooms": [
+        "E-109"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms Megha Dua",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 2,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Embedded System (BEC-306)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Megha Dua",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Digital Signal Processing Lab (BEC-311)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Kanchan Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT-301)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Greeshma Arya",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Hardware Modelling using Verilog (BEC-02)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Hardware Modelling using Verilog Lab (BEC-02)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms Megha Dua",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 3,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Disaster Management (AEC-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Ashwni Kumar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Hardware Modelling using Verilog (BEC-02)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT-301)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Greeshma Arya",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 3,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Data Communication and Computer Networks (BIT-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Greeshma Arya",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Digital Signal Processing (BEC-311)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Kanchan Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 4,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Machine Learning (BAI-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Nidhi Goel",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Digital Signal Processing Lab (BEC-311)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Kanchan Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Machine Learning Lab (BAI-301)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Nidhi Goel",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms Megha Dua",
+      "note": "Room not given (cell says Project)"
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Machine Learning Lab (BAI-301)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Nidhi Goel",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 5,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Hardware Modelling using Verilog (BEC-02)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 5,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Disaster Management (AEC-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Ashwni Kumar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 5,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Machine Learning (BAI-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Nidhi Goel",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI1",
+      "day": 5,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Data Communication and Computer Networks (BIT-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Greeshma Arya",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Data Communication and Computer Networks (BIT-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Madhu Nimeesh",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Hardware Modelling using Verilog Lab (BEC-02)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Machine Learning Lab (BAI-301)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 1,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Machine Learning (BAI-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Digital Signal Processing Lab (BEC-311)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Mr. Vaibhav Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT-301)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Astha Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Digital Signal Processing (BEC-311)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Vaibhav Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Hardware Modelling using Verilog Lab (BEC-02)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Mr Vikas Varshney",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 2,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Embedded System (BEC-306)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr Vikas Varshney",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [
+        "E-211"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Mr Vikas Varshney",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Disaster Management (BEC-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Ashwni Kumar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 3,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Data Communication and Computer Networks (BIT-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Madhu Nimeesh",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Learning Lab (BAI-301)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Mr Vikas Varshney",
+      "note": "Room not given (cell says Project)"
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Hardware Modelling using Verilog (BEC-02)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 4,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Machine Learning (BAI-301)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 4,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Digital Signal Processing (BEC-311)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Vaibhav Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 5,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Digital Signal Processing (BEC-311)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Vaibhav Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 5,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Hardware Modelling using Verilog (BEC-02)",
+      "rooms": [
+        "E-313"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT-301)",
+      "rooms": [
+        "E-106A"
+      ],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Dr. Richa Yadav",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Digital Signal Processing Lab (BEC-311)",
+      "rooms": [
+        "E-214"
+      ],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Mr. Vaibhav Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 5th Sem · AI2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Embedded System Lab (BEC-306)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Mr Vikas Varshney",
+      "note": "Room not given (cell says Project)"
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Wireless and Mobile Communication (BEC-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Nidhi Goel",
+      "note": null
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Cyber Security and Forensics (BIT-419)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Pratibha Agarwal",
+      "note": null
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Wireless and Mobile Communication Lab (BEC-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Nidhi Goel",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Big Data Analytics (BIT-407)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Santanoo",
+      "note": null
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Microwave Techniques Lab (BEC-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Neha Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Wireless and Mobile Communication Lab (BEC-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Nidhi Goel",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Cyber Security and Forensics (BIT-419)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Pratibha Agarwal",
+      "note": null
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Microwave Techniques (BEC-401)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Neha Singh",
+      "note": null
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Microwave Techniques Lab (BEC-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Neha Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Cyber Security and Forensics (BIT-419)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Pratibha Agarwal",
+      "note": null
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Cyber Security and Forensics Lab (BIT-419)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Pratibha Agarwal",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 4,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Microwave Techniques (BEC-401)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Neha Singh",
+      "note": null
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Big Data Analytics (BIT-407)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Santanoo",
+      "note": null
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 5,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Big Data Analytics Lab (BIT-407)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Pratibha Agarwal",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE 7th Sem · ECE",
+      "day": 5,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Wireless and Mobile Communication (BEC-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Nidhi Goel",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Conversation AI Lab (BAI-409)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Mohit Ghai",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Multimodal Data Analysis (BAI-417)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Parikha Chawla",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Deep Learning (BAI-413)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Kanchan Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Wireless and Mobile Communication Lab (BEC-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Greeshma Arya",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Deep Learning Lab (BAI-413)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Kanchan Sharma",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 2,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Wireless and Mobile Communication (BEC-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Greeshma Arya",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Multimodal Data Analysis Lab (BAI-417)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Parikha Chawla",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Computer Vision (BAI-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shalini Nagar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Conversation AI (BAI-409)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Mohit Ghai",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Conversation AI (BAI-409)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Mohit Ghai",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 4,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Computer Vision (BAI-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shalini Nagar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Multimodal Data Analysis (BAI-417)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Parikha Chawla",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Deep Learning (BAI-413)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Kanchan Sharma",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 5,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Conversation AI (BAI-409)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Mohit Ghai",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 5,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Wireless and Mobile Communication (BEC-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Greeshma Arya",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Deep Learning Lab (BAI-413)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Kanchan Sharma",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Wireless and Mobile Communication Lab (BEC-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Greeshma Arya",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI1",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Computer Vision Lab (BAI-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shalini Nagar",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Conversation AI Lab (BAI-409)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Mohit Ghai",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Multimodal Data Analysis (BAI-417)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Parikha Chawla",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 1,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Wireless and Mobile Communication (BEC-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Aruna Tomar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Wireless and Mobile Communication Lab (BEC-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Ms. Aruna Tomar",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Deep Learning (BAI-413)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Pankaj Gupta",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Deep Learning Lab (BAI-413)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Prof. Pankaj Gupta",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 2,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Wireless and Mobile Communication (BEC-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Aruna Tomar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Multimodal Data Analysis Lab (BAI-417)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Parikha Chawla",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Computer Vision (BAI-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shalini Nagar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Conversation AI (BAI-409)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Mohit Ghai",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Deep Learning (BAI-413)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Pankaj Gupta",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Deep Learning Lab (BAI-413)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G1",
+      "faculty": "Prof. Pankaj Gupta",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Conversation AI (BAI-409)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Mohit Ghai",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 4,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Computer Vision (BAI-403)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shalini Nagar",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Multimodal Data Analysis (BAI-417)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Parikha Chawla",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Wireless and Mobile Communication Lab (BEC-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "G2",
+      "faculty": "Ms. Aruna Tomar",
+      "note": "Room not given"
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 5,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Conversation AI (BAI-409)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Mohit Ghai",
+      "note": null
+    },
+    {
+      "section": "ECE-AI 7th Sem · AI2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Computer Vision Lab (BAI-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shalini Nagar",
+      "note": "Room not given"
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "MEMS & Microsystems (MVD-111)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Sameena",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 1,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "MEMS & Microsystems (MVD-111)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Sameena",
+      "note": "Printed as 'MEMS (T)'"
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Hardware Description Languages (MVD-105)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Advanced IC Processing (MVD-107)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Semiconductor Devices for Digital Integrated Circuits (MVD-103)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Advanced IC Processing (MVD-107)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Hardware Description Languages Lab (MVD-105)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 3,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "CMOS Analog Circuit Design (MVD-101)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 3,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Semiconductor Devices for Digital Integrated Circuits (MVD-103)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Advanced IC Processing (MVD-107)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "CMOS Analog Circuit Design (MVD-101)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "CMOS Analog Circuit Design Lab (MVD-101)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 4,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Hardware Description Languages (MVD-105)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "MEMS & Microsystems (MVD-111)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Sameena",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 5,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Advanced IC Processing (MVD-107)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Jasdeep Kaur Dhanoa",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 5,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Semiconductor Devices for Digital Integrated Circuits (MVD-103)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 5,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Hardware Description Languages (MVD-105)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Shobha Sharma",
+      "note": null
+    },
+    {
+      "section": "M.Tech VLSI 1st Sem",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Semiconductor Devices for Digital Integrated Circuits Lab (MVD-103)",
+      "rooms": [
+        "E-215"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vandana Niranjan",
+      "note": null
+    }
+  ],
+  "uncertain": [
+    "The 3rd/5th/7th-semester B.Tech ECE grids carry no section number, so they are named 'ECE nth Sem · ECE' (not ECE1). The ECE-AI grids are printed 'ECE AI 1' / 'ECE AI 2' and named AI1 / AI2.",
+    "The 3rd-semester legends give a category (DCC, Basic Sciences, IKS ...) instead of a course code, so the printed abbreviation is used as the code, e.g. 'Digital System Design (DSD)'.",
+    "ECE-AI 5th Sem AI2 legend gives Disaster Management the code BEC-301 (the ECE 5th grid uses BEC-301 for DSP, and other grids use AEC-301 for DM). Kept BEC-301 as printed.",
+    "ECE-AI 5th Sem legends print HMUV's code as 'BEC-02'. Kept as printed.",
+    "Spelling fixed in subject names: 'comnputer' -> 'Computer', 'Forensices' -> 'Forensics'. 'BIT 301' written as 'BIT-301'.",
+    "ECE 5th Sem: the cell 'HMUV G1 Lab 5th sem ECE (106)' (Wed 15:00-17:00) gives the room as '(106)'. Read as E-106.",
+    "ECE 5th Sem: the ES legend says 'Abhishek Gaur (Theory)(G1, 02 hrs) + Prof. Shobha Sharma Lab (G2)'. Read as Abhishek Gaur also taking the G1 lab.",
+    "ECE-AI 5th Sem AI2: the cell 'DCCN G1 Lab G1(E-106A)' (Fri 13:00-15:00) names room E-106A, which appears nowhere else (could be a typo for E-106). Kept E-106A as printed.",
+    "ES labs marked '(Project)' in the 5th-semester grids have no room: rooms = [] with a note.",
+    "All 7th-semester lab cells (WMC, MT, BDA, CS&F, CAI, MDA, CV, DL labs) and their legends give no room: rooms = [], note 'Room not given'.",
+    "Labs printed with no G1/G2 (CS&F Lab, BDA Lab, CAI Lab, MDA Lab, CV Lab) are stored with batch = null (whole section).",
+    "ECE-AI 3rd Sem AI2: the OOPS legend lists only 'Ms. Amanbir Gill (Theory)', so the OOPS lab faculty is null.",
+    "ECE-AI 3rd Sem AI1: DSA Lab G2 appears twice (Mon 09:00-11:00 in E-109, Tue 13:00-15:00 in E-109A) while DSA Lab G1 appears once. Both entered as printed.",
+    "ECE-AI 5th Sem AI1: ES Lab G1 appears twice on Monday (09:00-11:00 '(Project)', 15:00-17:00 in E-211). Both entered as printed.",
+    "Same-subject cells that sit next to each other but are separate in the image were merged into one entry (e.g. AI1 7th Thu CV 10-12, AI2 5th Wed DM 13-15). Entries were not merged where the room differs (AI2 3rd Thu OOPs 09-10 in home E-303, then 10-11 in E-314).",
+    "M.Tech VLSI Monday has 'MEMS' 11-12 then 'MEMS (T)' 12-1 (T probably means tutorial). Kept as two entries; the second has a note.",
+    "M.Tech labs (HDL, CACD, SDDIC) are held in E-215, which is also the M.Tech home room. E-215 is listed once, with kind 'classroom'.",
+    "Some days have no Lunch cell, or a class in the usual lunch slot: ECE 5th Mon, ECE-AI 3rd AI1 Tue, AI2 Fri, ECE-AI 7th AI1 Fri, AI2 Tue/Thu. Entered as printed.",
+    "Faculty names are copied from the legends with only spacing tidied (e.g. 'Ms.Neha Singh' -> 'Ms. Neha Singh'). Spelling differences between grids are kept as printed ('Madhu Nimesh' vs 'Madhu Nimeesh', 'Dr. Vaibhav' vs 'Mr. Vaibhav Sharma').",
+    "Several grids print the same home room: E-303 for all three 3rd-sem grids, E-313 for both ECE-AI 5th grids, E-307 for all three 7th-sem grids. Following the rule (theory with no room -> home), this double-books those rooms (e.g. E-307 has 7th-sem theory classes at the same time as 3rd-sem IKS-E307). The home rooms were kept as printed and not resolved.",
+    "ECE-AI 7th AI1 and AI2 have MDA, CV and CAI at the same times with the same faculty (Ms. Parikha Chawla, Ms. Shalini Nagar, Mr. Mohit Ghai), so these are probably combined classes. Stored once per section.",
+    "ECE 3rd Sem Wed 11:00-13:00 DSD G1 Lab and ECE 5th Sem Wed 11:00-13:00 ES Lab G1 are both printed in E-211.",
+    "The ECE 3rd Sem IKS row has no faculty in the legend (faculty null). The ECE-AI 3rd Sem grids list IKS faculty as 'VF'."
+  ]
+}

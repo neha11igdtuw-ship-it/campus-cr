@@ -1,0 +1,74 @@
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import express, { type NextFunction, type Request, type Response } from 'express';
+import { ZodError } from 'zod';
+import { accountRouter, authenticate, authRouter, requireActive } from './auth.ts';
+import { query } from './db.ts';
+import { HttpError } from './http.ts';
+import { examsRouter } from './routes/exams.ts';
+import { grievancesRouter } from './routes/grievances.ts';
+import { onlineRouter } from './routes/online.ts';
+import { roomsRouter } from './routes/rooms.ts';
+import { timetableRouter } from './routes/timetable.ts';
+import { usageRouter } from './routes/usage.ts';
+import { peopleRouter } from './routes/people.ts';
+
+export const app = express();
+// Behind the host's proxy: use the real client IP for rate limits.
+app.set('trust proxy', 1);
+app.disable('x-powered-by');
+// Health check for the host; no sign-in, no data.
+app.get('/healthz', (_req, res) => { res.json({ ok: true }); });
+app.use((_req, res, next) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'same-origin');
+  res.setHeader('X-Frame-Options', 'DENY');
+  next();
+});
+app.use(express.json({ limit: '1mb' }));
+
+// CSRF guard: a cross-site HTML form cannot send application/json.
+app.use('/api', (req, _res, next) => {
+  if (req.method !== 'GET' && !req.is('application/json')) throw new HttpError(415, 'Send JSON');
+  next();
+});
+
+app.use('/api/auth', authRouter);
+app.use('/api', authenticate);
+app.get('/api/me', (req, res) => { res.json(req.user); });
+app.use('/api/account', accountRouter);
+app.use('/api', requireActive);
+app.get('/api/meta', async (_req, res) => {
+  res.json({
+    sections: await query('SELECT id, name FROM sections ORDER BY name'),
+    rooms: await query('SELECT id, name FROM rooms ORDER BY name'),
+    faculty: await query(`SELECT id, name FROM users WHERE role = 'faculty' ORDER BY name`),
+  });
+});
+app.use('/api/rooms', roomsRouter);
+app.use('/api/timetable', timetableRouter);
+app.use('/api/grievances', grievancesRouter);
+app.use('/api/online', onlineRouter);
+app.use('/api/exams', examsRouter);
+app.use('/api/usage', usageRouter);
+app.use('/api/people', peopleRouter);
+app.use('/api', () => { throw new HttpError(404, 'Not found'); });
+
+const dist = fileURLToPath(new URL('../web/dist', import.meta.url));
+if (process.env.NODE_ENV === 'production' && existsSync(dist)) {
+  app.use(express.static(dist));
+  app.get(/.*/, (_req, res) => { res.sendFile(`${dist}/index.html`); });
+}
+
+app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
+  if (err instanceof HttpError) return res.status(err.status).json({ error: err.message });
+  if (err instanceof ZodError) {
+    const i = err.issues[0];
+    return res.status(400).json({ error: `${i.path.join('.') || 'input'}: ${i.message}` });
+  }
+  if (err.code === '23P01') return res.status(409).json({ error: 'That time slot is already taken' });
+  if (err.code === '23503') return res.status(400).json({ error: 'Unknown room, section or person' });
+  if (err.type === 'entity.parse.failed') return res.status(400).json({ error: 'Invalid JSON' });
+  console.error(err);
+  res.status(500).json({ error: 'Something went wrong' });
+});

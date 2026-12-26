@@ -1,0 +1,2660 @@
+{
+  "source": "B.Tech first semester Time Table 2026-2027 (pages 10-17)",
+  "department": "First Year (B.Tech)",
+  "rooms": [
+    {
+      "name": "106 Old Sciences Block",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "C-113",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "C-114",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "Computer Centre",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "DBMS Lab",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-106",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-109",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-109A",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-210",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-213",
+      "kind": "classroom",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-306",
+      "kind": "classroom",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-307",
+      "kind": "classroom",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-310",
+      "kind": "classroom",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "E-315",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-209",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-211",
+      "kind": "classroom",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-212",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-213",
+      "kind": "classroom",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-301",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-305",
+      "kind": "classroom",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-310",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-313",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "IT-401",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "M-105A",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "M-108",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "M-111",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "M-205",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "ML DL Lab",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    },
+    {
+      "name": "Networking Lab",
+      "kind": "lab",
+      "department": "First Year (B.Tech)"
+    }
+  ],
+  "sections": [
+    {
+      "name": "B.Tech 1st Sem · CSE-AI-1",
+      "home": "IT-305"
+    },
+    {
+      "name": "B.Tech 1st Sem · CSE-AI-2",
+      "home": "IT-305"
+    },
+    {
+      "name": "B.Tech 1st Sem · CSE-AI-3",
+      "home": "IT-211"
+    },
+    {
+      "name": "B.Tech 1st Sem · ECE-AI-1",
+      "home": "E-213"
+    },
+    {
+      "name": "B.Tech 1st Sem · ECE-AI-2",
+      "home": "IT-213"
+    },
+    {
+      "name": "B.Tech 1st Sem · MAC",
+      "home": "E-310"
+    },
+    {
+      "name": "B.Tech 1st Sem · Robotics and AI",
+      "home": null
+    },
+    {
+      "name": "B.Tech 1st Sem · Cyber Security",
+      "home": "IT-305"
+    }
+  ],
+  "classes": [
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Shuchi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "IT Workshop Lab (BAI-102)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Ashish Dabbas",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "IT Workshop (BAI-102)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Ashish Dabbas",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Basics of Electrical and Electronics Engineering Lab (BEC-101)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms. B. Jyothi, Ms Swati Rawat",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 2,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Bhavya",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Bhavya and Ms Shambhavi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Programming with Python (BAI-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Probability and Statistics Lab (BAS-103)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Shalini Arora & Ms. Sakshi Dhruv Gp1 and Prof. Shalini Arora & Ms. Aastha Jain Gp2",
+      "note": "Grid cell shows PS LAB with no group"
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 3,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "IT Workshop (BAI-102)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Ashish Dabbas",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 3,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Bhavya",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Basics of Electrical and Electronics Engineering Lab (BEC-101)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms. B. Jyothi, Ms Swati Rawat",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 3,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Programming with Python (BAI-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Shuchi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Programming with Python Lab (BAI-101)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-113"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Shuchi Dr Tripti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr Bhavya and Ms Shambhavi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-113"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Prof Ranu Gadi Dr Tripti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Basics of Electrical and Electronics Engineering (BEC-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. B. Jyothi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Bindu",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Programming with Python Lab (BAI-101)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-1",
+      "day": 5,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Bindu",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Probability and Statistics Lab (BAS-103)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Shalini Arora & Ms. Sarita GP1, Dr. Geeta Sachdev & Ms. Sakshi Dhruv GP2",
+      "note": "Grid cell shows PS Lab with no group"
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-113"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Prof Ranu Gadi Ms Khushbu",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr Bhavya and Ms Niharkana Dhar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Harsha Kharbanda",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 1,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Niharkana Dhar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 2,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Niharkana Dhar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Saurav Kumar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Programming with Python (BAI-110)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Bhavya and Ms Niharkana Dhar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Basics of Electrical and Electronics Engineering (BEC-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. B. Jyothi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-113"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr Sweety Ms Aarshiya",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Information Technology Workshop (BAI-108)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Ashish Dabbas",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Basics of Electrical and Electronics Engineering Lab (BEC-101)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms. B. Jyothi, Ms Swati Rawat",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Information Technology Workshop Lab (BAI-108)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Ashish Dabbas",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Programming with Python (BAI-110)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Basics of Electrical and Electronics Engineering Lab (BEC-101)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms. B. Jyothi, Ms Swati Rawat",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Programming with Python Lab (BAI-110)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Harsha Kharbanda",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 5,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Programming with Python (BAI-110)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-2",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Saurav Kumar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Km. Ranjana",
+      "note": "Cell shaded red in the original"
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Basics of Electrical and Electronics Engineering Lab (BEC-101)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms. B. Jyothi, Ms Swati Rawat",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Information Technology Workshop (BAI-108)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Ashish Dabbas",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 2,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Km. Ranjana",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Basics of Electrical and Electronics Engineering (BEC-101)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. B. Jyothi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 2,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Basics of Electrical and Electronics Engineering Lab (BEC-101)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms. B. Jyothi, Ms Swati Rawat",
+      "note": "Cell covers only the 1-2 slot; 2-3 is a separate red empty cell"
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Information Technology Workshop Lab (BAI-108)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Ashish Dabbas",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Dheeraj",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-113"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Aarshiya Dr Dheeraj",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Bhavya and Ms Mallika Katoch",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Programming with Python Lab (BAI-110)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Dheeraj",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Bhavya",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Programming with Python (BAI-110)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": "Cells shaded red in the original"
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr Bhavya and Ms Mallika Katoch",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-113"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Sanjeev Dr Neeru",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 5,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Programming with Python (BAI-110)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. D.K. Dhir",
+      "note": "Cell shaded red in the original"
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 5,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-211"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Bhavya",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · CSE-AI-3",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Information Technology Workshop Lab (BAI-108)",
+      "rooms": [
+        "Computer Centre"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Ashish Dabbas",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 1,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Programming Fundamentals (BAI-104)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Gunjan Sharma",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 1,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Applied Mathematics (BAS-101)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Rohit Narang",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Electronics Workshop (BEC-103)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Khushbu Mall",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Signals & Systems (BEC-102)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Surbhi Bharti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Applied Mathematics (BAS-101)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Rohit Narang",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Signals & Systems (BEC-102)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Surbhi Bharti",
+      "note": "Cell shaded red in the original"
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Programming Fundamentals (BAI-104)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Gunjan Sharma",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 2,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Yashika Makkar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Fundamentals of Electrical Sciences (BEC-105)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Electronics Workshop Lab (BEC-103)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Khushbu Mall",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Programming Fundamentals Lab (BAI-104)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Prof Ashwani Kumar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Yashika Makkar, Ms Shikha Singh",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Electronics Workshop Lab (BEC-103)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Khushbu Mall",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Signals & Systems Lab (BEC-102)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Mr Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Electronics Workshop Lab (BEC-103)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Khushbu Mall",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Yashika Makkar, Ms Shikha Singh",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Yashika Makkar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Fundamentals of Electrical Sciences (BEC-105)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Programming Fundamentals Lab (BAI-104)",
+      "rooms": [
+        "E-109",
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof Maria Jamal (G1), Prof Ashwani Kumar (Gp2)",
+      "note": "Grid cell shows PF LAB with no group; legend rooms E109 (GP1) and E106 (GP2)"
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Fundamentals of Electrical Sciences Lab (BEC-105)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Prof Ashwani Kumar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 5,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Applied Mathematics (BAS-101)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Rohit Narang",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 5,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Fundamentals of Electrical Sciences (BEC-105)",
+      "rooms": [
+        "E-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Programming Fundamentals Lab (BAI-104)",
+      "rooms": [
+        "E-109"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Prof Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Fundamentals of Electrical Sciences Lab (BEC-105)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Prof Maria Jamal",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-1",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Signals & Systems Lab (BEC-102)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Surbhi Bharti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Yashika Makkar, Ms Afrida M",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Fundamentals of Electrical Sciences (BEC-105)",
+      "rooms": [
+        "IT-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Seemanjali Sahoo",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 1,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Yashika Makkar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Programming Fundamentals Lab (BAI-104)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shikha Kuchal",
+      "note": "Grid cell shows PF Lab with no group"
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Signals & Systems Lab (BEC-102)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Fundamentals of Electrical Sciences Lab (BEC-105)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Seemanjali Sahoo",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Signals & Systems Lab (BEC-102)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Surbhi Bharti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Signals & Systems (BEC-102)",
+      "rooms": [
+        "IT-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Surbhi Bharti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 2,
+      "start": "12:00",
+      "end": "14:00",
+      "subject": "Programming Fundamentals Lab (BAI-104)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms. Shikha Kuchal",
+      "note": "Merged cell spans the 12-1 and 1-2 columns"
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Programming Fundamentals Lab (BAI-104)",
+      "rooms": [
+        "E-106"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms. Shikha Kuchal",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Electronics Workshop Lab (BEC-103)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Trapti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Yashika Makkar, Ms Afrida M",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Applied Mathematics (BAS-101)",
+      "rooms": [
+        "IT-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Anesh",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Yashika Makkar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Signals & Systems Lab (BEC-102)",
+      "rooms": [
+        "E-109A"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Ejaz Lodhi",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Fundamentals of Electrical Sciences (BEC-105)",
+      "rooms": [
+        "IT-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Seemanjali Sahoo",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Applied Mathematics (BAS-101)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Anesh",
+      "note": "Cell shaded red in the original"
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Signals & Systems (BEC-102)",
+      "rooms": [
+        "IT-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Surbhi Bharti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Fundamentals of Electrical Sciences Lab (BEC-105)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Seemanjali Sahoo",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Electronics Workshop Lab (BEC-103)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Trapti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 5,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Applied Mathematics (BAS-101)",
+      "rooms": [
+        "E-307"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Anesh",
+      "note": "Cell shaded red in the original"
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Electronics Workshop (BEC-103)",
+      "rooms": [
+        "IT-213"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Trapti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · ECE-AI-2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Electronics Workshop Lab (BEC-103)",
+      "rooms": [
+        "E-315"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Trapti",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Science Lab (BAS-104)",
+      "rooms": [
+        "C-114"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Bhumika Ms Aarshiya",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Environmental Science (BAS-104)",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Sweety",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Basics of Electrical Engineering (BEC-101)",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr Basant Tomar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Calculus",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Geeta Sachdev",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Web Application Development Lab (BCS-102)",
+      "rooms": [
+        "Networking Lab"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "M1: Dr. Mohit Ghai, M2: Vanshika Nailwal",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Science Lab (BAS-104)",
+      "rooms": [
+        "C-114"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr Tripti Dr Bhumika",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Calculus",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Geeta Sachdev",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Programming in C Lab (BCS-101)",
+      "rooms": [
+        "ML DL Lab"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms. Priyanka Jain",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Mr Priyank, Ms Anjali",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Web Application Development Lab (BCS-102)",
+      "rooms": [
+        "Networking Lab"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "M1: Dr. Mohit Ghai, M2: Vanshika Nailwal",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Basics of Electrical Engineering Lab (BEC-101)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Mr Basant Tomar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Calculus",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Geeta Sachdev",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Environmental Science (BAS-104)",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Sweety",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Programming in C Lab (BCS-101)",
+      "rooms": [
+        "DBMS Lab"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms. Priyanka Jain",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Programming in C (BCS-101)",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Priyanka Jain",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Calculus",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Geeta Sachdev",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 4,
+      "start": "12:00",
+      "end": "14:00",
+      "subject": "Web Application Development (BCS-102)",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Mohit Ghai",
+      "note": "Cell spans the 12-1 and 1-2 columns as drawn; 'lunch' follows in the 2-3 column"
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 4,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Environmental Science (BAS-104)",
+      "rooms": [
+        "E-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Sweety",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 4,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Basics of Electrical Engineering (BEC-101)",
+      "rooms": [
+        "E-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr Basant Tomar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Programming in C (BCS-101)",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Priyanka Jain",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 5,
+      "start": "11:00",
+      "end": "14:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Mr Priyank, Ms Anjali",
+      "note": "Cell 'CS LAB GP1/BEE LAB GP2' spans the 11-12, 12-1 and 1-2 columns as drawn"
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 5,
+      "start": "11:00",
+      "end": "15:00",
+      "subject": "Basics of Electrical Engineering Lab (BEC-101)",
+      "rooms": [
+        "E-210"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Mr Basant Tomar",
+      "note": "Drawn as 'CS LAB GP1/BEE LAB GP2' (11-2) followed by a separate 'BEE LAB GP2' cell (2-3); merged"
+    },
+    {
+      "section": "B.Tech 1st Sem · MAC",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "E-310"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr Priyank",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Engineering Mechanics Lab",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Prof. N.R.Chauhan",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Probability and Statistics Lab (BAS-103)",
+      "rooms": [
+        "M-205"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr. Bindu & Km. Ranjana",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Computer Aided Engineering Graphics Lab",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr. Tina Chaudhary",
+      "note": "Grid shows 'CAEG Gp2'; treated as the CAEG lab because it is group-wise"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Computer Aided Engineering Graphics Lab",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Prof. N.R.Chauhan",
+      "note": "Grid shows 'CAEG Gp1'; treated as the CAEG lab because it is group-wise"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Basics Electrical Engineering Lab (BEC-101)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Amanbir Gill",
+      "note": "Room not given"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Km. Ranjana",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Engineering Mechanics",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. N.R.Chauhan",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Computer Aided Engineering Graphics Lab",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr. Tina Chaudhary",
+      "note": "Grid shows 'CAEG Gp2'; treated as the CAEG lab because it is group-wise"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Sanjeev Kumar",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Engineering Mechanics",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. N.R.Chauhan",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Basics Electrical Engineering (BEC-101)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Amanbir Gill",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Computer Aided Engineering Graphics Lab",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Prof. N.R.Chauhan",
+      "note": "Grid shows 'CAEG Gp1'; treated as the CAEG lab because it is group-wise"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Engineering Mechanics Lab",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Prof. N.R.Chauhan",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Basics Electrical Engineering Lab (BEC-101)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Amanbir Gill",
+      "note": "Room not given"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 5,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Computer Aided Engineering Graphics",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. N.R.Chauhan",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 5,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Km. Ranjana",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Engineering Mechanics Lab",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Prof. N.R.Chauhan",
+      "note": "Printed 'EM Lab GP1/P&S Lab Gp2' although EM Lab GP1 also appears 9-11 the same day; transcribed as printed"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Probability and Statistics Lab (BAS-103)",
+      "rooms": [
+        "M-111"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Manisha & Km. Ranjana",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 6,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-114"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr Sanjeev Dr Saurav",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 6,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Prachi Behrani, Ms Anjali",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 6,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Sanjeev Kumar",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 6,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-114"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Sanjeev Dr Maruf",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 6,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Prachi Behrani, Ms Anjali",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Robotics and AI",
+      "day": 6,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Prachi Behrani",
+      "note": "Room not given (venue blank; legend says 'New Building')"
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Programming with Python Lab (BAI-101)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms. Shrestha (JRF)",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Web Application Development Lab (BCS-102)",
+      "rooms": [
+        "IT-212"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Priyanka Tomar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Programming with Python (BAI-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Preeti Vats",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "IT Workshop Lab (BAI-102)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms. Ruchi Bhatt",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Probability and Statistics Lab (BAS-103)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr. RajKumar Verma & Ms Astha",
+      "note": "Room not given in the cell; legend lists IT-209 (Software Engineering Lab) and IT-401 (Cyber Security Cloud Computing Lab) without a group mapping"
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Programming with Python (BAI-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Preeti Vats",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 3,
+      "start": "12:00",
+      "end": "14:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof Jyoti Sinha",
+      "note": "Cell spans the 12-1 and 1-2 columns"
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Web Application Development (BCS-102)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Priyanka Tomar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 4,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Probability and Statistics (BAS-103)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof Jyoti Sinha",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Programming with Python Lab (BAI-101)",
+      "rooms": [
+        "IT-209"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms. Shrestha (JRF)",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Web Application Development Lab (BCS-102)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Priyanka Tomar",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 5,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Maruf Chauhan",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "IT Workshop (BAI-102)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Ruchi Bhatt",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "IT Workshop Lab (BAI-102)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms. Ruchi Bhatt",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Probability and Statistics Lab (BAS-103)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr Rohit Narang & VF",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 6,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Environmental Sciences (BAS-104)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr Maruf Chauhan",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 6,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-113"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Dr Maruf Dr Saurav",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 6,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Ms Anagha E, Ms Meghal K",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 6,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Communication Skills (HMC-101)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Anagha E",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 6,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Environmental Sciences Lab (BAS-104)",
+      "rooms": [
+        "C-113"
+      ],
+      "mode": "offline",
+      "batch": "GP2",
+      "faculty": "Dr Maruf Dr Saurav",
+      "note": null
+    },
+    {
+      "section": "B.Tech 1st Sem · Cyber Security",
+      "day": 6,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Communication Skills Lab (HMC-101)",
+      "rooms": [
+        "106 Old Sciences Block"
+      ],
+      "mode": "offline",
+      "batch": "GP1",
+      "faculty": "Ms Anagha E, Ms Meghal K",
+      "note": null
+    }
+  ],
+  "uncertain": [
+    "Section names convert the printed roman numerals to digits: 'CSE-AI – (I)' became CSE-AI-1 and so on for CSE-AI-2/3 and ECE-AI-1/2. MAC, Robotics and AI, and Cyber Security are named as printed.",
+    "Several grids have red-shaded cells. Empty red cells are skipped. Red cells that contain a subject (CSE-AI-3 PS/PWP, ECE-AI-1 SS E307, ECE-AI-2 MATHS E307) are kept as classes with a note, because what the red shading means is not stated.",
+    "Course codes are normalised with a hyphen (e.g. 'BEC 105' became BEC-105, 'BEC101' became BEC-101, 'BAI102' became BAI-102).",
+    "Batch labels are normalised to GP1/GP2 (printed variously as GP1, Gp1, G1, Gr. 1). Cyber Security uses both 'Gr. 1/2' (PWP, WAD, ITW and PS labs) and 'GP1/2' (EVS and CS labs). Both are mapped to GP1/GP2, though they may not be the same split.",
+    "'106 Old Sciences Block' (the Communication Skills lab used by many sections) has no letter prefix. It is kept as printed. 'Computer Centre', 'ML DL Lab', 'DBMS Lab' and 'Networking Lab' have no room numbers and are also kept as printed.",
+    "CSE-AI-1: the legend abbreviation is PP but the grid uses PWP. Both are taken as Programming with Python (BAI-101). BEE is expanded to the legend's 'Basics of Electrical and Electronics Engineering (BEC-101)'.",
+    "CSE-AI-1 Thu 3-5 'PS' and Mon 9-11 'EVS' are 2-hour merged theory cells, transcribed as printed.",
+    "Whole-class labs with no group in the cell (CSE-AI-1 Tue PS LAB, CSE-AI-2 Mon PS Lab, ECE-AI-1 Thu PF LAB, ECE-AI-2 Mon PF Lab) are entered with batch null and the full legend faculty string.",
+    "CSE-AI-3 Tue: 'BEE LAB GP2' fills only the 1-2 cell, and 2-3 is a separate empty red cell. It is recorded as a 1-hour lab (13:00-14:00).",
+    "ECE-AI-1: the legend gives Programming Fundamentals theory in E315 (not the home E-213). Theory without an in-cell room still uses home E-213, following the transcription rule.",
+    "ECE-AI-1 CS Lab: the legend says '106 Old Sciences Block (Gp2, Gp1)' with faculty 'Ms Yashika Makkar, Ms Shikha Singh'. The full faculty string is used for both groups. The same applies to ECE-AI-2 (Ms Yashika Makkar, Ms Afrida M).",
+    "ECE-AI-1 lab rooms come from the legend: SS lab GP1 E-109A, GP2 E-106. PF lab GP1 E-109, GP2 E-106. FES lab E-210. EW lab E-315.",
+    "ECE-AI-2: the grid header says 'Venue: IT Block-213' (home IT-213), but the legend lists theory as 'Room No E213 ECE Block First Floor', and PF theory in E315. Home IT-213 is used for theory per the rule. The real theory room may be E-213.",
+    "ECE-AI-2: the legend gives SS lab rooms as 'Gp1: E109A ... Gp2 E 109A', so both groups use E-109A.",
+    "MAC: the venue says 'E310, ECE Block First Floor' (home E-310), but every theory row in the legend says 'E-206 CSE Block First Floor'. Home E-310 is used for theory per the rule. E-206 is not added as a room.",
+    "MAC: the Calculus code is printed incompletely as 'BAS-', so the subject is just 'Calculus' with no code.",
+    "MAC: grid columns are misaligned with the header. Taken literally from the drawn borders: Thu 'WebApplication Development' spans 12-2 with 'lunch' in 2-3, and Fri 'CS LAB GP1/BEE LAB GP2' spans 11-2 followed by 'BEE LAB GP2' in 2-3. BEE Lab GP2 was merged to 11-3 (4 h) and CS Lab GP1 is 11-2. These may really be 12-1/1-2 lunch and 11-1/BEE 2-3. Verify.",
+    "MAC: WAD lab faculty is printed as 'M1: Dr. Mohit Ghai, M2: Vanshika Nailwal', and it is unclear whether M1/M2 correspond to GP1/GP2. The full string is used for both.",
+    "MAC: Programming in C lab rooms are 'GP1: ML DL Lab & GP2: DBMS Lab'. The EVS lab room is from the legend 'C-114 EVS Lab'.",
+    "Robotics and AI: the venue is blank, so home is null. All theory has rooms [] with a note, because the legend only says 'New Building'. The grid has no Monday row.",
+    "Robotics and AI: 'CAEG Gp1/Gp2' cells are treated as the Computer Aided Engineering Graphics Lab (M-108), and the single whole-class 'CAEG' (Fri 12-1) as theory. CAEG and Engineering Mechanics have no course code in the legend.",
+    "Robotics and AI: Fri 3-5 is printed 'EM Lab GP1/P&S Lab Gp2' even though EM Lab GP1 is also on Fri 9-11, and EM Lab GP2 appears only on Tue. Transcribed as printed. It may be a typo for GP2.",
+    "Robotics and AI: the BEE lab has no room in the legend (rooms [] with 'Room not given'). EM lab room is M-105A (printed 'M 105 A'). PS lab GP1 is M-205 (CAD Lab), GP2 M-111 (CAM Lab).",
+    "Cyber Security: the header has an unlabelled column between 3-4 and 4-5. Cells spanning from 3-4 to the end are recorded as 15:00-17:00.",
+    "Cyber Security: in-cell lab rooms were used over the legend where they differ: PWP lab Gr.2 IT-209 (legend says DBMS Lab IT301), and WAD lab IT-212/IT-301 (legend says IT 213).",
+    "Cyber Security Wed 9-11: the PS lab Gr. 2 cell gives no room, so rooms is [] (see note).",
+    "Cyber Security CS lab: the legend '106 Old Sciences Block , G2 Room IT-310' is read as GP2 in IT-310 and GP1 in 106 Old Sciences Block.",
+    "Cyber Security Fri 'EVS' is drawn in the 9-10 slot (its right border sits slightly past the 10-11 header line). Recorded as 09:00-10:00.",
+    "Printed group clashes, kept as printed: CSE-AI-1 Thu 11-1 has both CS LAB GP1 and EVS LAB GP1. MAC Tue 3-5 has both CS LAB GP2 and WAD LAB MAC GP2. Robotics and AI Fri 9-11 has both EM Lab GP1 and BEE LAB GP1. One of each pair is probably meant for the other group.",
+    "Free-text batch faculty for group labs was taken from the legend part for that group where the legend gives a group mapping. Otherwise the full printed string is used."
+  ]
+}

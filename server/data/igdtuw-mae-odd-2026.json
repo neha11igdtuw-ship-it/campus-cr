@@ -1,0 +1,2263 @@
+{
+  "source": "Mechanical and Automation Engineering Department Time Table (2026-27), IGDTUW, w.e.f. 3rd August 2026",
+  "department": "MAE Department",
+  "rooms": [
+    {
+      "name": "M-301",
+      "kind": "classroom",
+      "department": "MAE Department"
+    },
+    {
+      "name": "M-306",
+      "kind": "classroom",
+      "department": "MAE Department"
+    },
+    {
+      "name": "M-202",
+      "kind": "classroom",
+      "department": "MAE Department"
+    },
+    {
+      "name": "M-105A",
+      "kind": "classroom",
+      "department": "MAE Department"
+    },
+    {
+      "name": "M-108",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "Machine Shop",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "Engg. Mat. Lab",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "Thermal Lab",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "CAM Lab",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "CAD Lab",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "Robotics Lab",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "COEAMS",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "COEAMS Lab 1",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "COEAMS Lab 2",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "Automobile Lab",
+      "kind": "lab",
+      "department": "MAE Department"
+    },
+    {
+      "name": "Metrology Lab",
+      "kind": "lab",
+      "department": "MAE Department"
+    }
+  ],
+  "sections": [
+    {
+      "name": "MAE 3rd Sem · MAE1",
+      "home": "M-301"
+    },
+    {
+      "name": "MAE 3rd Sem · MAE2",
+      "home": "M-301"
+    },
+    {
+      "name": "MAE 5th Sem · MAE1",
+      "home": "M-306"
+    },
+    {
+      "name": "MAE 5th Sem · MAE2",
+      "home": "M-306"
+    },
+    {
+      "name": "MAE 7th Sem · MAE1",
+      "home": "M-202"
+    },
+    {
+      "name": "MAE 7th Sem · MAE2",
+      "home": "M-202"
+    }
+  ],
+  "classes": [
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Production Technology-I Lab (BMA 201)",
+      "rooms": [
+        "Machine Shop"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Prof. Deepti Chhabra",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Production Technology-I (BMA 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Deepti Chhabra",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 1,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Thermal Engineering-I (BMA 203)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 1",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "IKS/UHV (AEC 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Robotics Lab (BMA 205)",
+      "rooms": [
+        "Robotics Lab"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Dr. Pooja Bhati",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Thermal Engineering-I Lab (BMA 203)",
+      "rooms": [
+        "Thermal Lab"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Guest Faculty 1",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Drawing Lab (BMA 204)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Dr. Pooja Bhati",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Thermal Engineering-I Lab (BMA 203)",
+      "rooms": [
+        "Thermal Lab"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Guest Faculty 1",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Interdisciplinary Course (BAI 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Robotics (BMA 205)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 2",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 2,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Thermal Engineering-I (BMA 203)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 1",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Machine Drawing Lab (BMA 204)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Ms Aditi",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Engineering Materials Lab (BMA 202)",
+      "rooms": [
+        "Engg. Mat. Lab"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Dr. Subhash Singh",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Robotics Lab (BMA 205)",
+      "rooms": [
+        "Robotics Lab"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Dr. Pooja Bhati",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Numerical Techniques for Engineers (BAS 203)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "ASH Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Engineering Materials (BMA 202)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Subhash Singh",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Production Technology-I Lab (BMA 201)",
+      "rooms": [
+        "Machine Shop"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Prof. Deepti Chhabra",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Interdisciplinary Course Lab (BAI 201)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Engineering Materials (BMA 202)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Subhash Singh",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Production Technology-I (BMA 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Deepti Chhabra",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 4,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "IKS/UHV (AEC 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Interdisciplinary Course Lab (BAI 201)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Numerical Techniques for Engineers (BAS 203)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "ASH Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Engineering Materials Lab (BMA 202)",
+      "rooms": [
+        "Engg. Mat. Lab"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Dr. Subhash Singh",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 5,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Interdisciplinary Course (BAI 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE1",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Interdisciplinary Course Lab (BAI 201)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Thermal Engineering-I Lab (BMA 203)",
+      "rooms": [
+        "Thermal Lab"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Guest Faculty 1",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Drawing Lab (BMA 204)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Ms Aditi",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "IKS/UHV (AEC 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Thermal Engineering-I (BMA 203)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 1",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Robotics (BMA 205)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 2",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Engineering Materials (BMA 202)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 2",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Database Management Systems Lab (BAI 201)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Database Management Systems (BAI 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Thermal Engineering-I (BMA 203)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 1",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Thermal Engineering-I Lab (BMA 203)",
+      "rooms": [
+        "Thermal Lab"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Guest Faculty 1",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Robotics Lab (BMA 205)",
+      "rooms": [
+        "Robotics Lab"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Dr. Tina Chaudhary",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Robotics Lab (BMA 205)",
+      "rooms": [
+        "COEAMS"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Dr. Tina Chaudhary",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "IKS/UHV (AEC 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 3,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Numerical Techniques for Engineers (BAS 203)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "ASH Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Production Technology-I (BMA 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Subhash Singh",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Engineering Materials Lab (BMA 202)",
+      "rooms": [
+        "Engg. Mat. Lab"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Ms Purnima",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Drawing Lab (BMA 204)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Ms Aditi",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Database Management Systems (BAI 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Production Technology-I Lab (BMA 201)",
+      "rooms": [
+        "Machine Shop"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Dr. Subhash Singh",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Database Management Systems Lab (BAI 201)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "CS-AI Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Numerical Techniques for Engineers (BAS 203)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "ASH Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 5,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Production Technology-I (BMA 201)",
+      "rooms": [
+        "M-301"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Subhash Singh",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Engineering Materials Lab (BMA 202)",
+      "rooms": [
+        "Engg. Mat. Lab"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Ms Purnima",
+      "note": null
+    },
+    {
+      "section": "MAE 3rd Sem · MAE2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Production Technology-I Lab (BMA 201)",
+      "rooms": [
+        "Machine Shop"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Dr. Subhash Singh",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Design (BMA 301)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 4",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Artificial Intelligence in MAE (BMA 304)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": "AI",
+      "faculty": "Dr. Pooja Bhati",
+      "note": "Elective slot AI/AM: AI and AM students meet separately"
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Automation in Manufacturing (BMA 306)",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "AM",
+      "faculty": "Guest Faculty 6",
+      "note": "Elective slot AI/AM: AI and AM students meet separately; AM room shared by MAE1+MAE2"
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 1,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Elements of CNC and Robotics Programming (BMA 308)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Automobile Engineering (BMA 302)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. V.K.Chawla",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Automobile Engineering Lab (BMA 302)",
+      "rooms": [
+        "Automobile Lab"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Dr. V.K.Chawla",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Elements of CNC and Robotics Programming Lab (BMA 308)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Artificial Intelligence in MAE Lab (BMA 304)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": "AI Group 1",
+      "faculty": "Dr. Pooja Bhati",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Automation in Manufacturing Lab (BMA 306)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "AM Group 2",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Applied Measurement & Industrial Metrology Lab (BMA 303)",
+      "rooms": [
+        "Metrology Lab"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Guest Faculty 4",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Automobile Engineering Lab (BMA 302)",
+      "rooms": [
+        "Automobile Lab"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Dr. V.K.Chawla",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Elements of CNC and Robotics Programming Lab (BMA 308)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Artificial Intelligence in MAE Lab (BMA 304)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "AI Group 2",
+      "faculty": "Dr. Pooja Bhati",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Automation in Manufacturing Lab (BMA 306)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "AM Group 1",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Applied Measurement & Industrial Metrology Lab (BMA 303)",
+      "rooms": [
+        "Metrology Lab"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Guest Faculty 4",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Automobile Engineering (BMA 302)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. V.K.Chawla",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 4,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Machine Design (BMA 301)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 4",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Applied Measurement & Industrial Metrology (BMA 303)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 4",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Elements of CNC and Robotics Programming Lab (BMA 308)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Design Lab (BMA 301)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Ms Priyanka Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Artificial Intelligence in MAE (BMA 304)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": "AI",
+      "faculty": "Dr. Pooja Bhati",
+      "note": "Elective slot AI/AM: AI and AM students meet separately"
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Automation in Manufacturing (BMA 306)",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "AM",
+      "faculty": "Guest Faculty 6",
+      "note": "Elective slot AI/AM: AI and AM students meet separately; AM room shared by MAE1+MAE2"
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Elements of CNC and Robotics Programming Lab (BMA 308)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE1",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Machine Design Lab (BMA 301)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Ms Priyanka Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Elements of CNC and Robotics Programming Lab (BMA 308)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Artificial Intelligence in MAE (BMA 304)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "AI",
+      "faculty": "Dr. Shipra Aggarwal",
+      "note": "Elective slot AI/AM: AI and AM students meet separately"
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Automation in Manufacturing (BMA 306)",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "AM",
+      "faculty": "Guest Faculty 6",
+      "note": "Elective slot AI/AM: AI and AM students meet separately; AM room shared by MAE1+MAE2"
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 1,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Automobile Engineering (BMA 302)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 6",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Elements of CNC and Robotics Programming Lab (BMA 308)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 1,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Automobile Engineering (BMA 302)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 6",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Applied Measurement & Industrial Metrology Lab (BMA 303)",
+      "rooms": [
+        "Metrology Lab"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Artificial Intelligence in MAE Lab (BMA 304)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": "AI Group 3",
+      "faculty": "Dr. Shipra Aggarwal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Automation in Manufacturing Lab (BMA 306)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "AM Group 2",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 2,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Applied Measurement & Industrial Metrology (BMA 303)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Elements of CNC and Robotics Programming (BMA 308)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Machine Design Lab (BMA 301)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Ms Priyanka Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Elements of CNC and Robotics Programming Lab (BMA 308)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Design (BMA 301)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 4",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Artificial Intelligence in MAE Lab (BMA 304)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": "AI Group 4",
+      "faculty": "Dr. Shipra Aggarwal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Automation in Manufacturing Lab (BMA 306)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "AM Group 1",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Machine Design (BMA 301)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 4",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Machine Design Lab (BMA 301)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Ms Priyanka Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 4,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Applied Measurement & Industrial Metrology (BMA 303)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Applied Measurement & Industrial Metrology Lab (BMA 303)",
+      "rooms": [
+        "Metrology Lab"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 5,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Automobile Engineering (BMA 302)",
+      "rooms": [
+        "M-306"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 6",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Artificial Intelligence in MAE (BMA 304)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "AI",
+      "faculty": "Dr. Shipra Aggarwal",
+      "note": "Elective slot AI/AM: AI and AM students meet separately"
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Automation in Manufacturing (BMA 306)",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "AM",
+      "faculty": "Guest Faculty 6",
+      "note": "Elective slot AI/AM: AI and AM students meet separately; AM room shared by MAE1+MAE2"
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Elements of CNC and Robotics Programming Lab (BMA 308)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Guest Faculty 7",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Automobile Engineering Lab (BMA 302)",
+      "rooms": [
+        "Automobile Lab"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Guest Faculty 6",
+      "note": null
+    },
+    {
+      "section": "MAE 5th Sem · MAE2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Automobile Engineering Lab (BMA 302)",
+      "rooms": [
+        "Automobile Lab"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Guest Faculty 6",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 1,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Machine Learning for Mechanical Engineers (BMA-433)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Mechatronics (BMA-403)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Manoj Soni",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Machine Learning for Mechanical Engineers (BMA-433)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Finite Element Analysis (BMA-401)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shipra Aggarwal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Sustainable & Green Manufacturing Lab (BMA-431)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": "SGM Group 1",
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Machine Learning for Mechanical Engineers Lab (BMA-433)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "ML Group 2",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Mechatronics (BMA-403)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Manoj Soni",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Sustainable & Green Manufacturing (BMA-431)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Finite Element Analysis Lab (BMA-401)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Dr. Shipra Aggarwal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Internet of Things (BMA-402)",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "IOT",
+      "faculty": "Dr. Tina Chaudhary",
+      "note": "Elective slot IOT/FMS: IOT and FMS students meet separately"
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Flexible Manufacturing Systems (BMA-419)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": "FMS",
+      "faculty": "Dr. V.K.Chawla",
+      "note": "Elective slot IOT/FMS: IOT and FMS students meet separately; FMS room shared by MAE1+MAE2"
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Finite Element Analysis (BMA-401)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shipra Aggarwal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Sustainable & Green Manufacturing Lab (BMA-431)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": "SGM Group 2",
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Machine Learning for Mechanical Engineers Lab (BMA-433)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "ML Group 1",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 4,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Sustainable & Green Manufacturing (BMA-431)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": "SGM",
+      "faculty": "Prof. Arvind Jayant",
+      "note": "Split slot printed 'SGM (Room M-202)/ ML (Room M-108)'"
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 4,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Machine Learning for Mechanical Engineers (BMA-433)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "ML",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": "Split slot printed 'SGM (Room M-202)/ ML (Room M-108)'"
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 4,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Sustainable & Green Manufacturing (BMA-431)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Internet of Things Lab (BMA-402)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "IOT Group 1",
+      "faculty": "Dr. Tina Chaudhary",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Flexible Manufacturing Systems Lab (BMA-419)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "FMS Group 2",
+      "faculty": "Dr. V.K.Chawla",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Finite Element Analysis Lab (BMA-401)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Dr. Shipra Aggarwal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Mechatronics Lab (BMA-403)",
+      "rooms": [
+        "Robotics Lab"
+      ],
+      "mode": "offline",
+      "batch": "M2",
+      "faculty": "Prof. Manoj Soni",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Internet of Things (BMA-402)",
+      "rooms": [
+        "M-105A"
+      ],
+      "mode": "offline",
+      "batch": "IOT",
+      "faculty": "Dr. Tina Chaudhary",
+      "note": "Elective slot IOT/FMS: IOT and FMS students meet separately"
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Flexible Manufacturing Systems (BMA-419)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": "FMS",
+      "faculty": "Dr. V.K.Chawla",
+      "note": "Elective slot IOT/FMS: IOT and FMS students meet separately; FMS room shared by MAE1+MAE2"
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Mechatronics Lab (BMA-403)",
+      "rooms": [
+        "Robotics Lab"
+      ],
+      "mode": "offline",
+      "batch": "M1",
+      "faculty": "Prof. Manoj Soni",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Internet of Things Lab (BMA-402)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "IOT Group 2",
+      "faculty": "Dr. Tina Chaudhary",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE1",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Flexible Manufacturing Systems Lab (BMA-419)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "FMS Group 1",
+      "faculty": "Dr. V.K.Chawla",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 1,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Machine Learning for Mechanical Engineers (BMA-433)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Sustainable & Green Manufacturing Lab (BMA-431)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": "SGM Group 3",
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Machine Learning for Mechanical Engineers (BMA-433)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Sustainable & Green Manufacturing (BMA-431)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Machine Learning for Mechanical Engineers Lab (BMA-433)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "ML Group 2",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 2,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Mechatronics (BMA-403)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 2",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 2,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Finite Element Analysis (BMA-401)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Pankaj Tomar",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Finite Element Analysis Lab (BMA-401)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Dr. Pankaj Tomar",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Mechatronics Lab (BMA-403)",
+      "rooms": [
+        "Robotics Lab"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Guest Faculty 2",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Sustainable & Green Manufacturing (BMA-431)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Sustainable & Green Manufacturing Lab (BMA-431)",
+      "rooms": [
+        "CAM Lab"
+      ],
+      "mode": "offline",
+      "batch": "SGM Group 4",
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Finite Element Analysis (BMA-401)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Pankaj Tomar",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Sustainable & Green Manufacturing (BMA-431)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Arvind Jayant",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Internet of Things (BMA-402)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "IOT",
+      "faculty": "Prof. Deepti Chhabra",
+      "note": "Elective slot IOT/FMS: IOT and FMS students meet separately"
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Flexible Manufacturing Systems (BMA-419)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": "FMS",
+      "faculty": "Dr. V.K.Chawla",
+      "note": "Elective slot IOT/FMS: IOT and FMS students meet separately; FMS room shared by MAE1+MAE2"
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Machine Learning for Mechanical Engineers Lab (BMA-433)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "ML Group 1",
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Mechatronics (BMA-403)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Guest Faculty 2",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Finite Element Analysis Lab (BMA-401)",
+      "rooms": [
+        "CAD Lab"
+      ],
+      "mode": "offline",
+      "batch": "M4",
+      "faculty": "Dr. Pankaj Tomar",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Mechatronics Lab (BMA-403)",
+      "rooms": [
+        "Robotics Lab"
+      ],
+      "mode": "offline",
+      "batch": "M3",
+      "faculty": "Guest Faculty 2",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 4,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Machine Learning for Mechanical Engineers (BMA-433)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Deepti Jaiswal",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Internet of Things Lab (BMA-402)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "IOT Group 1",
+      "faculty": "Prof. Deepti Chhabra",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Flexible Manufacturing Systems Lab (BMA-419)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "FMS Group 1",
+      "faculty": "Dr. V.K.Chawla",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Internet of Things (BMA-402)",
+      "rooms": [
+        "M-108"
+      ],
+      "mode": "offline",
+      "batch": "IOT",
+      "faculty": "Prof. Deepti Chhabra",
+      "note": "Elective slot IOT/FMS: IOT and FMS students meet separately"
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Flexible Manufacturing Systems (BMA-419)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": "FMS",
+      "faculty": "Dr. V.K.Chawla",
+      "note": "Elective slot IOT/FMS: IOT and FMS students meet separately; FMS room shared by MAE1+MAE2"
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 5,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Major Project (BMA-451)",
+      "rooms": [
+        "M-202"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "MAE Faculty",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Internet of Things Lab (BMA-402)",
+      "rooms": [
+        "COEAMS Lab 2"
+      ],
+      "mode": "offline",
+      "batch": "IOT Group 2",
+      "faculty": "Prof. Deepti Chhabra",
+      "note": null
+    },
+    {
+      "section": "MAE 7th Sem · MAE2",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Flexible Manufacturing Systems Lab (BMA-419)",
+      "rooms": [
+        "COEAMS Lab 1"
+      ],
+      "mode": "offline",
+      "batch": "FMS Group 2",
+      "faculty": "Dr. V.K.Chawla",
+      "note": null
+    }
+  ],
+  "uncertain": [
+    "Each semester has two printed grids (MAE-1 and MAE-2); sections are named 'MAE 3rd Sem · MAE1' etc. Both 3rd-sem grids print Room M-301, both 5th-sem grids M-306, both 7th-sem grids M-202, so MAE1 and MAE2 theory classes share a home room.",
+    "Machine Drawing Lab (3rd sem) venue is printed as 'EG Lab'; mapped to room M-108 because the 5th/7th-sem notes print 'M-108 (EG Lab)'. M-108 is recorded as kind 'lab'.",
+    "3rd-sem MAE2 Robotics lab venue for batch M3 is printed as just 'COEAMS'; kept as a separate room 'COEAMS' because it is unclear whether it is COEAMS Lab 1 or Lab 2. 'COEAMS Lab1'/'COEAMS Lab2' normalised to 'COEAMS Lab 1'/'COEAMS Lab 2'.",
+    "Legend lists 'Robotics Lab (ROB)' with both theory and lab faculty; the plain 'ROB' cells are recorded as theory 'Robotics (BMA 205)' in the home room, 'ROB LAB' cells as 'Robotics Lab (BMA 205)'.",
+    "3rd-sem MAE2 legend names BAI 201 'Database Management Systems (IDC)' while MAE1 names it 'Interdisciplinary Course (IDC)'; each section uses its own legend.",
+    "IKS/UHV (AEC 201) has no faculty in the legend; faculty left null. Disaster Management/NCC (AEC 301) is in the 5th-sem legends but appears in no grid cell, so no classes were created.",
+    "3rd-sem MAE2 Wednesday 3-5 PM shows only 'EM LAB M4' (no partner batch for M3).",
+    "Machine Design (BMA 301) lab has no venue in the 5th-sem legends; those lab sessions have rooms [] with 'Room not given'.",
+    "5th-sem MAE2 legend gives AI lab venue only as 'CAM Lab' (no group split), used for AI Groups 3 and 4. AI/AM and IOT/FMS elective slots are split into two entries with batch 'AI'/'AM' or 'IOT'/'FMS' using the room note under each grid.",
+    "AM lab Groups 1/2 and IOT/FMS/SGM/ML lab groups appear at the same times in both MAE1 and MAE2 grids (e.g. AM lab Group 2 Tue 11-1 in both); they look like cross-section groups but are recorded once per grid as printed.",
+    "7th-sem MAE1 Thursday 1-2 PM prints 'SGM (Room M-202)/ ML (Room M-108)'; recorded as two entries with batch 'SGM'/'ML'.",
+    "7th-sem MAE2 legend marks subjects '(T+P)'; the suffix was dropped from subject names. Major Project (Fri 2-3, MAE2) placed in the home room with faculty 'MAE Faculty'.",
+    "5th-sem MAE2 Monday CNC lab (M4) spans 1-3 PM, i.e. across the usual lunch hour; recorded as printed. Pages 4-6 headers read 'Time Table (2025-26)' although w.e.f. 3rd August 2026."
+  ]
+}

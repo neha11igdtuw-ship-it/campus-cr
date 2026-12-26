@@ -1,0 +1,2832 @@
+{
+  "source": "IT DEPT Time Table AUG-DEC 2026 (FINAL) — TIME TABLE (DEPARTMENT OF IT), AUG-DEC 2026, Information Technology Department, IGDTUW; w.e.f. 3rd Aug 2026",
+  "department": "IT Department",
+  "rooms": [
+    {
+      "name": "IT-205",
+      "kind": "classroom",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-209",
+      "kind": "lab",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-212",
+      "kind": "lab",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-301",
+      "kind": "lab",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-305",
+      "kind": "classroom",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-309",
+      "kind": "classroom",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-310",
+      "kind": "lab",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-311",
+      "kind": "classroom",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-312",
+      "kind": "classroom",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-313",
+      "kind": "lab",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-401",
+      "kind": "lab",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-405",
+      "kind": "classroom",
+      "department": "IT Department"
+    },
+    {
+      "name": "IT-409",
+      "kind": "classroom",
+      "department": "IT Department"
+    }
+  ],
+  "sections": [
+    {
+      "name": "IT 7th Sem · IT",
+      "home": null
+    },
+    {
+      "name": "AI&ML 7th Sem · AIML",
+      "home": null
+    },
+    {
+      "name": "IT 5th Sem · IT1",
+      "home": "IT-405"
+    },
+    {
+      "name": "IT 5th Sem · IT2",
+      "home": "IT-405"
+    },
+    {
+      "name": "AI&ML 5th Sem · AIML",
+      "home": "IT-312"
+    },
+    {
+      "name": "IT 3rd Sem · IT1",
+      "home": "IT-205"
+    },
+    {
+      "name": "IT 3rd Sem · IT2",
+      "home": "IT-205"
+    },
+    {
+      "name": "AI&ML 3rd Sem · AIML",
+      "home": "IT-405"
+    },
+    {
+      "name": "MCA 3rd Sem · IT",
+      "home": null
+    },
+    {
+      "name": "MTech CS 3rd Sem · CS",
+      "home": "IT-309"
+    }
+  ],
+  "classes": [
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Software Testing (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. R.K Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Cyber Security Forensic",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shivangi Batra",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 1,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Software Testing Lab (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Prof. R.K Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 2,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Mobile Computing (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Sudhir",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Cyber Security Forensic",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Shivangi Batra",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Software Testing Lab (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Prof. R.K Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 3,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Mobile Computing (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Sudhir",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Mobile Computing Lab (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Mr. Sudhir",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Software Testing (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. R.K Singh",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Soft Computing Lab (BIT-405)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Nonita Sharma",
+      "note": "Elective; Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Soft Computing (BIT-405)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Nonita Sharma",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Mobile Computing Lab (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Mr. Sudhir",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Soft Computing Lab (BIT-405)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Nonita Sharma",
+      "note": "Elective; Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 5,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Cyber Security Forensic Lab",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms. Shivangi Batra",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Soft Computing (BIT-405)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Nonita Sharma",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 7th Sem · IT",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Cyber Security Forensic Lab",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms. Shivangi Batra",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Recent Trends in AI Lab (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "Ms. Richa Sharma(JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Parallel and Distributed AI Lab (BAI-411)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. H",
+      "faculty": "Ms. Kanika Chauhan",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Recent Trends in AI (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Richa Sharma(JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 1,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Recent Trends in AI Lab (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. H",
+      "faculty": "Ms. Richa Sharma(JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 1,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Parallel and Distributed AI Lab (BAI-411)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "Ms. Kanika Chauhan",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Big Data Analytics (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Geetika (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Applications of Machine Learning in Cyber Security Lab (BAM-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms. Urmila(JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Recent Trends in AI (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Richa Sharma(JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Applications of Machine Learning in Cyber Security (BAM-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Gaurav Indra",
+      "note": "Elective option, runs in parallel with Soft Computing; Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Soft Computing (BIT-405)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Nonita Sharma",
+      "note": "Elective option, runs in parallel with Applications of ML in Cyber Security; Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Parallel and Distributed AI (BAI-411)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Kanika Chauhan",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Big Data Analytics (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Geetika (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Multimodal Data Processing (BAI-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Parul Rathee (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Soft Computing Lab (BIT-405)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "Dr. Nonita Sharma",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Applications of Machine Learning in Cyber Security (BAM-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Gaurav Indra",
+      "note": "Elective option, runs in parallel with Soft Computing; Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Soft Computing (BIT-405)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Nonita Sharma",
+      "note": "Elective option, runs in parallel with Applications of ML in Cyber Security; Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 3,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Parallel and Distributed AI (BAI-411)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Kanika Chauhan",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 3,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Multimodal Data Processing (BAI-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Parul Rathee (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Multimodal Data Processing Lab (BAI-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "Ms. Parul Rathee (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Big Data Analytics Lab (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. H",
+      "faculty": "Ms. Geetika (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 4,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Soft Computing (BIT-405)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Nonita Sharma",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 4,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Applications of Machine Learning in Cyber Security (BAM-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Gaurav Indra",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 4,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Big Data Analytics (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Geetika (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 5,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Recent Trends in AI (BIT-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Richa Sharma(JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 5,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Parallel and Distributed AI (BAI-411)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Kanika Chauhan",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 5,
+      "start": "12:00",
+      "end": "14:00",
+      "subject": "Applications of Machine Learning in Cyber Security Lab (BAM-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms. Urmila(JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 5,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Big Data Analytics Lab (BIT-403)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "Ms. Geetika (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 7th Sem · AIML",
+      "day": 5,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Multimodal Data Processing Lab (BAI-401)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. H",
+      "faculty": "Ms. Parul Rathee (JRF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 1,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Competitive Coding (BIT 307)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Java Programming (BIT 302)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Monika(JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Social Network and Mining (BIT-304)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Jyoti Shokeen",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 2,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Java Programming (BIT 302)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Monika(JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Artificial Intelligence Lab (BAI 202)",
+      "rooms": [
+        "IT-212"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Kamal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT 301)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms. Pallavi Yadav",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 2,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Artificial Intelligence (BAI 202)",
+      "rooms": [
+        "IT-311"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Kamal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 3,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Disaster Management (AEC 301)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 3,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Data Communication and Computer Networks (BIT 301)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Brijesh",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Social Network and Mining Lab (BIT-304)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Jyoti Shokeen",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Artificial Intelligence Lab (BAI 202)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Kamal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Competitive Coding Lab (BIT 307)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Disaster Management (AEC 301)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Social Network and Mining Lab (BIT-304)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Jyoti Shokeen",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Java Programming Lab (BIT 302)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms. Monika(JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Social Network and Mining (BIT-304)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Jyoti Shokeen",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 4,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Artificial Intelligence (BAI 202)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Kamal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Java Programming Lab (BIT 302)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms. Monika(JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT 301)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms. Kritika yadav",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Communication and Computer Networks (BIT 301)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Brijesh",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT1",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Competitive Coding Lab (BIT 307)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Social Network and Mining Lab (BIT-304)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Jyoti Shokeen",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT 301)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Deepak Kumar Sharma",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Competitive Coding (BIT 307)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Artificial Intelligence (BAI 202)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Kamal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 1,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Data Communication and Computer Networks (BIT 301)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Deepak Kumar Sharma",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 1,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Disaster Management (AEC 301)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Java Programming Lab (BIT 302)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms. Aditi (JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Social Network and Mining (BIT-304)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Jyoti Shokeen",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Social Network and Mining Lab (BIT-304)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Jyoti Shokeen",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 3,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Disaster Management (AEC 301)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 3,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Artificial Intelligence (BAI 202)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Kamal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Communication and Computer Networks (BIT 301)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Deepak Kumar Sharma",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Competitive Coding Lab (BIT 307)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 3,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Social Network and Mining (BIT-304)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Jyoti Shokeen",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Artificial Intelligence (BAI 202)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Kamal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Java Programming (BIT 302)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Aditi (JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Artificial Intelligence Lab (BAI 202)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Kamal",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Java Programming Lab (BIT 302)",
+      "rooms": [
+        "IT-212"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms. Aditi (JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 4,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Java Programming (BIT 302)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Aditi (JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Artificial Intelligence Lab (BAI 202)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms. Pranjal",
+      "note": "Cell also says (VF)"
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Communication and Computer Networks Lab (BIT 301)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Deepak Kumar Sharma",
+      "note": null
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Competitive Coding Lab (BIT 307)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 5th Sem · IT2",
+      "day": 5,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Java Programming (BIT 302)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Aditi (JRF)",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Learning Lab (BAI 301)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "Ms Ananya Tomar",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Java Programming Lab (BIT 302)",
+      "rooms": [
+        "IT-209"
+      ],
+      "mode": "offline",
+      "batch": "Gr. H",
+      "faculty": "MS. Rishita(JRF)",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Java Programming (BIT 302)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "MS. Rishita(JRF)",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Machine Learning (BAI 301)",
+      "rooms": [
+        "IT-312"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Ananya Tomar",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 1,
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Competitive Coding (BIT 307)",
+      "rooms": [
+        "IT-312"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Machine Learning Lab (BAI 301)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. H",
+      "faculty": "Ms Ananya Tomar",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Java Programming Lab (BIT 302)",
+      "rooms": [
+        "IT-209"
+      ],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "MS. Rishita(JRF)",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Software Engineering Lab (BIT 205)",
+      "rooms": [
+        "IT-209"
+      ],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "Prof. R.K Singh",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Social Network and Mining Lab (BIT-304)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "Gr. H",
+      "faculty": "Dr. Rishabh Kaushal",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 2,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Social Network and Mining (BIT-304)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Rishabh Kaushal",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Java Programming (BIT 302)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "MS. Rishita(JRF)",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Software Engineering (BIT 205)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. R.K Singh",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Competitive Coding Lab (BIT 307)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": "Room not given"
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 4,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Software Engineering (BIT 205)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. R.K Singh",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Software Engineering Lab (BIT 205)",
+      "rooms": [
+        "IT-209"
+      ],
+      "mode": "offline",
+      "batch": "Gr. G",
+      "faculty": "Prof. R.K Singh",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Social Network and Mining Lab (BIT-304)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": "Gr. H",
+      "faculty": "Dr. Rishabh Kaushal",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Social Network and Mining (BIT-304)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Rishabh Kaushal",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Disaster Management (AEC 301)",
+      "rooms": [
+        "IT-312"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Machine Learning (BAI 301)",
+      "rooms": [
+        "IT-305"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms Ananya Tomar",
+      "note": null
+    },
+    {
+      "section": "AI&ML 5th Sem · AIML",
+      "day": 5,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Competitive Coding Lab (BIT 307)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta Jindal",
+      "note": "Room not given"
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 1,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Discrete Mathematics (BAS 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Rashmi Raj(VF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Structure and Algorithm Lab (BIT 201)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Bhawna Narwal",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ipshita(SRF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-209"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ipshita(SRF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Database Management Systems Lab (BAI 201)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Prof. Arun Sharma",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Ergonomics (Interdisciplinary) (BMA 216)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Gaurav(VF)",
+      "note": "Combined class IT1 + IT2"
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Ergonomics (Interdisciplinary) (BMA 216)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Gaurav(VF)",
+      "note": "Combined class IT1 + IT2"
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Structure and Algorithm (BIT 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 2,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Discrete Mathematics (BAS 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Rashmi Raj(VF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Data Structure and Algorithm (BIT 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Shweta",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Database Management Systems (BAI 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Arun Sharma",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Database Management Systems Lab (BAI 201)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Prof. Arun Sharma",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 4,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Discrete Mathematics (BAS 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Rashmi Raj(VF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Database Management Systems (BAI 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Arun Sharma",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ipshita(SRF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Structure and Algorithm Lab (BIT 201)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Bhawna Narwal",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-209"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ipshita(SRF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 5,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Open Source Technologies (BIT 203)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Praveen",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT1",
+      "day": 6,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "IKS (AEC 201)",
+      "rooms": [],
+      "mode": "online",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms.Pratishtha(JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 1,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Operations Management",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Discrete Mathematics (BAS 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Mohona Ghosh",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Database Management Systems (BAI 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Nidhi Arora",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Operations Management",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": "Elective option, runs in parallel with Ergonomics"
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Ergonomics (Interdisciplinary) (BMA 216)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Gaurav(VF)",
+      "note": "Combined class IT1 + IT2; Elective option, runs in parallel with Operations Management"
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Ergonomics (Interdisciplinary) (BMA 216)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Gaurav(VF)",
+      "note": "Combined class IT1 + IT2"
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Data Structure and Algorithm (BIT 201)",
+      "rooms": [
+        "IT-311"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-212"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms.Pratishtha(JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms.Pratishtha(JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 3,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Data Structure and Algorithm (BIT 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Database Management Systems Lab (BAI 201)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms. Nidhi Arora",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Data Structure and Algorithm Lab (BIT 201)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-301"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms.Pratishtha(JRF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Operations Management",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Database Management Systems Lab (BAI 201)",
+      "rooms": [
+        "IT-209"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms. Nidhi Arora",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Data Structure and Algorithm Lab (BIT 201)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Open Source Technologies (BIT 203)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Praveen(VF)",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 5,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Discrete Mathematics (BAS 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Mohona Ghosh",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 5,
+      "start": "12:00",
+      "end": "14:00",
+      "subject": "Database Management Systems (BAI 201)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Nidhi Arora",
+      "note": null
+    },
+    {
+      "section": "IT 3rd Sem · IT2",
+      "day": 6,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "IKS (AEC 201)",
+      "rooms": [],
+      "mode": "online",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Discrete Mathematics (BAS 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Rashmi Raj(VF)",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 1,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Ergonomics (Interdisciplinary) (BMA 216)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Gaurav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Gaurav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Data Structure and Algorithm (BIT 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Discrete Mathematics (BAS 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Rashmi Raj(VF)",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Database Management Systems Lab (BAI 201)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Prof. Kalpana Yadav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Gaurav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Ergonomics (Interdisciplinary) (BMA 216)",
+      "rooms": [
+        "IT-205"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Gaurav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Gaurav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Data Structure and Algorithm Lab (BIT 201)",
+      "rooms": [
+        "IT-310"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 3,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Database Management Systems (BAI 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Kalpana Yadav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Open Source Technologies Lab (BIT 203)",
+      "rooms": [
+        "IT-313"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Gaurav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Database Management Systems (BAI 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Kalpana Yadav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Data Structure and Algorithm (BIT 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Database Management Systems Lab (BAI 201)",
+      "rooms": [
+        "IT-401"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Prof. Kalpana Yadav",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Open Source Technologies (BIT 203)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Praveen(VF)",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Data Structure and Algorithm Lab (BIT 201)",
+      "rooms": [
+        "IT-212"
+      ],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 5,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Data Structure and Algorithm (BIT 201)",
+      "rooms": [
+        "IT-405"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Alongbar Wary",
+      "note": null
+    },
+    {
+      "section": "AI&ML 3rd Sem · AIML",
+      "day": 6,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "IKS (AEC 201)",
+      "rooms": [],
+      "mode": "online",
+      "batch": null,
+      "faculty": "VF",
+      "note": null
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 1,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Financial Reporting and Analysis (HMC-203)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 1,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Software Testing and Quality Assurance (MCA-205)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Ankita",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Design and Analysis of Algorithms Lab (MCA-201)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms. Pushpa",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Software Testing and Quality Assurance Lab (MCA-205)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Ankita",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 1,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Design and Analysis of Algorithms (MCA-201)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Deepak",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 1,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Web-based Programming Lab (MCA-223)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Mohona",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 2,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Financial Reporting and Analysis (HMC-203)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 2,
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Design and Analysis of Algorithms (MCA-201)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Deepak",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Software Testing and Quality Assurance Lab (MCA-205)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Ankita",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Design and Analysis of Algorithms Lab (MCA-201)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Deepak",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 2,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Cloud Computing and IOT (MCA-213)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Deepika Suhaag",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 2,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Big Data and NoSQL (MCA-203)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Sudhir",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 2,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Big Data and NoSQL Lab (MCA-203)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Sudhir",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Cloud Computing and IOT Lab (MCA-213)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Ms. Deepika Suhaag",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Cyber Security Lab (MCA-207)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Bhawna Narwal",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 3,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Design and Analysis of Algorithms (MCA-201)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Deepak",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 3,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Web-based Programming (MCA-223)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms.Jyoti Sharma(VF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Financial Reporting and Analysis (HMC-203)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "VF",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 4,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Big Data and NoSQL (MCA-203)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Sudhir",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 4,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Cloud Computing and IOT (MCA-213)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Deepika Suhaag",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Cyber Security (MCA-207)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Bhawna Narwal",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 4,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Cloud Computing and IOT Lab (MCA-213)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Ms. Deepika Suhaag",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 5,
+      "start": "10:00",
+      "end": "12:00",
+      "subject": "Software Testing and Quality Assurance (MCA-205)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Ankita",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 5,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Web-based Programming (MCA-223)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms.Jyoti Sharma(VF)",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 5,
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Cloud Computing and IOT (MCA-213)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ms. Deepika Suhaag",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 5,
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Cyber Security (MCA-207)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Bhawna Narwal",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Big Data and NoSQL Lab (MCA-203)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 1",
+      "faculty": "Dr. Sudhir",
+      "note": "Room not given"
+    },
+    {
+      "section": "MCA 3rd Sem · IT",
+      "day": 5,
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "Web-based Programming Lab (MCA-223)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "Gr. 2",
+      "faculty": "Dr. Mohona",
+      "note": "Room not given"
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Ethical Hacking (MIS-201)",
+      "rooms": [
+        "IT-309"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Anoop Girdhar(VF)",
+      "note": null
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Dissertation – I (MIS-251)",
+      "rooms": [
+        "IT-309"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "IT",
+      "note": null
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Dissertation – I (MIS-251)",
+      "rooms": [
+        "IT-309"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "IT",
+      "note": null
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 3,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Blockchain Fundamentals (MIS-211)",
+      "rooms": [
+        "IT-309"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Gaurav Indra",
+      "note": null
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Ethical Hacking (MIS-201)",
+      "rooms": [
+        "IT-309"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Anoop Girdhar(VF)",
+      "note": null
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 4,
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Blockchain Fundamentals (MIS-211)",
+      "rooms": [
+        "IT-309"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Gaurav Indra",
+      "note": null
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 4,
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Blockchain Fundamentals Lab (MIS-211)",
+      "rooms": [
+        "IT-409"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Gaurav Indra",
+      "note": null
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 5,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Dissertation – I (MIS-251)",
+      "rooms": [
+        "IT-309"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "IT",
+      "note": null
+    },
+    {
+      "section": "MTech CS 3rd Sem · CS",
+      "day": 5,
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Dissertation – I (MIS-251)",
+      "rooms": [
+        "IT-309"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "IT",
+      "note": null
+    }
+  ],
+  "uncertain": [
+    "Skipped MCA 1st Semester (Room IT-311, w.e.f. 11th Aug 2026) and M.Tech(CS) 1st Semester (Room 309, w.e.f. 11th Aug 2026) grids because they are 1st-semester grids.",
+    "IT 7th Sem (IT), AI&ML 7th Sem (AI/ML) and MCA 3rd Sem (IT) grids print no home room; home set to null and their theory classes have rooms [] with note 'Room not given'.",
+    "Labs with no room in the cell and only 'IT Dept' as legend venue (e.g. Competitive Coding Lab in all 5th-sem grids, all 7th-sem labs, all MCA 3rd-sem labs) have rooms [] and note 'Room not given'.",
+    "IT 7th Sem legend gives Cyber Security Forensic (CSF) the incomplete code 'BIT-'; subject written without a code.",
+    "AI&ML 7th Sem legend truncates BAI-411 as 'Parallel and Distributed A'; used 'Parallel and Distributed AI' as written in the grid cells. Recent Trends in AI (BIT-401) and Big Data Analytics (BIT-403) share codes with IT 7th-sem Mobile Computing / Software Testing as printed.",
+    "AI&ML 7th Sem cells 'Appl. MLCS/Soft Comp.' (Tue 11-12, Wed 14-15) read as two parallel elective options, so two entries each with batch null; IT 3rd Sem IT2 Mon 15-17 'OM(IT-405)/Ergonomics(IT-409)(IT1 + IT2)' handled the same way.",
+    "Batch codes use the printed group labels: 'Gr. 1'/'Gr. 2' and 'Gr. G'/'Gr. H' (7th AI/ML and 5th AIML use both kinds in the same grid, e.g. Applications of ML in CS Lab Gr. 1/Gr. 2).",
+    "Cells without the word 'lab' read as labs because they are 2-hour group sessions in lab rooms paired with another group's lab: IT 5th IT2 Mon 11-13 'DCCN Gr. 1(room no 313)'; AI&ML 5th Mon/Tue 9-11 'JavaProgramming Gr. H/G(IT-209)'; IT 3rd IT2 Mon 9-11 'OST Gr. 2(room no 301)(Ms. Pratishtha)'.",
+    "Room numbers written without prefix (e.g. 'room no 212', '310', '313', '(405)', 'Room No. 312') canonicalised to IT-xxx since the same rooms appear elsewhere as IT-212, IT-310, IT-313 etc.",
+    "IT 5th IT2 Fri 9-11 'AI Lab Gr. 2(VF)(IT-401)': faculty taken from the legend (Gr. 2 lab - Ms. Pranjal); the cell's '(VF)' kept in note.",
+    "DAA lab faculty for MCA 3rd: Gr. 1 Ms. Pushpa, Gr. 2 Dr. Deepak (per legend); DCCN lab faculty for IT 5th IT1: Gr. 1 Ms. Pallavi Yadav, Gr. 2 Ms. Kritika yadav. STQA/BD/CC&IOT/CS labs use the single 'Theory and lab' faculty.",
+    "AI&ML 3rd Sem legend lists Ergonomics with no code and faculty 'Mr. Gaurav'; used code BMA 216 from the IT1/IT2 legends of the same PDF. Operations Management (IT 3rd IT2) has no code in the legend, so none appended.",
+    "MCA 3rd Sem: Web based programming Lab is printed for Gr. 2 on both Mon 15-17 and Fri 15-17 (no Gr. 1 slot); transcribed as printed.",
+    "AI&ML 5th Sem: Tue 11-13 and Thu 11-13 both read 'Software Engg. Lab Gr. G / SNM lab Gr. H' (no swapped Gr. H/G slot); transcribed as printed.",
+    "AI&ML 3rd Sem Wed: OST Lab Gr. 2 (room 313) appears both 9-11 (paired with DSA Lab Gr. 1) and 15-17; OST Lab Gr. 1 appears Mon 15-17 and Tue 13-15. Transcribed as printed.",
+    "IT 5th IT1 and IT2 both print Room No. 405 as home, and AI&ML 3rd Sem also prints Room 405; this causes IT-405 double bookings (e.g. Mon 14-15 IT1 SNM vs IT2 AI; Wed 9-11 both 5th-sem sections; Tue 11-13 IT2 SNM vs AI&ML 3rd DSA/DM; Mon 15-17 IT2 DCCN/DM vs IT 3rd IT2 OM). IT 3rd IT1 and IT2 both print IT-205 as home. Kept as printed.",
+    "Other room clashes as printed: IT-311 Tue 14-15 (IT 5th IT1 AI vs IT 3rd IT2 DSA); IT-205 Thu 15-16 (IT 5th IT1 AI vs IT 3rd IT2 OST), Thu 12-13 (IT 5th IT2 Java vs IT 3rd IT1 DBMS), Wed 11-12 and Thu 10-11 (AI&ML 5th SE vs IT 3rd IT1); IT-409 Thu 11-12 (AI&ML 5th SNM Lab Gr. H vs IT 3rd IT2 OM).",
+    "Ergonomics (IT1 + IT2) is printed in both IT 3rd-sem grids (Mon 15-17 IT-409, Tue 9-11 IT-405); entered in each section with note 'Combined class IT1 + IT2', so the same room/time appears twice.",
+    "IT-409 is used for both theory (6 entries) and labs (4 entries); listed as kind 'classroom'. All other rooms classified by how they are used.",
+    "Faculty 'VF' (visiting faculty) and 'IT' (Dissertation – I) kept as printed. 'IKS' kept as the subject name because the legend gives no expansion.",
+    "Source w.e.f. date is 3rd Aug 2026 for all included grids."
+  ]
+}

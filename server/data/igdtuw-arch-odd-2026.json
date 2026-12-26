@@ -1,0 +1,1084 @@
+{
+  "source": "Department of Architecture and Planning, IGDTUW, Session 2026-27 (Odd Semester) Timetable, w.e.f. August 11th 2026",
+  "department": "Architecture & Planning",
+  "rooms": [
+    {
+      "name": "112",
+      "kind": "classroom",
+      "department": "Architecture & Planning"
+    },
+    {
+      "name": "111",
+      "kind": "classroom",
+      "department": "Architecture & Planning"
+    },
+    {
+      "name": "101",
+      "kind": "classroom",
+      "department": "Architecture & Planning"
+    },
+    {
+      "name": "104",
+      "kind": "classroom",
+      "department": "Architecture & Planning"
+    },
+    {
+      "name": "106",
+      "kind": "classroom",
+      "department": "Architecture & Planning"
+    },
+    {
+      "name": "109A",
+      "kind": "studio",
+      "department": "Architecture & Planning"
+    },
+    {
+      "name": "123B",
+      "kind": "studio",
+      "department": "Architecture & Planning"
+    },
+    {
+      "name": "123A",
+      "kind": "classroom",
+      "department": "Architecture & Planning"
+    }
+  ],
+  "sections": [
+    {
+      "name": "B.Arch 1st Sem",
+      "home": "112"
+    },
+    {
+      "name": "B.Arch 3rd Sem",
+      "home": "111"
+    },
+    {
+      "name": "B.Arch 5th Sem",
+      "home": "101"
+    },
+    {
+      "name": "B.Arch 7th Sem",
+      "home": "104"
+    },
+    {
+      "name": "B.Arch 9th Sem",
+      "home": "106"
+    },
+    {
+      "name": "M.Plan (Urban Planning) 3rd Sem",
+      "home": "123A"
+    }
+  ],
+  "classes": [
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "History of Architecture-I (BAP 109)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Dr. Rashmi Ashtt",
+      "note": null
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Introduction to Architectural Design - I Studio (BAP 101)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji, Ar. Jai Prakash, Ar. Manoj Kr. Jain, Ar. Arti Sharma Chhabra",
+      "note": "Printed rooms: 112 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 1,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Introduction to Architectural Design - I Studio (BAP 101)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji, Ar. Jai Prakash, Ar. Manoj Kr. Jain, Ar. Arti Sharma Chhabra",
+      "note": "Printed rooms: 112 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Architectural Workshop - I Lab (BAP 115)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Preeti Chauhan, Ar.Priyanka Singh",
+      "note": "Printed rooms: 112 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Mathematics in Architecture (BAP 117)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Aditi Garg",
+      "note": null
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 2,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Climatology and Environmental Studies-I (BAP 113)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Arti Sharma Chhabra",
+      "note": null
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Structures–I (BAP 111)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Er. Kailash Chand Yadav",
+      "note": null
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Building Materials & Construction Technology – II Studio (BAP 103)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Rupesh Kumar, Mr. Rajeev Sharma, Ms. Shweta Sharma, Ar. Deepak Bhatia",
+      "note": "Printed rooms: 112 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 3,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Building Materials & Construction Technology – II Studio (BAP 103)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Rupesh Kumar, Mr. Rajeev Sharma, Ms. Shweta Sharma, Ar. Deepak Bhatia",
+      "note": "Printed rooms: 112 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 4,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Architectural Drawing–I Studio (BAP 105)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Prashant Kumar, Ar. Salil Dogra, Ar. Manjari Gupta",
+      "note": "Printed rooms: 112 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 4,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Introduction to Architectural Design - I Studio (BAP 101)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji, Ar. Jai Prakash, Ar. Manoj Kr. Jain, Ar. Arti Sharma Chhabra",
+      "note": "Printed rooms: 112 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 5,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Architectural Graphics–I Lab (BAP 107)",
+      "rooms": [
+        "112"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji, Dr. Monali Wankar, Ar. Jai Prakash, Yeg Kishore",
+      "note": "Printed rooms: 112 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 1st Sem",
+      "day": 5,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Industry-Integrated Experiential Learning (IIEL)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": "Room not given; slot booked across all years for workshops/seminars/events"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 1,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Building Services-1: Water Supply & Sanitation (BAP 213)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Mohit Kumar",
+      "note": null
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 1,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Architectural Design–III Studio (BAP 201)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Dr. Rashmi Ashtt, Dr. Monali Wankar, Ar. Mohit Kumar, Ar. Anil Dewan",
+      "note": "Printed rooms: 111 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 1,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Architectural Design–III Studio (BAP 201)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Dr. Rashmi Ashtt, Dr. Monali Wankar, Ar. Mohit Kumar, Ar. Anil Dewan",
+      "note": "Printed rooms: 111 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 2,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "History of Architecture-III (BAP 207)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji",
+      "note": null
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 2,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Building Materials & Construction Technology–III Studio (BAP 203)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Rajeev Sharma, Ar. Jai Prakash, Ar. Buddhista Morey",
+      "note": "Printed rooms: 111 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 2,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Building Materials & Construction Technology–III Studio (BAP 203)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Mr. Rajeev Sharma, Ar. Jai Prakash, Ar. Buddhista Morey",
+      "note": "Printed rooms: 111 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 3,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Computer Aided Design Techniques–I Lab (BAP 205)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Jahnabi Kalita, Ar. Manauar Jamal Rizvi",
+      "note": "Printed rooms: 111 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 3,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Structures–III (BAP 209)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Er. Kailash Chand Yadav",
+      "note": null
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 4,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Advanced Surveying and Levelling Lab (BAP 215)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Rupesh Kumar, Ar. Mohit Kumar",
+      "note": "Printed rooms: 111 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 4,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Architectural Design–III Studio (BAP 201)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Dr. Rashmi Ashtt, Dr. Monali Wankar, Ar. Mohit Kumar, Ar. Anil Dewan",
+      "note": "Printed rooms: 111 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 4,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Architectural Design–III Studio (BAP 201)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Dr. Rashmi Ashtt, Dr. Monali Wankar, Ar. Mohit Kumar, Ar. Anil Dewan",
+      "note": "Printed rooms: 111 + 109A; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Theory of Design-I (BAP 211)",
+      "rooms": [
+        "111"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Prashant Kumar",
+      "note": null
+    },
+    {
+      "section": "B.Arch 3rd Sem",
+      "day": 5,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Industry-Integrated Experiential Learning (IIEL)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": "Room not given; slot booked across all years for workshops/seminars/events"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 1,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Architectural Design–V Studio (BAP 301)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Preeti Chauhan, Ar. Manjari Gupta, Ar. Salil Dogra, Ar. Sajida Shahnum",
+      "note": "Printed rooms: 101 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 1,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Architectural Design–V Studio (BAP 301)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Preeti Chauhan, Ar. Manjari Gupta, Ar. Salil Dogra, Ar. Sajida Shahnum",
+      "note": "Printed rooms: 101 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 2,
+      "start": "10:00",
+      "end": "13:00",
+      "subject": "Building Materials & Construction Technology–V Studio (BAP 303)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Pradeep Aggarwal, Ar. Abhishek Sharma, Er. Ankit Arora, K.Dimple Kuwar",
+      "note": "Printed rooms: 101 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 2,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Building Materials & Construction Technology–V Studio (BAP 303)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Pradeep Aggarwal, Ar. Abhishek Sharma, Er. Ankit Arora, K.Dimple Kuwar",
+      "note": "Printed rooms: 101 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 3,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Research Methodology Lab (BAP 313)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Buddhista Morey",
+      "note": "Printed rooms: 101 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 3,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Structures–V (BAP 309)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Er. Kailash Chand Yadav",
+      "note": null
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 3,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "History of Architecture-V (BAP 307)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Buddhista Morey",
+      "note": null
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 4,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Sustainable Development Lab (BAP 315)",
+      "rooms": [
+        "101",
+        "123B"
+      ],
+      "mode": "offline",
+      "batch": "BAP 315",
+      "faculty": "Ar. Sajida Shahnum",
+      "note": "Elective slot printed 'BAP 315/319'; Grid lists rooms 101, 123B; split between them not printed"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 4,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Architectural Journalism Lab (BAP 319)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "BAP 319",
+      "faculty": "Dr. Kshitij Kumar Sinha",
+      "note": "Shares rooms 101 / 123B with the parallel elective"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 4,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Architectural Design–V Studio (BAP 301)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Preeti Chauhan, Ar. Manjari Gupta, Ar. Salil Dogra, Ar. Sajida Shahnum",
+      "note": "Printed rooms: 101 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Building Services-III: HVAC (BAP 311)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Er. Ankit Arora",
+      "note": null
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Sociology and Psychology in Architecture (BAP 305)",
+      "rooms": [
+        "101"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Kshitij Kr. Sinha",
+      "note": null
+    },
+    {
+      "section": "B.Arch 5th Sem",
+      "day": 5,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Industry-Integrated Experiential Learning (IIEL)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": "Room not given; slot booked across all years for workshops/seminars/events"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 1,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Architectural Design - VII Studio (BAP 401)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vishal Rai, Ar. Jahnabi Kalita, Dr. Kshitij Kumar Sinha, Ar. Prabha Ghai",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 1,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Architectural Design - VII Studio (BAP 401)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vishal Rai, Ar. Jahnabi Kalita, Dr. Kshitij Kumar Sinha, Ar. Prabha Ghai",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 2,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Seminar Lab (BAP 409)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Jai Prakash (C), Ar. Arti Sharma Chhabra, Ar. Anju Mani Kalita, Ar. Shhilpi Sinha",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 2,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Women & Sustainable Development Studio (BAP 405)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Anju Mani Kalita",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 3,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Building Materials & Construction Technology – VII Studio (BAP 403)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar.Toyesh Mondal, Ar. Abhishek Sharma, Ar. Rajni Taneja",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 3,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Building Materials & Construction Technology – VII Studio (BAP 403)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar.Toyesh Mondal, Ar. Abhishek Sharma, Ar. Rajni Taneja",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 4,
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Seminar Lab (BAP 409)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Jai Prakash (C), Ar. Arti Sharma Chhabra, Ar. Anju Mani Kalita, Ar. Shhilpi Sinha",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 4,
+      "start": "10:00",
+      "end": "13:00",
+      "subject": "Strategic Design Thinking Studio (BAP 411)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji, Ar. Anju Mani Kalita",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 4,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Architectural Design - VII Studio (BAP 401)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vishal Rai, Ar. Jahnabi Kalita, Dr. Kshitij Kumar Sinha, Ar. Prabha Ghai",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Seminar Lab (BAP 409)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Jai Prakash (C), Ar. Arti Sharma Chhabra, Ar. Anju Mani Kalita, Ar. Shhilpi Sinha",
+      "note": "Printed rooms: 104 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Advanced Building Services-VII (BAP 407)",
+      "rooms": [
+        "104"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Er. Ankit Arora",
+      "note": null
+    },
+    {
+      "section": "B.Arch 7th Sem",
+      "day": 5,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Industry-Integrated Experiential Learning (IIEL)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": "Room not given; slot booked across all years for workshops/seminars/events"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 1,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Architectural Design - Urban Studio (BAP 501)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Rupesh Kumar, Ar. Prashant Kumar, Dr. Meenakshi Pawar",
+      "note": "Printed rooms: 106 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 1,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Architectural Design - Urban Studio (BAP 501)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Rupesh Kumar, Ar. Prashant Kumar, Dr. Meenakshi Pawar",
+      "note": "Printed rooms: 106 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 2,
+      "start": "09:00",
+      "end": "12:00",
+      "subject": "Dissertation Lab (BAP 521)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji (C) and guides",
+      "note": "Printed rooms: 106 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Urban Issues Studio (BAP 513)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar.Toyesh Mondal, Ms. Priyanka Singh",
+      "note": "Printed rooms: 106 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 2,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Urban Issues Studio (BAP 513)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar.Toyesh Mondal, Ms. Priyanka Singh",
+      "note": "Printed rooms: 106 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 3,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Dissertation Lab (BAP 521)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji (C) and guides",
+      "note": "Printed rooms: 106 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 3,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Dissertation Lab (BAP 521)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Sneha Maji (C) and guides",
+      "note": "Printed rooms: 106 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 4,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Ephemeral Architecture Lab (BAP 507)",
+      "rooms": [
+        "106",
+        "123B"
+      ],
+      "mode": "offline",
+      "batch": "BAP 507",
+      "faculty": "Ar. Manoj Jain",
+      "note": "Elective slot printed 'BAP 507/509'; Grid lists rooms 106, 123B; split between them not printed"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 4,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Interior Design Lab (BAP 509)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": "BAP 509",
+      "faculty": "Ar. Deepak Bhatia",
+      "note": "Shares rooms 106 / 123B with the parallel elective"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 4,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Architectural Design - Urban Studio (BAP 501)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Rupesh Kumar, Ar. Prashant Kumar, Dr. Meenakshi Pawar",
+      "note": "Printed rooms: 106 + 123B; which one is used is not specified"
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 5,
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "Introduction to Landscape Architecture (BAP 503)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Jahnabi Kalita",
+      "note": null
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 5,
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "Town Planning (BAP 505)",
+      "rooms": [
+        "106"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Prof. Vishal Rai",
+      "note": null
+    },
+    {
+      "section": "B.Arch 9th Sem",
+      "day": 5,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Industry-Integrated Experiential Learning (IIEL)",
+      "rooms": [],
+      "mode": "offline",
+      "batch": null,
+      "faculty": null,
+      "note": "Room not given; slot booked across all years for workshops/seminars/events"
+    },
+    {
+      "section": "M.Plan (Urban Planning) 3rd Sem",
+      "day": 1,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Advanced Geoinformatics Lab (MUP 209)",
+      "rooms": [
+        "123A"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Ashwani Kumar",
+      "note": null
+    },
+    {
+      "section": "M.Plan (Urban Planning) 3rd Sem",
+      "day": 1,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Urban Economics and Finance (MUP 207)",
+      "rooms": [
+        "123A"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Anubhav Jangra",
+      "note": null
+    },
+    {
+      "section": "M.Plan (Urban Planning) 3rd Sem",
+      "day": 2,
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Planning for Region - Studio (MUP 201)",
+      "rooms": [
+        "123A"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Anubhav Jangra",
+      "note": null
+    },
+    {
+      "section": "M.Plan (Urban Planning) 3rd Sem",
+      "day": 2,
+      "start": "14:00",
+      "end": "17:00",
+      "subject": "Planning for Region - Studio (MUP 201)",
+      "rooms": [
+        "123A"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Anubhav Jangra",
+      "note": null
+    },
+    {
+      "section": "M.Plan (Urban Planning) 3rd Sem",
+      "day": 3,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Disaster Management and Mitigation Lab (MUP 215)",
+      "rooms": [
+        "123A"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Anubhav Jangra",
+      "note": null
+    },
+    {
+      "section": "M.Plan (Urban Planning) 3rd Sem",
+      "day": 3,
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "Project Planning and Management (MUP 205)",
+      "rooms": [
+        "123A"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Anubhav Jangra",
+      "note": null
+    },
+    {
+      "section": "M.Plan (Urban Planning) 3rd Sem",
+      "day": 4,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Thesis (Stage – I) Studio (MUP 203)",
+      "rooms": [
+        "123A"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Dr. Meenakshi Pawar",
+      "note": null
+    },
+    {
+      "section": "M.Plan (Urban Planning) 3rd Sem",
+      "day": 5,
+      "start": "09:00",
+      "end": "13:00",
+      "subject": "Planning for Region - Studio (MUP 201)",
+      "rooms": [
+        "123A"
+      ],
+      "mode": "offline",
+      "batch": null,
+      "faculty": "Ar. Anubhav Jangra",
+      "note": null
+    }
+  ],
+  "uncertain": [
+    "Room numbers are printed without a building prefix (e.g. 'ROOM NO: 112,109A'); kept as printed ('112', '109A', ...), not converted to an 'X-112' form.",
+    "Each B.Arch grid prints two rooms (112+109A, 111+109A, 101+123B, 104+123B, 106+123B). The first room is used as home; theory (T) classes go there; studio (S) and practical (P) sessions list both printed rooms with a note, since which room is used is not stated.",
+    "109A and 123B are shared by several years, so they are recorded as kind 'studio'; the timetable does not state room types. The other rooms are recorded as 'classroom'.",
+    "The PDF also contains an M.Plan (Urban Planning) 3rd-semester grid (Room 123A); it is included as section 'M.Plan (Urban Planning) 3rd Sem', with all its sessions in 123A.",
+    "'Library', 'FIELD STUDY' and 'FIELD VISIT' cells were skipped (not classroom sessions).",
+    "Industry-Integrated Experiential Learning (IIEL), Friday 2-5 PM for all B.Arch years, is included with rooms [] and 'Room not given'.",
+    "Elective slots 'BAP 315/319' (5th sem) and 'BAP 507/509' (9th sem) are split into two entries with batch set to the subject code; both list the grid's two rooms.",
+    "Practical (P) subjects get ' Lab' and studio (S) subjects ' Studio' appended to their names unless the name already contains 'Studio'/'Lab'. Category codes like '(S-10)', '(T-2)', '(P-4) E' were dropped from subject names.",
+    "BAP 409 Seminar and BAP 521 Dissertation faculty lists are long group-guide lists; shortened (coordinator marked (C)). BAP 409 is labelled P (0-0-4) in the legend.",
+    "MUP 201 'Planning for Region - Studio' is listed as P (0-0-8) and MUP 203 Thesis as S; kinds follow the L-S-P columns.",
+    "B.Arch 1st Sem is included as requested. Its w.e.f. date (11 Aug 2026) differs from the MAE file (3 Aug 2026).",
+    "Merger: multi-room studio sessions are placed in the grid's own room only (other room in the note); parallel electives keep both printed rooms on one entry."
+  ]
+}
