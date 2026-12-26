@@ -175,9 +175,13 @@ describe('accounts', () => {
   });
   const crSection = async () => (await query(`SELECT section_id FROM users WHERE email = 'cr@demo.test'`))[0].section_id as number;
 
-  test('only college emails can sign up', async () => {
+  test('only college emails can sign up when the domain rule is on', async () => {
+    process.env.ALLOWED_EMAIL_DOMAIN = 'igdtuw.ac.in';
     const res = await signup({ name: 'Outsider', email: 'someone@gmail.com', enrollmentNo: 'X123', sectionId: await crSection(), password: 'long-enough-pw' });
     assert.equal(res.status, 400);
+    delete process.env.ALLOWED_EMAIL_DOMAIN;
+    const open = await signup({ name: 'Any Email', email: 'any.email@gmail.com', enrollmentNo: 'X124', sectionId: 1, password: 'long-enough-pw' });
+    assert.equal(open.status, 201, 'with the rule off, any email can sign up');
   });
 
   test('a new student waits for their CR, who can approve only their own section', async () => {

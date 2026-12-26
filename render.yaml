@@ -13,8 +13,7 @@ services:
         fromDatabase:
           name: campus-cr-db
           property: connectionString
-      - key: ALLOWED_EMAIL_DOMAIN
-        value: igdtuw.ac.in
+      # College-only sign-up is off for testing. To turn it on, add ALLOWED_EMAIL_DOMAIN=igdtuw.ac.in.
       # Asked for when the Blueprint is created. Remove INITIAL_DEAN_PASSWORD after the first sign-in.
       - key: INITIAL_DEAN_EMAIL
         sync: false

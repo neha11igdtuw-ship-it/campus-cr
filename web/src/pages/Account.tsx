@@ -24,7 +24,7 @@ export function ShareLink({ url, text }: { url: string; text: string }) {
 
 /** Sign-up with a college email. The account waits until someone one level up approves it. */
 export function Signup({ onDone, onBack }: { onDone: () => void; onBack: () => void }) {
-  const { data } = useLoad<{ domain: string; sections: { id: number; name: string }[] }>('/auth/sections');
+  const { data } = useLoad<{ domain: string | null; sections: { id: number; name: string }[] }>('/auth/sections');
   const preset = new URLSearchParams(location.search).get('section') ?? '';
   const [role, setRole] = useState<'student' | 'cr' | 'faculty'>('student');
   const isStudent = role !== 'faculty';
@@ -45,8 +45,8 @@ export function Signup({ onDone, onBack }: { onDone: () => void; onBack: () => v
         onDone();
       }}>
         <label>Full name<input name="name" autoComplete="name" required minLength={2} /></label>
-        <label>College email<input name="email" type="email" autoComplete="username" required
-          placeholder={data ? `you@${data.domain}` : ''} /></label>
+        <label>{data?.domain ? 'College email' : 'Email'}<input name="email" type="email" autoComplete="username" required
+          placeholder={data?.domain ? `you@${data.domain}` : 'you@example.com'} /></label>
         {isStudent && <>
           <label>Enrollment no.<input name="enrollmentNo" required minLength={3} /></label>
           <label>Section
@@ -176,7 +176,7 @@ export function People() {
         <p className="small">{user.role === 'cr' ? 'Post this in your class group. Students who join with it land in your section and show up here.'
           : user.role === 'faculty' ? 'Send this to your CRs. They pick “CR” when they join.' : 'Send this to faculty. They pick “Faculty” when they join.'}</p>
         <ShareLink url={`${location.origin}/join${user.role === 'cr' && user.section_id ? `?section=${user.section_id}` : ''}`}
-          text={user.role === 'cr' ? 'Join our class on Campus CR (use your college email):' : 'Join Campus CR (use your college email):'} />
+          text={user.role === 'cr' ? 'Join our class on Campus CR:' : 'Join Campus CR:'} />
       </div>
       <div className="tabs">
         {(['pending', 'active', 'rejected'] as const).map((s) =>

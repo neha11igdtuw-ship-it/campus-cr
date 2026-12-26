@@ -4,8 +4,8 @@ import { z } from 'zod';
 import { query } from './db.ts';
 import { HttpError, type User } from './http.ts';
 
-/** Only addresses at the college's domain can sign up. */
-export const EMAIL_DOMAIN = (process.env.ALLOWED_EMAIL_DOMAIN ?? 'igdtuw.ac.in').toLowerCase();
+/** If ALLOWED_EMAIL_DOMAIN is set (e.g. igdtuw.ac.in), only addresses there can sign up. Unset: any email. */
+export const emailDomain = () => (process.env.ALLOWED_EMAIL_DOMAIN ?? '').trim().toLowerCase().replace(/^@/, '');
 
 export function hashPassword(password: string): string {
   const salt = randomBytes(16);
@@ -57,7 +57,7 @@ authRouter.post('/login', async (req, res) => {
 
 // Public list of sections for the sign-up form.
 authRouter.get('/sections', async (_req, res) => {
-  res.json({ domain: EMAIL_DOMAIN, sections: await query('SELECT id, name FROM sections ORDER BY name') });
+  res.json({ domain: emailDomain() || null, sections: await query('SELECT id, name FROM sections ORDER BY name') });
 });
 
 /**
@@ -75,7 +75,8 @@ authRouter.post('/signup', async (req, res) => {
     sectionId: z.number().int().optional(),
     password: Password,
   }).parse(req.body);
-  if (!input.email.endsWith(`@${EMAIL_DOMAIN}`)) throw new HttpError(400, `Use your college email (@${EMAIL_DOMAIN})`);
+  const domain = emailDomain();
+  if (domain && !input.email.endsWith(`@${domain}`)) throw new HttpError(400, `Use your college email (@${domain})`);
   const isStudent = input.role !== 'faculty';
   if (isStudent && !input.sectionId) throw new HttpError(400, 'Choose your section');
   if (isStudent && (input.enrollmentNo ?? '').length < 3) throw new HttpError(400, 'Enter your enrollment number');

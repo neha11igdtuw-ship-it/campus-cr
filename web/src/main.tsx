@@ -23,7 +23,7 @@ function Login({ onDone }: { onDone: () => void }) {
       <p className="muted">Free rooms, timetables, exam seats and grievances.</p>
       {location.pathname.startsWith('/approve/') && <p className="notice good">Sign in to review this account request.</p>}
       <Form submit="Sign in" onSubmit={async (f) => { await api('/auth/login', f); onDone(); }}>
-        <label>College email<input name="email" type="email" autoComplete="username" required /></label>
+        <label>Email<input name="email" type="email" autoComplete="username" required /></label>
         <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>
       </Form>
       <button className="link" onClick={() => setSignup(true)}>New student? Create an account</button>
