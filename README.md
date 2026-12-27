@@ -53,7 +53,7 @@ The password is `DEMO_PASSWORD` in `server/seed.ts`.
 
 ## Rules the app applies
 
-- Room status: booking first, then reports from the last 45 minutes (student 1, CR 2, faculty/Dean 3), then timetable.
+- Room status (`server/roomStatus.ts`): a booking wins. Otherwise four signals are weighed: faculty/Dean reports (weight 5), CR reports (3), student reports (1.5, full only with 3 students), and the timetable (1.5 if a class is on, 1 if not). Each person's latest report counts and fades over 45 minutes. The result is Free, Busy or Unsure (when they disagree), with a confidence that stays at or below 50% until someone reports from the room.
 - Bookings: CR, faculty, Dean; up to 3 hours, up to 14 days ahead. A timetabled room can be taken only while it is reported free.
 - Grievances: due in 15 days. Overdue, or solution rejected twice (or rejected after the due date), goes to the Dean as urgent.
 - Online reports: filed by faculty or CR on the class day or within 2 days.

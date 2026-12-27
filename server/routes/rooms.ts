@@ -2,15 +2,14 @@ import { Router } from 'express';
 import { z } from 'zod';
 import { query, tx, TZ } from '../db.ts';
 import { HttpError, requireRole } from '../http.ts';
+import { assess, type Group } from '../roomStatus.ts';
 
 export const roomsRouter = Router();
 
 /**
- * Live status of every room. Priority:
- *   1. an active booking
- *   2. recent crowd reports (latest per person, weighted by role)
- *   3. the timetable
- * A report stops counting after 45 minutes, or when a newer class period starts.
+ * Live status of every room: the SQL gathers the signals, assess() in roomStatus.ts weighs them.
+ * Only each person's latest report counts. A report fades out over 45 minutes and stops counting
+ * when a new class period starts in that room.
  */
 const STATUS_SQL = `
 WITH clock AS (
@@ -26,8 +25,9 @@ cls AS (
   GROUP BY rid
 ),
 latest AS (
-  SELECT DISTINCT ON (r.room_id, r.user_id) r.room_id, r.is_free, r.created_at,
-         CASE u.role WHEN 'student' THEN 1 WHEN 'cr' THEN 2 ELSE 3 END AS weight
+  SELECT DISTINCT ON (r.room_id, r.user_id) r.room_id, r.is_free,
+         CASE u.role WHEN 'student' THEN 'student' WHEN 'cr' THEN 'cr' ELSE 'staff' END AS grp,
+         greatest(0, 1 - extract(epoch FROM clock.ts - r.created_at) / 2700.0) AS fade
   FROM room_reports r JOIN users u ON u.id = r.user_id, clock
   WHERE r.created_at > clock.ts - interval '45 minutes'
     AND r.created_at >= coalesce(
@@ -36,22 +36,18 @@ latest AS (
   ORDER BY r.room_id, r.user_id, r.created_at DESC, r.id DESC
 ),
 votes AS (
-  SELECT room_id,
-         coalesce(sum(weight) FILTER (WHERE is_free), 0)::int AS free_w,
-         coalesce(sum(weight) FILTER (WHERE NOT is_free), 0)::int AS busy_w,
-         count(*)::int AS reports
-  FROM latest GROUP BY room_id
+  SELECT room_id, count(*)::int AS reports,
+         json_object_agg(grp, json_build_object('free', fw, 'busy', bw, 'freeCount', fn, 'busyCount', bn)) AS groups
+  FROM (
+    SELECT room_id, grp,
+           coalesce(sum(fade) FILTER (WHERE is_free), 0)::float AS fw, coalesce(sum(fade) FILTER (WHERE NOT is_free), 0)::float AS bw,
+           count(*) FILTER (WHERE is_free)::int AS fn, count(*) FILTER (WHERE NOT is_free)::int AS bn
+    FROM latest GROUP BY room_id, grp
+  ) g GROUP BY room_id
 )
 SELECT r.id, r.name, r.building, r.kind, r.capacity,
        (SELECT string_agg(hs.name, ', ' ORDER BY hs.name) FROM sections hs WHERE hs.home_room_id = r.id) AS home_section,
-       coalesce(v.reports, 0) AS reports,
-       CASE
-         WHEN b.id IS NOT NULL THEN 'booked'
-         WHEN v.free_w > v.busy_w THEN 'free'
-         WHEN v.busy_w > v.free_w THEN 'occupied'
-         WHEN c.room_id IS NOT NULL THEN 'scheduled'
-         ELSE 'likely_free'
-       END AS status,
+       coalesce(v.reports, 0) AS reports, v.groups, b.id IS NOT NULL AS booked, c.room_id IS NOT NULL AS class_now,
        b.id AS booking_id, b.user_id AS booked_by_id, bu.name AS booked_by, bs.name AS booked_for, b.purpose,
        to_char(upper(b.during) AT TIME ZONE $1, 'HH24:MI') AS booked_until,
        c.subject, c.section_name AS class_section, to_char(c.end_time, 'HH24:MI') AS class_until,
@@ -65,8 +61,22 @@ LEFT JOIN users bu ON bu.id = b.user_id
 LEFT JOIN sections bs ON bs.id = b.section_id
 ORDER BY r.building, r.name`;
 
+const NONE: Group = { free: 0, busy: 0, freeCount: 0, busyCount: 0 };
+
+/** Every room with its verdict, confidence and the four signals behind it. */
+export async function liveRooms(q: typeof query = query) {
+  const rows = await q(STATUS_SQL, [TZ]);
+  return rows.map(({ groups, booked, class_now, ...room }) => ({
+    ...room,
+    ...assess({
+      booked, classNow: class_now,
+      groups: { staff: groups?.staff ?? NONE, cr: groups?.cr ?? NONE, student: groups?.student ?? NONE },
+    }),
+  }));
+}
+
 roomsRouter.get('/', async (_req, res) => {
-  res.json(await query(STATUS_SQL, [TZ]));
+  res.json(await liveRooms());
 });
 
 roomsRouter.post('/:id/report', async (req, res) => {
@@ -115,7 +125,7 @@ roomsRouter.post('/bookings', requireRole('cr', 'faculty', 'dean'), async (req, 
         AND t.start_time < ($3::time + make_interval(mins => $4)) AND t.end_time > $3::time`,
       [input.roomId, input.date, input.start, input.minutes]);
     if (clash.length) {
-      const live = await q(STATUS_SQL, [TZ]);
+      const live = await liveRooms(q);
       const room = live.find((r) => r.id === input.roomId);
       const reportedFreeNow = slot.is_now && room?.status === 'free';
       if (!reportedFreeNow) throw new HttpError(409, 'A class is timetabled in this room at that time');

@@ -3,8 +3,31 @@ import { api, useLoad } from '../api.ts';
 import { campusDate, campusTime, Empty, Form, nice, Notice, useSession } from '../ui.tsx';
 
 const LABEL: Record<string, string> = {
-  free: 'Reported free', likely_free: 'Likely free', scheduled: 'Class scheduled', occupied: 'Reported busy', booked: 'Booked',
+  free: 'Free', likely_free: 'Likely free', unsure: 'Unsure', scheduled: 'Class scheduled', occupied: 'Busy', booked: 'Booked',
 };
+const HOW: Record<string, string> = { dean: 'Your report counts the most.', faculty: 'Your report counts the most.', cr: 'Your report counts more than a student’s.', student: 'Reports from CRs and faculty count more than students’.' };
+
+type Signal = { key: string; label: string; vote: number | null; weight: number; freeCount?: number; busyCount?: number };
+
+/** The four signals behind a verdict, as a compact readout. */
+function Signals({ r }: { r: any }) {
+  const sigs: Signal[] = r.signals ?? [];
+  const word = (s: Signal) => {
+    if (s.key === 'timetable') return (s.vote! < 0 ? 'class now' : 'no class');
+    if (s.vote === null) return 'no reports';
+    return [s.freeCount ? `${s.freeCount} free` : '', s.busyCount ? `${s.busyCount} busy` : ''].filter(Boolean).join(' · ');
+  };
+  return (
+    <ul className="signals" aria-label="What the verdict is based on">
+      {sigs.map((s) => (
+        <li key={s.key} className={s.vote === null ? 'none' : s.vote > 0.2 ? 'says-free' : s.vote < -0.2 ? 'says-busy' : 'says-mixed'}>
+          <span>{s.label}</span><b>{word(s)}</b>
+          {s.vote !== null && <i style={{ ['--w' as string]: String(Math.min(1, s.weight / 5)) }} title={`Weight ${s.weight}`} />}
+        </li>
+      ))}
+    </ul>
+  );
+}
 const isFree = (r: any) => r.status === 'free' || r.status === 'likely_free';
 
 export function Rooms() {
@@ -42,19 +65,24 @@ export function Rooms() {
         <label>Room<input type="search" value={search} placeholder="e.g. E-311" onChange={(e) => setSearch(e.target.value)} /></label>
         <label className="check"><input type="checkbox" checked={onlyFree} onChange={(e) => setOnlyFree(e.target.checked)} /> Only free rooms</label>
       </div>
-      {rooms.data && <p className="muted">{shown.filter(isFree).length} of {shown.length} shown rooms look free right now.</p>}
+      {rooms.data && <p className="muted">{shown.filter(isFree).length} of {shown.length} shown rooms look free right now. {HOW[user.role]}</p>}
       <Notice error={error || rooms.error} />
       <div className="grid">
         {shown.map((r) => (
           <article className={`card room ${r.status}`} key={r.id}>
             <div className="split"><h2>{r.name}</h2><span className="badge">{LABEL[r.status]}</span></div>
+            {r.status !== 'booked' && (
+              <div className="confidence" title="How sure the app is, from reports and the timetable">
+                <span style={{ width: `${Math.max(6, r.confidence)}%` }} /><small>{r.status === 'unsure' ? 'Reports disagree' : `${r.confidence}% sure`}</small>
+              </div>
+            )}
             <p className="muted">{r.building}{r.kind !== 'classroom' && ` · ${r.kind}`}{r.capacity && ` · ${r.capacity} seats`}{r.home_section && ` · home of ${r.home_section}`}</p>
             <p>
               {r.status === 'booked' ? `${r.booked_for}: ${r.purpose}, until ${r.booked_until} (${r.booked_by})`
                 : r.subject ? `Timetable: ${r.class_section} ${r.subject} until ${r.class_until}`
                 : r.next_class_at ? `Next class at ${r.next_class_at}` : 'No more classes today'}
-              {r.reports > 0 && <span className="muted"> · {r.reports} recent report{r.reports > 1 && 's'}</span>}
             </p>
+            {r.status !== 'booked' && <Signals r={r} />}
             {r.status !== 'booked' && (
               <div className="buttons">
                 <button onClick={() => act(() => api(`/rooms/${r.id}/report`, { isFree: true }))}>It's empty</button>
