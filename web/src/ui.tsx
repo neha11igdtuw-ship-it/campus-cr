@@ -16,6 +16,22 @@ export const nice = (iso: string) =>
 export const Notice = ({ error, ok }: { error?: string; ok?: string }) =>
   error ? <p className="notice bad" role="alert">{error}</p> : ok ? <p className="notice good" role="status">{ok}</p> : null;
 
+/** Two-panel frame for the signed-out screens: an ink poster and the form. */
+export function Gate({ children }: { children: ReactNode }) {
+  return (
+    <div className="gate">
+      <aside className="poster">
+        <strong className="brand"><span className="mark">CR</span> Campus CR</strong>
+        <h1>Your class,<br /><em>sorted.</em></h1>
+        <p>Free rooms, timetables, exam seats and grievances for IGDTUW, in one place.</p>
+        <ul><li>Free rooms now</li><li>Timetable</li><li>Exam seat</li><li>15-day grievances</li></ul>
+        <span className="stamp" aria-hidden="true">IGDTUW<br />Delhi</span>
+      </aside>
+      <main className="login">{children}</main>
+    </div>
+  );
+}
+
 export const Empty = ({ children }: { children: ReactNode }) => <p className="empty">{children}</p>;
 
 /** A form that collects its named fields, blocks double submits and shows the outcome. */

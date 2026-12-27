@@ -2,7 +2,7 @@ import { StrictMode, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, NavLink, Route, Routes } from 'react-router-dom';
 import { api, ApiError } from './api.ts';
-import { Form, Notice, Session, type Meta, type User } from './ui.tsx';
+import { Form, Gate, Notice, Session, type Meta, type User } from './ui.tsx';
 import { Home } from './pages/Home.tsx';
 import { Rooms } from './pages/Rooms.tsx';
 import { Timetable } from './pages/Timetable.tsx';
@@ -11,23 +11,25 @@ import { Online } from './pages/Online.tsx';
 import { Exams } from './pages/Exams.tsx';
 import { Usage } from './pages/Usage.tsx';
 import { Account, Approve, Pending, People, Signup } from './pages/Account.tsx';
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource/atkinson-hyperlegible/400.css';
+import '@fontsource/atkinson-hyperlegible/700.css';
 import './styles.css';
 
 function Login({ onDone }: { onDone: () => void }) {
   const [signup, setSignup] = useState(location.pathname === '/join');
   if (signup) return <Signup onDone={onDone} onBack={() => setSignup(false)} />;
   return (
-    <main className="login">
-      <h1>Campus CR</h1>
+    <Gate>
+      <h1>Sign in</h1>
       <p className="muted">For IGDTUW students, CRs, faculty and the Dean.</p>
-      <p className="muted">Free rooms, timetables, exam seats and grievances.</p>
       {location.pathname.startsWith('/approve/') && <p className="notice good">Sign in to review this account request.</p>}
       <Form submit="Sign in" onSubmit={async (f) => { await api('/auth/login', f); onDone(); }}>
         <label>Email<input name="email" type="email" autoComplete="username" required /></label>
         <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>
       </Form>
       <button className="link" onClick={() => setSignup(true)}>New student? Create an account</button>
-    </main>
+    </Gate>
   );
 }
 
@@ -48,8 +50,8 @@ function App() {
   useEffect(() => { void load(); }, []);
 
   if (pending) return <Pending user={pending} />;
-  if (error) return <main className="login"><Notice error={error} /></main>;
-  if (session === undefined) return <main className="login">Loading…</main>;
+  if (error) return <Gate><Notice error={error} /></Gate>;
+  if (session === undefined) return <Gate><p className="muted">Loading…</p></Gate>;
   if (!session) return <Login onDone={load} />;
 
   const { user } = session;
@@ -65,7 +67,7 @@ function App() {
     <Session.Provider value={session}>
       <BrowserRouter>
         <header>
-          <strong>Campus CR</strong>
+          <strong><span className="mark">CR</span> Campus CR</strong>
           <NavLink className="who" to="/account">{user.name}</NavLink>
           <button onClick={async () => { await api('/auth/logout', {}); location.href = '/'; }}>Sign out</button>
         </header>
