@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useLoad } from '../api.ts';
-import { DAYS, Notice } from '../ui.tsx';
+import { DAYS, Notice, Skeleton } from '../ui.tsx';
 
 type Cell = { day: number; hour: number; rooms: string[] };
 type Building = { name: string; rooms: string[]; hours: number; capacity: number; cells: Cell[] };
@@ -105,7 +105,7 @@ export function Usage() {
       </div>
     </div>
   );
-  if (!data) return <><h1>Room usage</h1>{filters}{error ? <Notice error={error} /> : <p>Loading…</p>}</>;
+  if (!data) return <><h1>Room usage</h1>{filters}{error ? <Notice error={error} /> : <Skeleton rows={5} />}</>;
   const { buildings, days, hours, slotsPerRoom, rooms } = data;
   const byUse = [...rooms].sort((a, b) => a.hours - b.hours);
 

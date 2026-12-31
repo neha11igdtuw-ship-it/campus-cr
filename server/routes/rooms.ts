@@ -148,7 +148,7 @@ roomsRouter.get('/bookings', async (_req, res) => {
             to_char(upper(b.during) AT TIME ZONE $1, 'HH24:MI') AS "end"
      FROM bookings b JOIN rooms r ON r.id = b.room_id JOIN users u ON u.id = b.user_id JOIN sections s ON s.id = b.section_id
      WHERE b.cancelled_at IS NULL AND upper(b.during) > now()
-     ORDER BY lower(b.during)`,
+     ORDER BY lower(b.during) LIMIT 200`,
     [TZ]));
 });
 

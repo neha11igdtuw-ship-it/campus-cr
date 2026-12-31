@@ -65,6 +65,40 @@ timetableRouter.post('/', requireRole('dean'), async (req, res) => {
 });
 
 timetableRouter.delete('/:id', requireRole('dean'), async (req, res) => {
-  await query('DELETE FROM timetable WHERE id = $1', [z.coerce.number().int().parse(req.params.id)]);
+  const rows = await query('DELETE FROM timetable WHERE id = $1 RETURNING id', [z.coerce.number().int().parse(req.params.id)]);
+  if (!rows.length) throw new HttpError(404, 'That class was already removed');
   res.json({ ok: true });
+});
+
+/**
+ * The published timetables print faculty names, not accounts. A faculty member claims the name printed for
+ * them, which links those classes to their account: their timetable and online-class reports then work.
+ * The Dean can link or unlink any name.
+ */
+timetableRouter.get('/faculty-names', requireRole('faculty', 'dean'), async (_req, res) => {
+  res.json(await query(
+    `SELECT t.faculty_name AS name, count(*)::int AS classes, min(u.id) AS linked_id, min(u.name) AS linked_to
+     FROM timetable t LEFT JOIN users u ON u.id = t.faculty_id
+     WHERE t.faculty_name IS NOT NULL GROUP BY t.faculty_name ORDER BY t.faculty_name`));
+});
+
+timetableRouter.post('/claim', requireRole('faculty'), async (req, res) => {
+  const { name } = z.object({ name: z.string().trim().min(1).max(100) }).parse(req.body);
+  const [taken] = await query(
+    `SELECT u.name FROM timetable t JOIN users u ON u.id = t.faculty_id WHERE t.faculty_name = $1 AND t.faculty_id <> $2 LIMIT 1`,
+    [name, req.user.id]);
+  if (taken) throw new HttpError(409, `${name} is already linked to ${taken.name}. Ask the Dean if this is wrong.`);
+  const rows = await query(`UPDATE timetable SET faculty_id = $2 WHERE faculty_name = $1 AND faculty_id IS NULL RETURNING id`, [name, req.user.id]);
+  if (!rows.length) throw new HttpError(404, 'No classes with that name');
+  res.json({ linked: rows.length });
+});
+
+timetableRouter.post('/link', requireRole('dean'), async (req, res) => {
+  const { name, facultyId } = z.object({ name: z.string().trim().min(1).max(100), facultyId: z.number().int().nullable() }).parse(req.body);
+  if (facultyId) {
+    const [f] = await query(`SELECT 1 FROM users WHERE id = $1 AND role = 'faculty' AND status = 'active'`, [facultyId]);
+    if (!f) throw new HttpError(400, 'Choose an approved faculty member');
+  }
+  const rows = await query('UPDATE timetable SET faculty_id = $2 WHERE faculty_name = $1 RETURNING id', [name, facultyId]);
+  res.json({ linked: rows.length });
 });

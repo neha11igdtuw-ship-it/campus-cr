@@ -6,9 +6,29 @@ import { loadDataset } from './data/load.ts';
 
 const id = async (sql: string, params: unknown[]) => (await query(`${sql} RETURNING id`, params))[0].id as number;
 
+/** Changes for databases created by an older version. Each must be safe to run again. */
+const MIGRATIONS = [
+  `ALTER TABLE users ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'active' CHECK (status IN ('pending','active','rejected'))`,
+  `ALTER TABLE users ADD COLUMN IF NOT EXISTS created_at timestamptz NOT NULL DEFAULT now()`,
+  `ALTER TABLE users ADD COLUMN IF NOT EXISTS approve_token text UNIQUE`,
+  `ALTER TABLE users ADD COLUMN IF NOT EXISTS decided_by int REFERENCES users`,
+  `ALTER TABLE users ADD COLUMN IF NOT EXISTS decided_at timestamptz`,
+  // Indexes for the queries that run on every page load.
+  `CREATE INDEX IF NOT EXISTS room_reports_recent ON room_reports (created_at, room_id)`,
+  `CREATE INDEX IF NOT EXISTS grievances_student ON grievances (student_id)`,
+  `CREATE INDEX IF NOT EXISTS grievances_assigned ON grievances (assigned_to)`,
+  `CREATE INDEX IF NOT EXISTS grievance_events_grievance ON grievance_events (grievance_id)`,
+  `CREATE INDEX IF NOT EXISTS sessions_user ON sessions (user_id)`,
+  `CREATE INDEX IF NOT EXISTS timetable_faculty ON timetable (faculty_id)`,
+  `CREATE INDEX IF NOT EXISTS bookings_room ON bookings (room_id) WHERE cancelled_at IS NULL`,
+];
+
+export async function runMigrations() { for (const m of MIGRATIONS) await query(m); }
+
 /** Creates the tables and loads the published IGDTUW timetables. Returns room and section ids by name. */
 export async function createSchemaAndTimetables() {
   await query(readFileSync(new URL('./schema.sql', import.meta.url), 'utf8'));
+  await runMigrations();
   const data = loadDataset();
   const room: Record<string, number> = {};
   for (const r of data.rooms) room[r.name] = await id('INSERT INTO rooms (name, building, kind, block) VALUES ($1,$2,$3,$4)', [r.name, r.department, r.kind, r.block]);
@@ -25,12 +45,6 @@ export async function createSchemaAndTimetables() {
   return { data, room, section };
 }
 
-/** Changes for databases created by an older version. Each must be safe to run again. */
-const MIGRATIONS = [
-  `ALTER TABLE users ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'active' CHECK (status IN ('pending','active','rejected'))`,
-  `ALTER TABLE users ADD COLUMN IF NOT EXISTS created_at timestamptz NOT NULL DEFAULT now()`,
-  `ALTER TABLE users ADD COLUMN IF NOT EXISTS approve_token text UNIQUE`,
-];
 
 /** Run at start-up: sets up an empty database, applies migrations, creates the first Dean if asked. */
 export async function initDatabase(log = console.log) {
@@ -39,7 +53,7 @@ export async function initDatabase(log = console.log) {
     const { data } = await createSchemaAndTimetables();
     log(`Database created: ${data.sections.length} sections, ${data.rooms.length} rooms, ${data.classes.length} classes.`);
   }
-  for (const m of MIGRATIONS) await query(m);
+  await runMigrations();
   const email = process.env.INITIAL_DEAN_EMAIL, password = process.env.INITIAL_DEAN_PASSWORD;
   if (email && password) {
     const created = await createDean(process.env.INITIAL_DEAN_NAME ?? 'Dean', email, password, { onlyIfNone: true });

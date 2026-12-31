@@ -6,8 +6,10 @@ services:
     plan: free
     region: singapore
     dockerfilePath: ./Dockerfile
+    # The health check also checks the database. A new version that fails it never replaces the running one.
     healthCheckPath: /healthz
-    autoDeploy: true
+    # Deploy each push to main only after the GitHub CI tests pass.
+    autoDeployTrigger: checksPass
     envVars:
       - key: DATABASE_URL
         fromDatabase:

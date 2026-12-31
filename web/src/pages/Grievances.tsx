@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api, useLoad } from '../api.ts';
-import { Empty, Form, nice, Notice, useSession } from '../ui.tsx';
+import { Empty, Form, nice, Notice, Skeleton, useSession } from '../ui.tsx';
 
 const STATUS: Record<string, string> = { open: 'Open', in_progress: 'In progress', resolved: 'Solution given', closed: 'Closed' };
 
@@ -12,10 +12,54 @@ function Deadline({ g }: { g: any }) {
   return <span className={`badge ${g.days_left <= 3 ? 'warn' : ''}`}>{STATUS[g.status]} · {g.days_left} day{g.days_left !== 1 && 's'} left</span>;
 }
 
+/** The Dean picks who handles each category; new grievances in it go to that person. */
+function Handlers() {
+  const { meta, user } = useSession();
+  const cats = useLoad<any[]>('/grievances/categories');
+  const [msg, setMsg] = useState<{ error?: string; ok?: string }>({});
+  const people = [{ id: user.id, name: `${user.name} (you)` }, ...meta.faculty];
+  async function save(id: number, handlerId: number, name: string) {
+    try { await api(`/grievances/categories/${id}`, { handlerId }, 'PUT'); setMsg({ ok: `${name} now goes to the new handler. Open grievances moved too.` }); cats.reload(); }
+    catch (e) { setMsg({ error: (e as Error).message }); }
+  }
+  return (
+    <details className="card">
+      <summary>Who handles each category</summary>
+      <p className="muted small">New grievances go to this person. If they don't solve one in 15 days it comes to you.</p>
+      <Notice {...msg} />
+      {!cats.data ? <Skeleton rows={2} /> : (
+        <table className="mini"><tbody>
+          {cats.data.map((c) => (
+            <tr key={c.id}><th>{c.name}</th><td>
+              <select aria-label={`Handler for ${c.name}`} value={c.handler_id} onChange={(e) => save(c.id, Number(e.target.value), c.name)}>
+                {!people.some((p) => p.id === c.handler_id) && <option value={c.handler_id}>{c.handler}</option>}
+                {people.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
+              </select>
+            </td></tr>
+          ))}
+        </tbody></table>
+      )}
+      {meta.faculty.length === 0 && <p className="small muted">No faculty approved yet. Approve faculty on the People page, then assign them here.</p>}
+      <Form submit="Add category" done="Category added." onSubmit={async (f) => {
+        await api('/grievances/categories', { name: f.name, handlerId: Number(f.handlerId) }); cats.reload();
+      }}>
+        <div className="fields">
+          <label>New category<input name="name" required minLength={2} maxLength={60} placeholder="Library" /></label>
+          <label>Handled by<select name="handlerId">{people.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}</select></label>
+        </div>
+      </Form>
+    </details>
+  );
+}
+
+const PAGE = 20;
+
 export function Grievances() {
   const { user } = useSession();
   const navigate = useNavigate();
-  const list = useLoad<any[]>('/grievances', 60_000);
+  const [closed, setClosed] = useState(PAGE);
+  const list = useLoad<any[]>(`/grievances?closed=${closed}`, 60_000);
+  const closedShown = list.data?.filter((g) => g.status === 'closed').length ?? 0;
   const categories = useLoad<any[]>('/grievances/categories');
   const canFile = user.role === 'student' || user.role === 'cr';
 
@@ -45,14 +89,17 @@ export function Grievances() {
           </Form>
         </details>
       )}
+      {user.role === 'dean' && <Handlers />}
       <Notice error={list.error} />
-      {list.data?.length === 0 && <Empty>No grievances.</Empty>}
+      {!list.data && !list.error && <Skeleton rows={4} />}
+      {list.data?.length === 0 && <Empty>{canFile ? 'No grievances yet. Use “Raise a grievance” above if something needs fixing.' : 'Nothing assigned to you right now.'}</Empty>}
       {list.data?.map((g) => (
         <Link className="row" key={g.id} to={`/grievances/${g.id}`}>
           <div><b>{g.title}</b><span className="muted">{g.category} · {user.id === g.student_id ? `with ${g.assignee}` : `from ${g.student}`} · {nice(g.created_at)}</span></div>
           <Deadline g={g} />
         </Link>
       ))}
+      {closedShown >= closed && <button onClick={() => setClosed(closed + PAGE)}>Show older closed grievances</button>}
     </>
   );
 }
@@ -64,7 +111,7 @@ export function GrievanceDetail() {
   const [note, setNote] = useState('');
   const [failed, setFailed] = useState('');
   const [busy, setBusy] = useState(false);
-  if (!g) return error ? <Notice error={error} /> : <p>Loading…</p>;
+  if (!g) return error ? <Notice error={error} /> : <Skeleton rows={4} />;
 
   const handles = g.assigned_to === user.id || user.role === 'dean';
   const owns = g.student_id === user.id;
@@ -101,6 +148,7 @@ export function GrievanceDetail() {
             {handles && g.status === 'open' && <Button a="start" label="Start working" />}
             {handles && active && <Button a="resolve" label="Send solution" primary />}
             {owns && g.status === 'resolved' && <><Button a="accept" label="Solved, close it" primary /><Button a="reject" label="Not solved" /></>}
+            {owns && active && <button disabled={busy} onClick={() => { if (confirm('Withdraw this grievance? It will be closed.')) void act('withdraw'); }}>Withdraw</button>}
           </div>
         </div>
       )}

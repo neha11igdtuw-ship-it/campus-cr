@@ -27,7 +27,9 @@ export function Home() {
       {user.role !== 'dean' && (
         <section>
           <h2>Rest of today</h2>
-          {today.length === 0 && classes.data && <Empty>No more classes today.</Empty>}
+          {today.length === 0 && classes.data && <Empty>{user.role === 'faculty' && classes.data.length === 0
+            ? <>No classes linked to you yet. <Link to="/timetable">Find your classes on the timetable</Link>.</>
+            : 'No more classes today.'}</Empty>}
           {today.map((c) => (
             <article className="row" key={c.id}>
               <time>{c.start}–{c.end}</time>

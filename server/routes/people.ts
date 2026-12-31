@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { z } from 'zod';
 import { query } from '../db.ts';
+import { eraseUser } from '../auth.ts';
 import { HttpError, requireRole, type User } from '../http.ts';
 
 /**
@@ -20,17 +21,30 @@ export function canApprove(approver: User, target: Target) {
 export const approverFor = (role: string) =>
   role === 'student' ? 'your CR (or any faculty member or the Dean)' : role === 'cr' ? 'any faculty member or the Dean' : 'the Dean';
 
-const COLUMNS = `u.id, u.name, u.email, u.role, u.enrollment_no, u.status, u.created_at, u.section_id, s.name AS section
-  FROM users u LEFT JOIN sections s ON s.id = u.section_id`;
+const COLUMNS = `u.id, u.name, u.email, u.role, u.enrollment_no, u.status, u.created_at, u.section_id, s.name AS section,
+  u.decided_at, d.name AS decided_by
+  FROM users u LEFT JOIN sections s ON s.id = u.section_id LEFT JOIN users d ON d.id = u.decided_by`;
+
+/** canApprove() as SQL, so the database does the filtering and paging. $1 role, $2 id, $3 section. */
+const SCOPE = `u.id <> $2 AND ($1 = 'dean' OR ($1 = 'faculty' AND u.role IN ('cr','student'))
+  OR ($1 = 'cr' AND u.role = 'student' AND u.section_id = $3))`;
 
 export const peopleRouter = Router();
 peopleRouter.use(requireRole('cr', 'faculty', 'dean'));
 
+// ?status=, ?q= (name, email or enrollment no.), ?offset=; 50 at a time.
 peopleRouter.get('/', async (req, res) => {
-  const { status } = z.object({ status: z.enum(['pending', 'active', 'rejected']).default('pending') }).parse(req.query);
-  const rows = await query<Target & Record<string, unknown>>(
-    `SELECT ${COLUMNS} WHERE u.status = $1 ORDER BY u.created_at DESC LIMIT 1000`, [status]);
-  res.json(rows.filter((p) => canApprove(req.user, p)));
+  const { status, q, offset } = z.object({
+    status: z.enum(['pending', 'active', 'rejected']).default('pending'),
+    q: z.string().trim().max(100).default(''),
+    offset: z.coerce.number().int().min(0).default(0),
+  }).parse(req.query);
+  const rows = await query(
+    `SELECT ${COLUMNS} WHERE ${SCOPE} AND u.status = $4 AND u.email NOT LIKE 'deleted-%@invalid'
+       AND ($5 = '' OR u.name ILIKE '%' || $5 || '%' OR u.email ILIKE '%' || $5 || '%' OR u.enrollment_no ILIKE '%' || $5 || '%')
+     ORDER BY u.created_at DESC, u.id DESC LIMIT 51 OFFSET $6`,
+    [req.user.role, req.user.id, req.user.section_id, status, q.replace(/[%_\\]/g, '\\$&'), offset]);
+  res.json({ people: rows.slice(0, 50), more: rows.length > 50 });
 });
 
 // Opened from the link a pending person shares.
@@ -61,8 +75,18 @@ peopleRouter.post('/:id', async (req, res) => {
   if (input.role && input.role !== target.role && req.user.role !== 'dean') throw new HttpError(403, 'Only the Dean can change roles');
 
   const role = req.user.role === 'dean' ? input.role ?? target.role : target.role;
-  await query(`UPDATE users SET status = $2, role = $3, approve_token = NULL WHERE id = $1`,
-    [id, input.action === 'approve' ? 'active' : 'rejected', role]);
+  await query(`UPDATE users SET status = $2, role = $3, approve_token = NULL, decided_by = $4, decided_at = now() WHERE id = $1`,
+    [id, input.action === 'approve' ? 'active' : 'rejected', role, req.user.id]);
   if (input.action === 'reject') await query('DELETE FROM sessions WHERE user_id = $1', [id]);
+  res.json({ ok: true });
+});
+
+// The Dean erases a person's details on request (DPDP). Their records stay, without their name.
+peopleRouter.delete('/:id', requireRole('dean'), async (req, res) => {
+  const id = z.coerce.number().int().parse(req.params.id);
+  if (id === req.user.id) throw new HttpError(400, 'Delete your own account from the Account page');
+  const [target] = await query('SELECT role FROM users WHERE id = $1', [id]);
+  if (!target) throw new HttpError(404, 'Person not found');
+  await eraseUser(id);
   res.json({ ok: true });
 });

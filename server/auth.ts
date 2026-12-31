@@ -3,6 +3,7 @@ import { Router, type Request, type Response, type NextFunction } from 'express'
 import { z } from 'zod';
 import { query } from './db.ts';
 import { HttpError, type User } from './http.ts';
+import { clearLimit, limit } from './limits.ts';
 
 /** If ALLOWED_EMAIL_DOMAIN is set (e.g. igdtuw.ac.in), only addresses there can sign up. Unset: any email. */
 export const emailDomain = () => (process.env.ALLOWED_EMAIL_DOMAIN ?? '').trim().toLowerCase().replace(/^@/, '');
@@ -23,19 +24,9 @@ const cookie = (value: string, maxAge: number) =>
   `sid=${value}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${maxAge}` +
   (process.env.NODE_ENV === 'production' ? '; Secure' : '');
 
-/** Per-key counter: at most `max` tries per 15 minutes. */
-const attempts = new Map<string, { count: number; reset: number }>();
-function limit(key: string, max: number) {
-  const now = Date.now();
-  const a = attempts.get(key);
-  if (a && a.reset > now && a.count >= max) throw new HttpError(429, 'Too many attempts. Try again in 15 minutes.');
-  attempts.set(key, a && a.reset > now ? { ...a, count: a.count + 1 } : { count: 1, reset: now + 15 * 60_000 });
-}
-
 async function startSession(res: Response, userId: number) {
   const token = randomBytes(32).toString('hex');
   await query(`INSERT INTO sessions VALUES ($1, $2, now() + interval '7 days')`, [sha(token), userId]);
-  await query(`DELETE FROM sessions WHERE expires_at < now()`);
   res.setHeader('Set-Cookie', cookie(token, 7 * 86400));
 }
 
@@ -46,11 +37,11 @@ export const authRouter = Router();
 authRouter.post('/login', async (req, res) => {
   const { email, password } = z.object({ email: z.string().email(), password: z.string().min(1) }).parse(req.body);
   const key = `${req.ip}:${email.toLowerCase()}`;
-  limit(key, 10);
+  limit(key, 10, undefined, 'Too many attempts. Try again in 15 minutes.');
   const [row] = await query('SELECT * FROM users WHERE email = lower($1)', [email]);
   if (!row || !verifyPassword(password, row.password_hash)) throw new HttpError(401, 'Wrong email or password');
   if (row.status === 'rejected') throw new HttpError(403, 'This account was not approved. Contact your CR or the Dean.');
-  attempts.delete(key);
+  clearLimit(key);
   await startSession(res, row.id);
   res.json({ ok: true });
 });
@@ -133,3 +124,34 @@ accountRouter.post('/password', async (req, res) => {
   await query('DELETE FROM sessions WHERE user_id = $1 AND token_hash <> $2', [req.user.id, sha(token)]);
   res.json({ ok: true });
 });
+
+/** DPDP: a person can erase their own account. Personal details are wiped; grievances keep an anonymous author. */
+accountRouter.post('/delete', async (req, res) => {
+  const { password } = z.object({ password: z.string().min(1) }).parse(req.body);
+  limit(`pw:${req.user.id}`, 10);
+  if (req.user.role === 'dean') {
+    const [{ n }] = await query(`SELECT count(*)::int AS n FROM users WHERE role = 'dean' AND status = 'active'`);
+    if (n <= 1) throw new HttpError(400, 'You are the only Dean. Make someone else Dean before deleting this account.');
+  }
+  const [row] = await query('SELECT password_hash FROM users WHERE id = $1', [req.user.id]);
+  if (!verifyPassword(password, row.password_hash)) throw new HttpError(400, 'Password is wrong');
+  await eraseUser(req.user.id);
+  res.setHeader('Set-Cookie', cookie('', 0));
+  res.json({ ok: true });
+});
+
+/** Replace a person's details with placeholders and sign them out everywhere. Records that point at them stay valid. */
+export async function eraseUser(id: number) {
+  await query(
+    `UPDATE users SET name = 'Deleted user', email = 'deleted-' || id || '@invalid', enrollment_no = NULL,
+            password_hash = $2, status = 'rejected', approve_token = NULL, section_id = NULL
+     WHERE id = $1`, [id, hashPassword(randomBytes(32).toString('hex'))]);
+  await query('DELETE FROM sessions WHERE user_id = $1', [id]);
+  await query('DELETE FROM exam_seats WHERE student_id = $1', [id]);
+  await query('UPDATE timetable SET faculty_id = NULL WHERE faculty_id = $1', [id]);
+  // Work they handled goes to the Dean so nothing is left with nobody.
+  const dean = `(SELECT id FROM users WHERE role = 'dean' AND status = 'active' AND id <> $1 ORDER BY id LIMIT 1)`;
+  await query(`UPDATE grievance_categories SET handler_id = ${dean} WHERE handler_id = $1 AND ${dean} IS NOT NULL`, [id]);
+  await query(`UPDATE grievances SET assigned_to = ${dean}
+               WHERE assigned_to = $1 AND status IN ('open','in_progress','resolved') AND ${dean} IS NOT NULL`, [id]);
+}

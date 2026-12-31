@@ -1,6 +1,6 @@
-import { useState } from 'react';
-import { api, useLoad } from '../api.ts';
-import { Empty, Form, Gate, Notice, nice, useSession } from '../ui.tsx';
+import { useEffect, useState } from 'react';
+import { api, useDebounced, useLoad } from '../api.ts';
+import { Empty, Form, Gate, Notice, nice, Skeleton, useSession } from '../ui.tsx';
 import { Ticket } from '../Ticket.tsx';
 
 const ROLES = [['student', 'Student'], ['cr', 'CR'], ['faculty', 'Faculty']] as const;
@@ -73,6 +73,14 @@ type Request = Person & { canApprove: boolean; needs: string };
 
 /** Opened from a shared approval link. */
 export function Approve() {
+  const { user } = useSession();
+  if (user.role === 'student') {
+    return <section><h1>Approve account</h1><p className="notice">Only CRs, faculty and the Dean can approve accounts. Send this link to your CR instead.</p></section>;
+  }
+  return <ApproveRequest />;
+}
+
+function ApproveRequest() {
   const token = location.pathname.split('/')[2] ?? '';
   const { data, error } = useLoad<Request>(`/people/request/${token}`);
   const [done, setDone] = useState<{ error?: string; ok?: string }>({});
@@ -87,6 +95,7 @@ export function Approve() {
     <section>
       <h1>Approve account</h1>
       <Notice error={error || done.error} ok={done.ok} />
+      {!data && !error && <Skeleton rows={1} />}
       {data && (
         <div className="card">
           <strong>{data.name}</strong>
@@ -130,27 +139,56 @@ export function Account() {
         <h2>Your data</h2>
         <p className="small">Campus CR keeps your name, email, enrollment no., section, and what you submit (room reports, grievances, class reports)
           to run the app for IGDTUW. Grievances are visible only to you, the assigned handler and the Dean.
-          To have your account removed, ask the Dean.</p>
+          Room reports are deleted after 30 days.</p>
       </div>
+      <details className="card">
+        <summary>Delete my account</summary>
+        <p className="small">Your name, email, enrollment no. and exam seats are erased and you are signed out everywhere.
+          Grievances you raised stay with the college, marked “Deleted user”. This cannot be undone.</p>
+        <Form submit="Delete my account" onSubmit={async (f) => {
+          if (!confirm('Delete your Campus CR account for good?')) throw new Error('Not deleted');
+          await api('/account/delete', { password: f.password });
+          location.href = '/';
+        }}>
+          <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>
+        </Form>
+      </details>
     </section>
   );
 }
 
-type Person = { id: number; name: string; email: string; role: string; enrollment_no: string | null; status: string; created_at: string; section: string | null };
+type Person = { id: number; name: string; email: string; role: string; enrollment_no: string | null; status: string; created_at: string; section: string | null; decided_by: string | null; decided_at: string | null };
 
 export function People() {
   const { user, meta } = useSession();
   const [status, setStatus] = useState<'pending' | 'active' | 'rejected'>('pending');
-  const { data, error, reload } = useLoad<Person[]>(`/people?status=${status}`);
+  const [search, setSearch] = useState('');
+  const q = useDebounced(search.trim());
+  const [extra, setExtra] = useState<Person[]>([]);
+  const [more, setMore] = useState(false);
+  const { data, error, reload } = useLoad<{ people: Person[]; more: boolean }>(`/people?status=${status}&q=${encodeURIComponent(q)}`);
   const [msg, setMsg] = useState<{ error?: string; ok?: string }>({});
   const isDean = user.role === 'dean';
+  useEffect(() => { setExtra([]); setMore(Boolean(data?.more)); }, [data]);
+  const list = [...(data?.people ?? []), ...extra];
 
+  async function loadMore() {
+    try {
+      const next = await api<{ people: Person[]; more: boolean }>(`/people?status=${status}&q=${encodeURIComponent(q)}&offset=${list.length}`);
+      setExtra((e) => [...e, ...next.people]); setMore(next.more);
+    } catch (e) { setMsg({ error: (e as Error).message }); }
+  }
   async function act(p: Person, action: 'approve' | 'reject', role?: string) {
     try {
       await api(`/people/${p.id}`, { action, role });
-      setMsg({ ok: `${p.name} ${action === 'approve' ? 'approved' : 'rejected'}` });
+      setMsg({ ok: `${p.name} ${action === 'approve' ? (status === 'active' ? 'updated' : 'approved') : status === 'active' ? 'no longer has access' : 'rejected'}` });
       reload();
     } catch (e) { setMsg({ error: (e as Error).message }); }
+  }
+  async function erase(p: Person) {
+    if (!confirm(`Erase ${p.name}'s details for good? Their grievances stay, marked “Deleted user”.`)) return;
+    try { await api(`/people/${p.id}`, {}, 'DELETE'); setMsg({ ok: 'Details erased.' }); reload(); }
+    catch (e) { setMsg({ error: (e as Error).message }); }
   }
 
   return (
@@ -169,32 +207,38 @@ export function People() {
       </Ticket>
       <div className="tabs">
         {(['pending', 'active', 'rejected'] as const).map((s) =>
-          <button key={s} className={s === status ? 'on' : ''} aria-pressed={s === status} onClick={() => setStatus(s)}>{s[0].toUpperCase() + s.slice(1)}</button>)}
+          <button key={s} className={s === status ? 'on' : ''} aria-pressed={s === status} onClick={() => { setStatus(s); setMsg({}); }}>{s[0].toUpperCase() + s.slice(1)}</button>)}
       </div>
+      <label>Search<input type="search" value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Name, email or enrollment no." /></label>
       <Notice error={error || msg.error} ok={msg.ok} />
-      {data && !data.length && <Empty>No {status} accounts.</Empty>}
-      {data?.map((p) => (
+      {!data && !error && <Skeleton rows={3} />}
+      {data && !list.length && <Empty>{q ? `No ${status} accounts match “${q}”.` : status === 'pending' ? 'No one is waiting. Share the invite above to bring people in.' : `No ${status} accounts.`}</Empty>}
+      {list.map((p) => (
         <div className="card person" key={p.id}>
           <span className="avatar" aria-hidden="true">{p.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('').toUpperCase()}</span>
           <strong>{p.name}<span className="role-chip">{p.role === 'cr' ? 'CR' : p.role}</span></strong>
-          <p className="small muted" style={{ margin: 0 }}>{p.email} · {p.enrollment_no ?? '—'} · {p.section ?? 'No section'} · joined {nice(p.created_at)}</p>
-          {p.id !== user.id && (
-            <div className="actions">
-              {isDean && (
-                <select defaultValue={p.role} id={`role-${p.id}`} aria-label={`Role for ${p.name}`}>
-                  {['student', 'cr', 'faculty', 'dean'].map((r) => <option key={r} value={r}>{r === 'cr' ? 'CR' : r}</option>)}
-                </select>
-              )}
-              {status !== 'active' || isDean ? (
-                <button className="primary" onClick={() => act(p, 'approve', isDean ? (document.getElementById(`role-${p.id}`) as HTMLSelectElement).value : undefined)}>
-                  {status === 'active' ? 'Save role' : 'Approve'}
-                </button>
-              ) : null}
-              {status !== 'rejected' && <button onClick={() => act(p, 'reject')}>{status === 'active' ? 'Remove access' : 'Reject'}</button>}
-            </div>
-          )}
+          <p className="small muted" style={{ margin: 0 }}>{p.email} · {p.enrollment_no ?? '—'} · {p.section ?? 'No section'} · joined {nice(p.created_at)}
+            {p.decided_by && ` · ${p.status === 'active' ? 'approved' : 'rejected'} by ${p.decided_by}${p.decided_at ? ` on ${nice(p.decided_at)}` : ''}`}</p>
+          <div className="actions">
+            {isDean && (
+              <select defaultValue={p.role} id={`role-${p.id}`} aria-label={`Role for ${p.name}`}>
+                {['student', 'cr', 'faculty', 'dean'].map((r) => <option key={r} value={r}>{r === 'cr' ? 'CR' : r}</option>)}
+              </select>
+            )}
+            {status !== 'active' || isDean ? (
+              <button className="primary" onClick={() => act(p, 'approve', isDean ? (document.getElementById(`role-${p.id}`) as HTMLSelectElement).value : undefined)}>
+                {status === 'active' ? 'Save role' : status === 'rejected' ? 'Restore' : 'Approve'}
+              </button>
+            ) : null}
+            {status !== 'rejected' && <button onClick={() => {
+              if (status === 'active' && !confirm(`Remove ${p.name}'s access? They are signed out and can't use the app until approved again.`)) return;
+              void act(p, 'reject');
+            }}>{status === 'active' ? 'Remove access' : 'Reject'}</button>}
+            {isDean && status === 'rejected' && <button className="danger" onClick={() => erase(p)}>Erase details</button>}
+          </div>
         </div>
       ))}
+      {more && <button onClick={loadMore}>Show more</button>}
     </section>
   );
 }

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { api, useLoad } from '../api.ts';
-import { campusDate, campusTime, Empty, Form, nice, Notice, useSession } from '../ui.tsx';
+import { campusDate, campusTime, Empty, Form, nice, Notice, Skeleton, useSession } from '../ui.tsx';
 
 const LABEL: Record<string, string> = {
   free: 'Free', likely_free: 'Likely free', unsure: 'Unsure', scheduled: 'Class scheduled', occupied: 'Busy', booked: 'Booked',
@@ -39,11 +39,19 @@ export function Rooms() {
   const [search, setSearch] = useState('');
   const [booking, setBooking] = useState<number>();
   const [error, setError] = useState('');
+  // What you reported, shown at once while the server catches up.
+  const [said, setSaid] = useState<Record<number, boolean>>({});
   const canBook = user.role !== 'student';
   const refresh = () => { rooms.reload(); bookings.reload(); };
 
   const act = async (fn: () => Promise<unknown>) => {
     try { await fn(); setError(''); refresh(); } catch (e) { setError((e as Error).message); }
+  };
+  const report = async (id: number, free: boolean) => {
+    const before = said[id];
+    setSaid((s) => ({ ...s, [id]: free }));
+    try { await api(`/rooms/${id}/report`, { isFree: free }); setError(''); rooms.reload(); }
+    catch (e) { setSaid((s) => ({ ...s, [id]: before } as Record<number, boolean>)); setError((e as Error).message); }
   };
 
   const shown = [...(rooms.data ?? [])]
@@ -67,6 +75,8 @@ export function Rooms() {
       </div>
       {rooms.data && <p className="muted">{shown.filter(isFree).length} of {shown.length} shown rooms look free right now. {HOW[user.role]}</p>}
       <Notice error={error || rooms.error} />
+      {!rooms.data && !rooms.error && <Skeleton rows={6} card />}
+      {rooms.data && shown.length === 0 && <Empty>No rooms match. Clear the search or pick another department.</Empty>}
       <div className="grid">
         {shown.map((r) => (
           <article className={`card room ${r.status}`} key={r.id}>
@@ -85,11 +95,12 @@ export function Rooms() {
             {r.status !== 'booked' && <Signals r={r} />}
             {r.status !== 'booked' && (
               <div className="buttons">
-                <button onClick={() => act(() => api(`/rooms/${r.id}/report`, { isFree: true }))}>It's empty</button>
-                <button onClick={() => act(() => api(`/rooms/${r.id}/report`, { isFree: false }))}>It's busy</button>
+                <button className={said[r.id] === true ? 'said' : ''} aria-pressed={said[r.id] === true} onClick={() => report(r.id, true)}>It's empty</button>
+                <button className={said[r.id] === false ? 'said' : ''} aria-pressed={said[r.id] === false} onClick={() => report(r.id, false)}>It's busy</button>
                 {canBook && <button className="primary" aria-expanded={booking === r.id} onClick={() => setBooking(booking === r.id ? undefined : r.id)}>Take room</button>}
               </div>
             )}
+            {said[r.id] !== undefined && r.status !== 'booked' && <p className="said-note" role="status">Thanks, you said it’s {said[r.id] ? 'empty' : 'busy'}. Counts for 45 min.</p>}
             {booking === r.id && (
               <Form submit="Confirm booking" onSubmit={async (f) => {
                 await api('/rooms/bookings', {
@@ -112,7 +123,8 @@ export function Rooms() {
       </div>
       <section>
         <h2>Upcoming bookings</h2>
-        {bookings.data?.length === 0 && <Empty>Nothing booked.</Empty>}
+        {!bookings.data && !bookings.error && <Skeleton rows={2} />}
+        {bookings.data?.length === 0 && <Empty>Nothing booked.{canBook ? ' Use “Take room” on a free room to book it.' : ''}</Empty>}
         {bookings.data?.map((b) => (
           <article className="row" key={b.id}>
             <time>{nice(b.date)}<br />{b.start}–{b.end}</time>

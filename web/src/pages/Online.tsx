@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { api, useLoad } from '../api.ts';
-import { campusDate, Empty, Form, Notice, useSession } from '../ui.tsx';
+import { Link } from 'react-router-dom';
+import { campusDate, Empty, Form, Notice, Skeleton, useSession } from '../ui.tsx';
 
 export function Online() {
   const { user } = useSession();
@@ -14,7 +15,9 @@ export function Online() {
       <h1>Online classes</h1>
       <label>Date<input type="date" value={date} max={campusDate()} onChange={(e) => e.target.value && setDate(e.target.value)} /></label>
       <Notice error={error} />
-      {data && classes.length === 0 && <Empty>No online classes timetabled on this date.</Empty>}
+      {!data && !error && <Skeleton rows={3} />}
+      {data && classes.length === 0 && <Empty>No online classes timetabled on this date.
+        {user.role === 'faculty' && <> Only classes linked to you show here: <Link to="/timetable">find your classes on the timetable</Link>.</>}</Empty>}
       {user.role === 'dean' && classes.length > 0 && <p><b>{classes.length - missing}</b> of <b>{classes.length}</b> reported · <b>{missing}</b> missing</p>}
       {classes.map((c) => (
         <article className="card" key={c.timetable_id}>

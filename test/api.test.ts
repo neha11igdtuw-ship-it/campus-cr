@@ -194,7 +194,7 @@ describe('accounts', () => {
 
     const other = await signup({ name: 'Other Section', email: 'other.section@igdtuw.ac.in', enrollmentNo: 'T0002', sectionId: 1, password: 'long-enough-pw' });
     assert.equal(other.status, 201);
-    const pending = (await cr('/people')).body;
+    const pending = (await cr('/people')).body.people;
     assert.deepEqual(pending.map((p: any) => p.name), ['New Student'], 'a CR sees only their own section');
     const otherId = (await query(`SELECT id FROM users WHERE enrollment_no = 'T0002'`))[0].id;
     assert.equal((await cr(`/people/${otherId}`, { action: 'approve' })).status, 403);
@@ -251,5 +251,84 @@ describe('accounts', () => {
     const { createDean } = await import('../server/init.ts');
     assert.equal(await createDean('Second', 'second.dean@igdtuw.ac.in', 'a-very-long-password', { onlyIfNone: true }), false);
     await assert.rejects(createDean('X', 'x@igdtuw.ac.in', 'short'));
+  });
+});
+
+describe('fixes from the role review', () => {
+  const newUser = async (email: string, role: string, extra = '') => {
+    const { hashPassword } = await import('../server/auth.ts');
+    await query(`INSERT INTO users (name, email, password_hash, role, section_id, enrollment_no) VALUES ($1,$2,$3,$4,$5,$6)`,
+      [`User ${email}`, email, hashPassword(DEMO_PASSWORD), role, role === 'faculty' ? null : 1, role === 'faculty' ? null : `E-${email}${extra}`]);
+    return client(email);
+  };
+
+  test('health check also checks the database, and security headers are sent', async () => {
+    const res = await fetch(base.replace('/api', '/healthz'));
+    assert.equal(res.status, 200);
+    assert.match(res.headers.get('content-security-policy') ?? '', /default-src 'self'/);
+  });
+
+  test('a faculty member claims the name printed on the timetable, and sees those classes', async () => {
+    const names = (await faculty('/timetable/faculty-names')).body as any[];
+    const target = names.find((n) => !n.linked_id && n.name.startsWith('Dr.'));
+    assert.ok(target, 'an unlinked faculty name exists');
+    const before = (await faculty('/timetable')).body.length;
+    assert.equal((await faculty('/timetable/claim', { name: target.name })).status, 200);
+    assert.equal((await faculty('/timetable')).body.length, before + target.classes);
+    const fac2 = await client('faculty2@demo.test');
+    assert.equal((await fac2('/timetable/claim', { name: target.name })).status, 409, 'cannot take a name someone else claimed');
+    assert.equal((await student('/timetable/claim', { name: target.name })).status, 403);
+    assert.equal((await dean('/timetable/link', { name: target.name, facultyId: null })).status, 200, 'the Dean can unlink');
+  });
+
+  test('the Dean assigns who handles a category; open grievances move with it', async () => {
+    const cats = (await dean('/grievances/categories')).body as any[];
+    const cat = cats.find((c) => c.name === 'Other');
+    const [{ id: facId }] = await query(`SELECT id FROM users WHERE email = 'faculty@demo.test'`);
+    const g = (await student('/grievances', { categoryId: cat.id, title: 'Library card', body: 'My library card has not arrived.' })).body.id;
+    assert.equal((await faculty('/grievances/categories/' + cat.id, { handlerId: facId }, 'PUT')).status, 403);
+    assert.equal((await dean('/grievances/categories/' + cat.id, { handlerId: facId }, 'PUT')).status, 200);
+    assert.equal((await faculty(`/grievances/${g}`)).body.assigned_to, facId);
+    const [{ id: stuId }] = await query(`SELECT id FROM users WHERE email = 'student@demo.test'`);
+    assert.equal((await dean('/grievances/categories/' + cat.id, { handlerId: stuId }, 'PUT')).status, 400, 'students cannot handle grievances');
+  });
+
+  test('a student withdraws their own open grievance; nobody else can', async () => {
+    const [cat] = (await student('/grievances/categories')).body;
+    const id = (await student('/grievances', { categoryId: cat.id, title: 'Fan not working', body: 'The fan in my room is broken.' })).body.id;
+    assert.equal((await dean(`/grievances/${id}/action`, { action: 'withdraw' })).status, 403);
+    assert.equal((await student(`/grievances/${id}/action`, { action: 'withdraw', note: 'Fixed now' })).status, 200);
+    assert.equal((await student(`/grievances/${id}`)).body.status, 'closed');
+  });
+
+  test('people search is done by the server, within what the approver may see', async () => {
+    const res = (await dean('/people?status=active&q=Student%20Demo')).body;
+    assert.ok(res.people.length >= 2);
+    assert.ok(res.people.every((p: any) => p.name.includes('Student Demo')));
+    assert.equal((await dean('/people?status=active&q=%25')).body.people.length, 0, 'wildcards are taken literally');
+  });
+
+  test('a person can erase their own account; their details are gone', async () => {
+    const me = await newUser('leaving@demo.test', 'student');
+    assert.equal((await me('/account/delete', { password: 'wrong' })).status, 400);
+    assert.equal((await me('/account/delete', { password: DEMO_PASSWORD })).status, 200);
+    assert.equal((await me('/me')).status, 401, 'signed out everywhere');
+    const left = await query(`SELECT 1 FROM users WHERE email = 'leaving@demo.test' OR enrollment_no = 'E-leaving@demo.test'`);
+    assert.equal(left.length, 0);
+  });
+
+  test('the faculty list for new classes only has approved faculty', async () => {
+    await query(`INSERT INTO users (name, email, password_hash, role, status) VALUES ('Pending Prof','pp@demo.test','x','faculty','pending')`);
+    const meta = (await dean('/meta')).body;
+    assert.ok(!meta.faculty.some((f: any) => f.name === 'Pending Prof'));
+  });
+
+  test('exam seating: a seat given twice in one upload is refused, with the line', async () => {
+    const csv = 'DEMO002,Maths,2027-03-01,10:00,E-311,B-1\nDEMO003,Maths,2027-03-01,10:00,E-311,B-1';
+    const res = await dean('/exams/import', { csv });
+    assert.equal(res.status, 400);
+    assert.match(res.body.error, /Line 2/);
+    assert.equal((await dean('/exams/import', { csv: 'DEMO002,Maths,2027-03-01,10:00,E-311,B-1\nDEMO003,Maths,2027-03-01,10:00,E-311,B-2' })).body.imported, 2);
+    assert.equal((await dean('/exams/published')).body.some((e: any) => e.subject === 'Maths' && e.students === 2), true);
   });
 });

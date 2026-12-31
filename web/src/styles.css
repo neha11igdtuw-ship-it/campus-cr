@@ -270,3 +270,21 @@ a.button.wa { background: #1f8f4e; color: #fff; border-color: var(--ink); }
 /* A strip on the bottom edge shows how much weight the signal carried. */
 .signals li i { position: absolute; left: 0; bottom: 0; height: 3px; width: calc(var(--w) * 100%); background: currentColor; opacity: .55; }
 .signals li.says-free i { color: var(--good); } .signals li.says-busy i { color: var(--bad); } .signals li.says-mixed i { color: var(--muted); }
+
+/* Loading placeholders */
+.skeleton { background: linear-gradient(90deg, var(--soft) 0%, var(--card) 50%, var(--soft) 100%);
+  background-size: 200% 100%; animation: shimmer 1.3s linear infinite; border-radius: 12px; border: 1.5px solid var(--soft); }
+.skeleton-row { height: 3.4rem; margin-bottom: .55rem; }
+.skeleton-card { height: 13rem; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+
+/* Room report you just made */
+.buttons button.said { outline: 2.5px solid var(--accent); outline-offset: 1px; }
+.said-note { font-size: .82rem; color: var(--muted); margin: .25rem 0 0; }
+
+/* Small admin tables (category handlers, faculty names) */
+.mini { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.mini td, .mini th { padding: .45rem .3rem; border-bottom: 1px solid var(--soft); text-align: left; vertical-align: middle; }
+.mini select { width: 100%; }
+.danger { color: var(--bad); border-color: var(--bad); }

@@ -5,7 +5,15 @@ export const TZ = process.env.TZ_NAME ?? 'Asia/Kolkata';
 // Keep DATE columns as 'YYYY-MM-DD' strings so they never shift across time zones.
 pg.types.setTypeParser(1082, (v) => v);
 
-export const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL ?? 'postgresql:///cr_app' });
+// Fail fast instead of hanging: wait at most 5 s for a connection and 10 s for any statement.
+export const pool = new pg.Pool({
+  connectionString: process.env.DATABASE_URL ?? 'postgresql:///cr_app',
+  max: 10,
+  connectionTimeoutMillis: 5_000,
+  idleTimeoutMillis: 30_000,
+  statement_timeout: 10_000,
+});
+pool.on('error', (err) => console.error(JSON.stringify({ level: 'error', msg: 'idle database client failed', error: err.message })));
 
 export async function query<T = any>(sql: string, params: unknown[] = []): Promise<T[]> {
   return (await pool.query(sql, params)).rows as T[];

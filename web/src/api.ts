@@ -6,11 +6,18 @@ export class ApiError extends Error {
 }
 
 export async function api<T = any>(path: string, body?: unknown, method = body ? 'POST' : 'GET'): Promise<T> {
-  const res = await fetch(`/api${path}`, {
-    method,
-    headers: method === 'GET' ? undefined : { 'Content-Type': 'application/json' },
-    body: body ? JSON.stringify(body) : undefined,
-  });
+  let res: Response;
+  try {
+    res = await fetch(`/api${path}`, {
+      method,
+      headers: method === 'GET' ? undefined : { 'Content-Type': 'application/json' },
+      body: body ? JSON.stringify(body) : undefined,
+      // Never leave a button spinning forever on bad campus Wi-Fi.
+      signal: AbortSignal.timeout(15_000),
+    });
+  } catch (e) {
+    throw new ApiError(0, (e as Error).name === 'TimeoutError' ? 'The server took too long. Check your connection and try again.' : 'Cannot reach the server. Check your connection.');
+  }
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     if (res.status === 401 && path !== '/me' && !path.startsWith('/auth')) location.reload();
@@ -19,7 +26,10 @@ export async function api<T = any>(path: string, body?: unknown, method = body ?
   return data as T;
 }
 
-/** Load a GET endpoint, optionally refreshing while the page is open. */
+/**
+ * Load a GET endpoint, optionally refreshing while the page is open. Refreshing pauses while the tab is
+ * hidden (saves phone data and battery) and catches up as soon as it is shown again.
+ */
 export function useLoad<T>(path: string, refreshMs?: number) {
   const [data, setData] = useState<T>();
   const [error, setError] = useState('');
@@ -30,8 +40,20 @@ export function useLoad<T>(path: string, refreshMs?: number) {
     setData(undefined);
     reload();
     if (!refreshMs) return;
-    const id = setInterval(reload, refreshMs);
-    return () => clearInterval(id);
+    const id = setInterval(() => { if (!document.hidden) reload(); }, refreshMs);
+    const onShow = () => { if (!document.hidden) reload(); };
+    document.addEventListener('visibilitychange', onShow);
+    return () => { clearInterval(id); document.removeEventListener('visibilitychange', onShow); };
   }, [reload, refreshMs]);
   return { data, error, reload };
+}
+
+/** A value that settles after the user stops typing, so a search box does not fire a request per key. */
+export function useDebounced<T>(value: T, ms = 300) {
+  const [settled, setSettled] = useState(value);
+  useEffect(() => {
+    const id = setTimeout(() => setSettled(value), ms);
+    return () => clearTimeout(id);
+  }, [value, ms]);
+  return settled;
 }

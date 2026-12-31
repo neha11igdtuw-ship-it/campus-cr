@@ -34,6 +34,13 @@ export function Gate({ children }: { children: ReactNode }) {
 
 export const Empty = ({ children }: { children: ReactNode }) => <p className="empty">{children}</p>;
 
+/** Grey placeholder blocks shaped like the content that is loading, so the page does not jump when it arrives. */
+export const Skeleton = ({ rows = 3, card }: { rows?: number; card?: boolean }) => (
+  <div className={card ? 'grid' : ''} aria-busy="true" aria-label="Loading">
+    {Array.from({ length: rows }, (_, i) => <div key={i} className={`skeleton ${card ? 'skeleton-card' : 'skeleton-row'}`} />)}
+  </div>
+);
+
 /** A form that collects its named fields, blocks double submits and shows the outcome. */
 export function Form({ onSubmit, submit, done, children }: {
   onSubmit: (f: Record<string, string>) => Promise<unknown>; submit: string; done?: string; children: ReactNode;

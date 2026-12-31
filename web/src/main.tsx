@@ -2,7 +2,7 @@ import { StrictMode, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, NavLink, Route, Routes } from 'react-router-dom';
 import { api, ApiError } from './api.ts';
-import { Form, Gate, Notice, Session, type Meta, type User } from './ui.tsx';
+import { Form, Gate, Notice, Session, Skeleton, type Meta, type User } from './ui.tsx';
 import { Home } from './pages/Home.tsx';
 import { Rooms } from './pages/Rooms.tsx';
 import { Timetable } from './pages/Timetable.tsx';
@@ -28,7 +28,7 @@ function Login({ onDone }: { onDone: () => void }) {
         <label>Email<input name="email" type="email" autoComplete="username" required /></label>
         <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>
       </Form>
-      <button className="link" onClick={() => setSignup(true)}>New student? Create an account</button>
+      <button className="link" onClick={() => setSignup(true)}>New here? Create an account</button>
     </Gate>
   );
 }
@@ -51,7 +51,7 @@ function App() {
 
   if (pending) return <Pending user={pending} />;
   if (error) return <Gate><Notice error={error} /></Gate>;
-  if (session === undefined) return <Gate><p className="muted">Loading…</p></Gate>;
+  if (session === undefined) return <Gate><Skeleton rows={3} /></Gate>;
   if (!session) return <Login onDone={load} />;
 
   const { user } = session;
