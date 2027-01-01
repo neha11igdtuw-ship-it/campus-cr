@@ -148,7 +148,7 @@ export async function eraseUser(id: number) {
      WHERE id = $1`, [id, hashPassword(randomBytes(32).toString('hex'))]);
   await query('DELETE FROM sessions WHERE user_id = $1', [id]);
   await query('DELETE FROM exam_seats WHERE student_id = $1', [id]);
-  await query('UPDATE timetable SET faculty_id = NULL WHERE faculty_id = $1', [id]);
+  await query('UPDATE timetable_teachers SET faculty_id = NULL WHERE faculty_id = $1', [id]);
   // Work they handled goes to the Dean so nothing is left with nobody.
   const dean = `(SELECT id FROM users WHERE role = 'dean' AND status = 'active' AND id <> $1 ORDER BY id LIMIT 1)`;
   await query(`UPDATE grievance_categories SET handler_id = ${dean} WHERE handler_id = $1 AND ${dean} IS NOT NULL`, [id]);

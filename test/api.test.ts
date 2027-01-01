@@ -149,8 +149,15 @@ describe('online class reports', () => {
        FROM timetable t JOIN users u ON u.section_id = t.section_id AND u.email = 'cr@demo.test'
        WHERE t.mode = 'online' ORDER BY t.id LIMIT 1`, [TZ]);
     // Put the class on today and give it to the demo faculty, so the test works on any day.
-    await query(`UPDATE timetable SET weekday = $2, faculty_id = (SELECT id FROM users WHERE email = 'faculty@demo.test') WHERE id = $1`,
-      [cls.id, cls.dow]);
+    await query('UPDATE timetable SET weekday = $2 WHERE id = $1', [cls.id, cls.dow]);
+    // Two teachers share it: either may file, someone who does not teach it may not.
+    const fac2 = await client('faculty2@demo.test');
+    const teach = (email: string) => query(
+      `INSERT INTO timetable_teachers (timetable_id, name, faculty_id) SELECT $1, name, id FROM users WHERE email = $2`, [cls.id, email]);
+    await teach('faculty@demo.test');
+    assert.equal((await fac2('/online', { timetableId: cls.id, date: cls.d, held: true, attendance: 40 })).status, 403);
+    await teach('faculty2@demo.test');
+    assert.equal((await fac2('/online', { timetableId: cls.id, date: cls.d, held: true, attendance: 40 })).status, 201);
     const report = { timetableId: cls.id, date: cls.d, held: true, attendance: 42 };
     assert.equal((await faculty('/online', report)).status, 201);
     assert.equal((await cr('/online', { ...report, attendance: 1 })).status, 409);
@@ -330,5 +337,31 @@ describe('fixes from the role review', () => {
     assert.match(res.body.error, /Line 2/);
     assert.equal((await dean('/exams/import', { csv: 'DEMO002,Maths,2027-03-01,10:00,E-311,B-1\nDEMO003,Maths,2027-03-01,10:00,E-311,B-2' })).body.imported, 2);
     assert.equal((await dean('/exams/published')).body.some((e: any) => e.subject === 'Maths' && e.students === 2), true);
+  });
+
+  test('a class with two printed teachers gives both of them access', async () => {
+    const [cls] = await query(
+      `SELECT t.id, array_agg(x.name ORDER BY x.name) AS names FROM timetable t JOIN timetable_teachers x ON x.timetable_id = t.id
+       WHERE NOT EXISTS (SELECT 1 FROM timetable_teachers y WHERE y.timetable_id = t.id AND y.faculty_id IS NOT NULL)
+       GROUP BY t.id HAVING count(*) = 2 LIMIT 1`);
+    assert.ok(cls, 'a two-teacher class exists');
+    const fac2 = await client('faculty2@demo.test');
+    assert.equal((await faculty('/timetable/claim', { name: cls.names[0] })).status, 200);
+    assert.equal((await fac2('/timetable/claim', { name: cls.names[1] })).status, 200);
+    for (const who of [faculty, fac2]) {
+      assert.ok((await who('/timetable')).body.some((c: any) => c.id === cls.id), 'both teachers see the class');
+    }
+    await dean('/timetable/link', { name: cls.names[0], facultyId: null });
+    await dean('/timetable/link', { name: cls.names[1], facultyId: null });
+  });
+
+  test('printed teacher lines are split into separate names', async () => {
+    const { splitTeachers } = await import('../server/teachers.ts');
+    assert.deepEqual(splitTeachers('Ms Sonela M, Ms Mitali Bhattacharya'), ['Ms Sonela M', 'Ms Mitali Bhattacharya']);
+    assert.deepEqual(splitTeachers('Dr. Nazme / Dr. Vijay / Ms. Karuna'), ['Dr. Nazme', 'Dr. Vijay', 'Ms. Karuna']);
+    assert.deepEqual(splitTeachers('Dr Bhavya and Ms Niharkana Dhar'), ['Dr Bhavya', 'Ms Niharkana Dhar']);
+    assert.deepEqual(splitTeachers('Ar. Sneha Maji (C) and guides'), ['Ar. Sneha Maji']);
+    assert.deepEqual(splitTeachers('M1: Dr. Mohit Ghai, M2: Vanshika Nailwal'), ['Dr. Mohit Ghai', 'Vanshika Nailwal']);
+    assert.deepEqual(splitTeachers('Ms Anand'), ['Ms Anand']);
   });
 });

@@ -57,7 +57,7 @@ The password is `DEMO_PASSWORD` in `server/seed.ts`.
 - Bookings: CR, faculty, Dean; up to 3 hours, up to 14 days ahead. A timetabled room can be taken only while it is reported free.
 - Grievances: due in 15 days. Overdue, or solution rejected twice (or rejected after the due date), goes to the Dean as urgent.
 - Online reports: filed by faculty or CR on the class day or within 2 days.
-- Faculty and the timetable: the published timetables print names, not accounts. A faculty member opens **Timetable → Find my classes** and taps “This is me” on their printed name; the Dean can link or unlink any name. Until then their timetable and online reports are empty.
+- Faculty and the timetable: the published timetables print names, not accounts. A faculty member opens **Timetable → Find my classes** and taps “This is me” on their printed name; the Dean can link or unlink any name. Until then their timetable and online reports are empty. A class can have several teachers (a shared lab prints “Ms A, Ms B”): each name is linked separately, and every linked teacher sees the class and can file its online report.
 - Grievance categories: the Dean sets who handles each one under **Grievances → Who handles each category**. Open grievances move to the new handler. Students can withdraw their own open grievance.
 - Limits: 60 changes a minute per person, 10 grievances a day per student, 10 sign-in tries per 15 minutes.
 - Accounts: anyone can delete their own account (**Account → Delete my account**); the Dean can erase a rejected account's details. Records stay, marked “Deleted user”. Room reports are deleted after 30 days.

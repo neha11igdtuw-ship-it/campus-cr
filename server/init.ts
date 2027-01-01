@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { hashPassword } from './auth.ts';
 import { query, tx } from './db.ts';
 import { loadDataset } from './data/load.ts';
+import { syncTeachers } from './teachers.ts';
 
 const id = async (sql: string, params: unknown[]) => (await query(`${sql} RETURNING id`, params))[0].id as number;
 
@@ -19,7 +20,14 @@ const MIGRATIONS = [
   `CREATE INDEX IF NOT EXISTS grievances_assigned ON grievances (assigned_to)`,
   `CREATE INDEX IF NOT EXISTS grievance_events_grievance ON grievance_events (grievance_id)`,
   `CREATE INDEX IF NOT EXISTS sessions_user ON sessions (user_id)`,
-  `CREATE INDEX IF NOT EXISTS timetable_faculty ON timetable (faculty_id)`,
+  // One row per teacher printed on a class, each linkable to an account: a lab taught by two people gives both access.
+  `CREATE TABLE IF NOT EXISTS timetable_teachers (
+     timetable_id int NOT NULL REFERENCES timetable ON DELETE CASCADE,
+     name text NOT NULL,
+     faculty_id int REFERENCES users ON DELETE SET NULL,
+     PRIMARY KEY (timetable_id, name))`,
+  `CREATE INDEX IF NOT EXISTS timetable_teachers_faculty ON timetable_teachers (faculty_id)`,
+  `CREATE INDEX IF NOT EXISTS timetable_teachers_name ON timetable_teachers (name)`,
   `CREATE INDEX IF NOT EXISTS bookings_room ON bookings (room_id) WHERE cancelled_at IS NULL`,
 ];
 
@@ -42,6 +50,7 @@ export async function createSchemaAndTimetables() {
        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
       [section[t.section], t.day, t.start, t.end, t.subject, t.batch, t.faculty, t.rooms.map((r) => room[r]), t.note, t.mode]);
   }
+  await syncTeachers();
   return { data, room, section };
 }
 
@@ -54,6 +63,7 @@ export async function initDatabase(log = console.log) {
     log(`Database created: ${data.sections.length} sections, ${data.rooms.length} rooms, ${data.classes.length} classes.`);
   }
   await runMigrations();
+  await syncTeachers();
   const email = process.env.INITIAL_DEAN_EMAIL, password = process.env.INITIAL_DEAN_PASSWORD;
   if (email && password) {
     const created = await createDean(process.env.INITIAL_DEAN_NAME ?? 'Dean', email, password, { onlyIfNone: true });
